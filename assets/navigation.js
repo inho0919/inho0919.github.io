@@ -18,7 +18,8 @@
     ["backend", new Map([
       ["api-설계와-연동", "rest-api"],
       ["인증과-권한", "oauth"],
-      ["php-리팩터링", "php"]
+      ["php-리팩터링", "php"],
+      ["소켓", "socket"]
     ])],
     ["adtech", new Map([
       ["광고-매체-api", "리포트"],

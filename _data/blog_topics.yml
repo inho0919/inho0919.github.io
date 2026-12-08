@@ -37,8 +37,8 @@ tech-notes:
       - Java
       - Spring Boot
       - REST API
+      - Socket
       - OAuth
-      - 소켓
   - name: Infra
     subtopics:
       - Docker
