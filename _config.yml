@@ -1,0 +1,19 @@
+title: Kapship 개발 노트
+description: 데이터 엔지니어링과 백엔드 개발 기록.
+url: https://inho0919.github.io
+baseurl: ""
+lang: ko
+timezone: Asia/Seoul
+permalink: /posts/:year/:month/:day/:title/
+markdown: kramdown
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

@@ -1,0 +1,36 @@
+# Kapship 개발 노트
+
+GitHub Pages와 Jekyll로 운영하는 한국어 기술 블로그입니다. 디자인은 `assets/site.css`, 블로그 제목과 소개는 `_config.yml`에서 바꿀 수 있습니다.
+
+## 글 쓰기
+
+1. `_posts/`에 실제 발행일과 영문 제목을 조합해 `YYYY-MM-DD-post-title.md` 파일을 만듭니다. `_drafts/`의 글 양식을 복사해도 됩니다.
+2. 아래와 같이 제목과 한 줄 소개를 적고 본문은 Markdown으로 작성합니다.
+
+   ```markdown
+   ---
+   title: "글 제목"
+   description: "글에서 다룬 내용을 한 줄로 요약합니다."
+   ---
+
+   ## 소제목
+
+   본문을 여기에 작성합니다.
+   ```
+
+3. 변경 사항을 배포 브랜치에 커밋하면 홈에 최신 글부터 나타납니다. `_drafts/`의 글은 배포된 글 목록에 표시되지 않습니다.
+
+## 로컬 미리보기
+
+Ruby와 Bundler가 설치된 환경에서 저장소 루트에서 실행합니다.
+
+```sh
+bundle install
+bundle exec jekyll serve
+```
+
+브라우저에서 `http://localhost:4000`을 엽니다. 초안까지 확인하려면 `bundle exec jekyll serve --drafts`를 사용합니다.
+
+## 배포
+
+`inho0919/inho0919.github.io` 저장소의 `main` 브랜치 루트에 파일을 올립니다. **Settings → Pages → Build and deployment**에서 **Deploy from a branch**를 선택하고, `main`과 `/(root)`를 저장합니다. 빌드가 성공하면 `https://inho0919.github.io/`에 게시됩니다.
