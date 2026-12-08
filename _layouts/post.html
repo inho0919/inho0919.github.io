@@ -4,7 +4,6 @@ layout: default
 <article class="post">
   <a class="back-link" href="{{ '/' | relative_url }}#posts">← 글 목록</a>
   <header class="post-header">
-    <p class="post-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y.%m.%d' }}</time></p>
     <h1>{{ page.title | escape }}</h1>
     {% if page.description %}<p class="intro">{{ page.description | escape }}</p>{% endif %}
   </header>

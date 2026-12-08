@@ -16,7 +16,6 @@ layout: default
         {% for post in site.posts %}
           <li class="post-item">
             <a class="post-link" href="{{ post.url | relative_url }}">
-              <span class="post-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y.%m.%d' }}</time></span>
               <h3 class="post-title">{{ post.title | escape }}</h3>
               {% if post.description %}<p class="post-summary">{{ post.description | escape }}</p>{% endif %}
             </a>

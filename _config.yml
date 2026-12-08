@@ -4,7 +4,7 @@ url: https://inho0919.github.io
 baseurl: ""
 lang: ko
 timezone: Asia/Seoul
-permalink: /posts/:year/:month/:day/:title/
+permalink: /notes/:title/
 markdown: kramdown
 defaults:
   - scope:
