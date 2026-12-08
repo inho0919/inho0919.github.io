@@ -67,7 +67,6 @@ button:not(:disabled), summary { cursor: pointer; }
   padding: clamp(1.45rem, 3vw, 2.5rem) clamp(1rem, 2.3vw, 2rem);
   background: var(--sidebar);
   border-right: 1px solid var(--rule);
-  scrollbar-width: thin;
 }
 
 .site-brand {
@@ -193,23 +192,112 @@ button:not(:disabled), summary { cursor: pointer; }
 .vinyl-artist { color: var(--muted); font-size: 0.75rem; letter-spacing: 0.05em; }
 .vinyl-volume {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr) 4ch;
+  grid-template-columns: max-content minmax(0, 1fr) max-content;
   align-items: center;
-  gap: 0.45rem;
+  gap: 0.35rem;
   max-width: 15rem;
   margin-top: 0.4rem;
   color: var(--muted);
   font-size: 0.8rem;
 }
+.vinyl-volume-label, .vinyl-volume-value { white-space: nowrap; }
+.vinyl-volume-value {
+  min-width: 4ch;
+  text-align: end;
+  font: 0.78rem/1.4 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.vinyl-fader { position: relative; display: grid; min-width: 0; align-items: center; }
 .vinyl-volume-input {
+  position: relative;
+  z-index: 1;
   width: 100%;
   min-width: 0;
-  height: 1.75rem;
+  height: 2.75rem;
   margin: 0;
   accent-color: var(--accent);
   cursor: pointer;
 }
-.vinyl-volume-value { text-align: end; font-variant-numeric: tabular-nums; }
+.vinyl-volume-input:disabled { cursor: default; }
+
+/* High-contrast mode uses the native range control. */
+@media (forced-colors: none) {
+  .vinyl-fader {
+    --slot-height: 4px;
+    --cap-height: 23px;
+    --cap-width: 13px;
+    --cap-finish:
+      linear-gradient(90deg, transparent 40%, #dfdfd5 40% 60%, transparent 60%),
+      repeating-linear-gradient(0deg, #0003 0 1px, transparent 1px 3px),
+      linear-gradient(90deg, #303435, #555957 35%, #424643 70%, #282c2b);
+    --cap-shadow: inset 1px 1px 0 #ffffff45, inset -1px -1px 0 #101312, 1px 2px 2px #171a1990;
+    --slot-shadow: inset 0 1px 2px #000b, 0 1px 0 #d0d1c466;
+  }
+  .vinyl-fader::before, .vinyl-fader::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+  }
+  .vinyl-fader::before {
+    inset: 5px 0;
+    border: 1px solid #5b605e;
+    border-radius: 2px;
+    background:
+      repeating-linear-gradient(0deg, #ffffff0a 0 1px, transparent 1px 3px),
+      linear-gradient(175deg, #999d98, #80847f 48%, #747974);
+    box-shadow: inset 0 1px 0 #d0d3c98c, inset 0 -1px 0 #353b37;
+  }
+  .vinyl-fader::after {
+    inset: 9px calc(5px + var(--cap-width) / 2);
+    --tick: linear-gradient(to right, #363b39 1px, transparent 1px);
+    background:
+      var(--tick) right top / 1px 5px no-repeat,
+      var(--tick) right bottom / 1px 5px no-repeat,
+      var(--tick) left top / 25% 5px repeat-x,
+      var(--tick) left top / 12.5% 2px repeat-x,
+      var(--tick) left bottom / 25% 5px repeat-x,
+      var(--tick) left bottom / 12.5% 2px repeat-x;
+  }
+  .vinyl-volume-input {
+    appearance: none;
+    padding: 0 5px;
+    border: none;
+    background: transparent;
+  }
+  .vinyl-volume-input:focus-visible { outline: 2px solid var(--accent); outline-offset: 0; }
+  .vinyl-volume-input::-webkit-slider-runnable-track {
+    height: var(--slot-height);
+    border-radius: 1px;
+    background: #151816;
+    box-shadow: var(--slot-shadow);
+  }
+  .vinyl-volume-input::-moz-range-track {
+    height: var(--slot-height);
+    border-radius: 1px;
+    background: #151816;
+    box-shadow: var(--slot-shadow);
+  }
+  .vinyl-volume-input::-webkit-slider-thumb {
+    appearance: none;
+    box-sizing: border-box;
+    width: var(--cap-width);
+    height: var(--cap-height);
+    margin-top: calc((var(--slot-height) - var(--cap-height)) / 2);
+    border: 1px solid #292d2a;
+    border-radius: 2px;
+    background: var(--cap-finish);
+    box-shadow: var(--cap-shadow);
+  }
+  .vinyl-volume-input::-moz-range-thumb {
+    box-sizing: border-box;
+    width: var(--cap-width);
+    height: var(--cap-height);
+    border: 1px solid #292d2a;
+    border-radius: 2px;
+    background: var(--cap-finish);
+    box-shadow: var(--cap-shadow);
+  }
+}
 .vinyl-widget-host {
   position: absolute;
   width: 1px;
@@ -292,6 +380,37 @@ button:not(:disabled), summary { cursor: pointer; }
 .main-content :is(th, td) { text-align: start; border-bottom: 1px solid var(--rule); padding: 0.4em 0.8em; }
 .main-content hr { border: 0; border-top: 1px solid var(--rule); margin-block: 2rem; }
 
+@media (width > 44rem) and (min-height: 35rem) {
+  .site-sidebar { display: grid; grid-template-rows: auto auto minmax(0, 1fr); overflow: clip; }
+  .site-brand { justify-self: start; }
+  .site-nav {
+    min-height: 0;
+    overflow-y: auto;
+    margin-inline: -6px;
+    padding: 6px;
+    scroll-padding-block: 6px;
+  }
+}
+
+@media (width > 44rem) and (forced-colors: none) {
+  :is(.site-sidebar, .site-nav) {
+    --scroll-thumb: transparent;
+    scrollbar-gutter: stable;
+    scrollbar-width: thin;
+    scrollbar-color: var(--scroll-thumb) transparent;
+  }
+  :is(.site-sidebar, .site-nav):is(:hover, :focus-within) { --scroll-thumb: #65716f; }
+
+  /* Blink and WebKit expose the scrollbar buttons separately. */
+  @supports selector(::-webkit-scrollbar) {
+    :is(.site-sidebar, .site-nav) { scrollbar-width: auto; scrollbar-color: auto; }
+    :is(.site-sidebar, .site-nav)::-webkit-scrollbar { width: 5px; }
+    :is(.site-sidebar, .site-nav)::-webkit-scrollbar-track { background: transparent; }
+    :is(.site-sidebar, .site-nav)::-webkit-scrollbar-thumb { background: var(--scroll-thumb); border-radius: 3px; }
+    :is(.site-sidebar, .site-nav)::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
+  }
+}
+
 @media (max-width: 44rem) {
   .site-shell { display: block; }
   .site-sidebar {
@@ -315,10 +434,13 @@ button:not(:disabled), summary { cursor: pointer; }
   .home-intro { margin-top: 0; }
 }
 
+@media (max-width: 15rem) {
+  .vinyl-toggle { float: none; margin: 0 0 0.4rem; }
+}
+
 @media (pointer: coarse) {
   .site-nav :is(a, summary), .vinyl-track-toggle { min-height: 2.75rem; }
   .vinyl-track-toggle { min-width: 2.75rem; }
-  .vinyl-volume-input { height: 2.75rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
