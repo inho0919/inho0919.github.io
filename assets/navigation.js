@@ -12,6 +12,8 @@
   let request;
   let currentURL = new URL(location.href);
   let visibleBranch;
+  const previousProjects = new Map([["barbecue", "업무관리시스템"], ["피드뱅크", "피드-통합-솔루션"]]);
+  const previousProjectStages = new Map([["설계", "시스템-설계"], ["개발-기록", "구현"]]);
 
   function entryState() {
     return { ...history.state, kapshipEntry: session + "-" + (++sequence) };
@@ -50,10 +52,16 @@
     const groups = [...main.querySelectorAll(".topic-group[data-topic-key]")];
     const anchor = fragmentTarget(url.hash);
     const anchorGroup = anchor?.closest(".topic-group[data-topic-key]");
-    const selectedGroup = groups.find(group => group.dataset.topicKey === url.searchParams.get("topic")) ||
+    let topicKey = url.searchParams.get("topic");
+    let subtopicKey = url.searchParams.get("subtopic");
+    if (main.dataset.section === "projects") {
+      topicKey = previousProjects.get(topicKey) || topicKey;
+      subtopicKey = previousProjectStages.get(subtopicKey) || subtopicKey;
+    }
+    const selectedGroup = groups.find(group => group.dataset.topicKey === topicKey) ||
       groups.find(group => group === anchorGroup);
     const subgroups = selectedGroup ? [...selectedGroup.querySelectorAll(".subtopic-group[data-subtopic-key]")] : [];
-    const selectedSubgroup = subgroups.find(group => group.dataset.subtopicKey === url.searchParams.get("subtopic")) ||
+    const selectedSubgroup = subgroups.find(group => group.dataset.subtopicKey === subtopicKey) ||
       subgroups.find(group => group === anchor?.closest(".subtopic-group[data-subtopic-key]"));
 
     for (const group of groups) {

@@ -24,7 +24,8 @@ layout: default
         {% endif %}
         {% include category-posts.html posts=topic_posts extra=topic_copy %}
       </div>
-      {% for leaf in topic.subtopics %}
+      {% assign subtopics = site.data.blog_topics.shared_subtopics[page.section] | default: topic.subtopics %}
+      {% for leaf in subtopics %}
         {% assign leaf_key = leaf | slugify %}
         {% assign leaf_posts = topic_posts | where: "subtopic", leaf %}
         <section class="subtopic-group" id="{{ topic_key }}--{{ leaf_key }}" data-subtopic-key="{{ leaf_key }}" data-subtopic-name="{{ leaf | escape }}" hidden>

@@ -12,7 +12,8 @@
             <summary class="nav-topic-label">{{ topic.name | escape }}</summary>
             <ul class="nav-leaves">
               {% if topic_posts.size > 0 %}<li><a class="nav-leaf" href="{{ section.url | relative_url }}?topic={{ topic_key | url_encode }}">전체 글</a></li>{% endif %}
-              {% for subtopic in topic.subtopics %}
+              {% assign subtopics = site.data.blog_topics.shared_subtopics[section.key] | default: topic.subtopics %}
+              {% for subtopic in subtopics %}
                 {% assign leaf_key = subtopic | slugify %}
                 <li><a class="nav-leaf" data-subtopic-key="{{ leaf_key }}" href="{{ section.url | relative_url }}?topic={{ topic_key | url_encode }}&amp;subtopic={{ leaf_key | url_encode }}"{% if page.section == section.key and page.topic == topic.name and page.subtopic == subtopic %} aria-current="location"{% endif %}>{{ subtopic | escape }}</a></li>
               {% endfor %}

@@ -1,29 +1,18 @@
+shared_subtopics:
+  projects:
+    - 기획
+    - 시스템 설계
+    - 데이터 모델링
+    - 구현
+    - 테스트 및 검증
+    - 배포 및 운영
+
 projects:
   - name: Heaven Gate
-    subtopics:
-      - 기획
-      - 설계
-      - 개발 기록
   - name: Hell Gate
-    subtopics:
-      - 기획
-      - 설계
-      - 개발 기록
-  - name: Barbecue
-    subtopics:
-      - 기획
-      - 설계
-      - 개발 기록
+  - name: 업무관리시스템
   - name: URL 단축 서비스
-    subtopics:
-      - 기획
-      - 설계
-      - 개발 기록
-  - name: 피드뱅크
-    subtopics:
-      - 기획
-      - 설계
-      - 개발 기록
+  - name: 피드 통합 솔루션
 
 tech-notes:
   - name: Data Engineering

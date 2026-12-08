@@ -10,7 +10,7 @@ description: 데이터 수집 파이프라인과 메시지 발송 서비스를 �
   <section class="home-projects" aria-labelledby="home-projects-heading">
     <h2 id="home-projects-heading">개인 프로젝트</h2>
     <ul class="inline-projects">
-      {% assign featured = 'Heaven Gate,URL 단축 서비스,피드뱅크' | split: ',' %}
+      {% assign featured = 'Heaven Gate,URL 단축 서비스,피드 통합 솔루션' | split: ',' %}
       {% for project in featured %}
         <li><a href="{{ '/projects/' | relative_url }}?topic={{ project | slugify | url_encode }}">{{ project }}</a></li>
       {% endfor %}
