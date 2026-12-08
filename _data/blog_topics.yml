@@ -37,7 +37,7 @@ tech-notes:
       - Java
       - Spring Boot
       - REST API
-      - Socket
+      - Sockets
       - OAuth
   - name: Infra
     subtopics:

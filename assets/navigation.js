@@ -19,7 +19,8 @@
       ["api-설계와-연동", "rest-api"],
       ["인증과-권한", "oauth"],
       ["php-리팩터링", "php"],
-      ["소켓", "socket"]
+      ["소켓", "sockets"],
+      ["socket", "sockets"]
     ])],
     ["infra", new Map([
       ["서비스-배포", "ci-cd"],
