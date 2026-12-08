@@ -29,10 +29,16 @@ tech-notes:
       - 시각화와 리포트
   - name: Backend
     subtopics:
-      - API 설계와 연동
-      - 인증과 권한
-      - 웹 애플리케이션
-      - PHP 리팩터링
+      - PHP
+      - CodeIgniter3
+      - Laravel
+      - Python
+      - Flask
+      - Java
+      - Spring Boot
+      - REST API
+      - OAuth
+      - 소켓
   - name: Infra
     subtopics:
       - Docker
