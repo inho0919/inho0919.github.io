@@ -11,6 +11,7 @@ GitHub Pages와 Jekyll로 운영하는 한국어 기술 블로그입니다. 디�
    ---
    section: tech-notes
    topic: Data Engineering
+   subtopic: 데이터 수집
    title: "글 제목"
    description: "글에서 다룬 내용을 한 줄로 요약합니다."
    ---
@@ -20,7 +21,7 @@ GitHub Pages와 Jekyll로 운영하는 한국어 기술 블로그입니다. 디�
    본문을 여기에 작성합니다.
    ```
 
-3. `section`에는 `projects`, `tech-notes`, `ai-ax`, `interests` 중 하나를 입력하고, `topic`에는 해당 페이지의 중분류 이름을 적습니다. 생략한 글은 기본으로 Tech Notes에 표시합니다. 배포 브랜치에 반영하면 해당 메뉴에서 글을 읽을 수 있습니다. `_drafts/`의 글은 배포된 글 목록에 표시되지 않습니다.
+3. `section`에는 `projects`, `tech-notes`, `ai-ax`, `interests` 중 하나를 입력합니다. `topic`과 `subtopic`은 `_data/blog_topics.yml`의 중분류와 소분류 이름을 그대로 사용합니다. 소분류를 생략한 글도 중분류와 대분류 전체 목록에서 읽을 수 있습니다. 분류를 모두 생략하면 Tech Notes에 표시합니다.
 
 ## 로컬 미리보기
 

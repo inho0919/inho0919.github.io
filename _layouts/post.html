@@ -3,7 +3,9 @@ layout: default
 ---
 {% assign section_menu = site.data.navigation | where: "key", page.section | first %}
 <article class="post">
-  {% if section_menu %}<a class="back-link" href="{{ section_menu.url | relative_url }}">← {{ section_menu.name }}</a>{% endif %}
+  {% if section_menu %}
+    <a class="back-link" href="{{ section_menu.url | relative_url }}{% if page.topic %}?topic={{ page.topic | slugify | url_encode }}{% if page.subtopic %}&amp;subtopic={{ page.subtopic | slugify | url_encode }}{% endif %}{% endif %}">← {{ page.subtopic | default: page.topic | default: section_menu.name | escape }}</a>
+  {% endif %}
   <header class="post-header">
     <h1>{{ page.title | escape }}</h1>
     {% if page.description %}<p class="intro">{{ page.description | escape }}</p>{% endif %}

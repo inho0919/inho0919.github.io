@@ -6,9 +6,10 @@
     <meta name="color-scheme" content="dark">
     <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
     <meta name="description" content="{{ page.description | default: site.description | strip_html | normalize_whitespace | escape }}">
-    <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
-    <script defer src="{{ '/assets/navigation.js' | relative_url }}"></script>
-    <script defer src="{{ '/assets/player.js' | relative_url }}"></script>
+    {% assign asset_version = site.time | date: '%s' %}
+    <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ asset_version }}">
+    <script defer src="{{ '/assets/navigation.js' | relative_url }}?v={{ asset_version }}"></script>
+    <script defer src="{{ '/assets/player.js' | relative_url }}?v={{ asset_version }}"></script>
   </head>
   <body data-site-root="{{ '/' | relative_url }}">
     <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
@@ -16,14 +17,9 @@
       <aside class="site-sidebar" aria-label="프로필과 메뉴">
         <a class="site-brand" href="{{ '/' | relative_url }}" data-nav="home" aria-label="Kapship 홈"{% if page.section == 'home' %} aria-current="page"{% endif %}>Kapship</a>
         {% include vinyl-player.html %}
-        <nav class="site-nav" aria-label="주 메뉴">
-          {% for item in site.data.navigation %}
-            <a href="{{ item.url | relative_url }}" data-nav="{{ item.key }}"{% if page.section == item.key %} aria-current="page"{% endif %}>{{ item.name }}</a>
-          {% endfor %}
-          <a href="https://github.com/inho0919" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-        </nav>
+        {% include sidebar-nav.html %}
       </aside>
-      <main class="main-content" id="main-content" tabindex="-1" data-section="{{ page.section | escape }}">
+      <main class="main-content" id="main-content" tabindex="-1" data-section="{{ page.section | escape }}"{% if page.topic %} data-topic-key="{{ page.topic | slugify }}"{% endif %}{% if page.subtopic %} data-subtopic-key="{{ page.subtopic | slugify }}"{% endif %}>
         {{ content }}
       </main>
     </div>

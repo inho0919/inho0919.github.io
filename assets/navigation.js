@@ -11,6 +11,7 @@
   let sequence = 0;
   let request;
   let currentURL = new URL(location.href);
+  let visibleBranch;
 
   function entryState() {
     return { ...history.state, kapshipEntry: session + "-" + (++sequence) };
@@ -36,19 +37,78 @@
     const description = document.querySelector('meta[name="description"]');
     const nextDescription = page.querySelector('meta[name="description"]');
     if (description && nextDescription) description.content = nextDescription.content;
+  }
+
+  function fragmentTarget(hash) {
+    if (!hash) return null;
+    let id = hash.slice(1);
+    try { id = decodeURIComponent(id); } catch { /* Use the literal fragment. */ }
+    return document.getElementById(id) || document.getElementsByName(id)[0];
+  }
+
+  function updateCategory(url) {
+    const groups = [...main.querySelectorAll(".topic-group[data-topic-key]")];
+    const anchor = fragmentTarget(url.hash);
+    const anchorGroup = anchor?.closest(".topic-group[data-topic-key]");
+    const selectedGroup = groups.find(group => group.dataset.topicKey === url.searchParams.get("topic")) ||
+      groups.find(group => group === anchorGroup);
+    const subgroups = selectedGroup ? [...selectedGroup.querySelectorAll(".subtopic-group[data-subtopic-key]")] : [];
+    const selectedSubgroup = subgroups.find(group => group.dataset.subtopicKey === url.searchParams.get("subtopic")) ||
+      subgroups.find(group => group === anchor?.closest(".subtopic-group[data-subtopic-key]"));
+
+    for (const group of groups) {
+      group.hidden = group !== selectedGroup;
+      const overview = group.querySelector("[data-topic-overview]");
+      if (overview) overview.hidden = Boolean(selectedSubgroup);
+      for (const subgroup of group.querySelectorAll(".subtopic-group[data-subtopic-key]")) {
+        subgroup.hidden = subgroup !== selectedSubgroup;
+      }
+    }
+    for (const overview of main.querySelectorAll(".section-overview, [data-section-overview]")) {
+      overview.hidden = Boolean(selectedGroup);
+    }
+
+    const heading = main.querySelector("[data-section-title]");
+    if (heading) {
+      const sectionName = heading.dataset.sectionTitle;
+      const topicName = selectedGroup?.dataset.topicName;
+      heading.textContent = selectedSubgroup?.dataset.subtopicName || topicName || sectionName;
+      const path = main.querySelector("[data-category-path]");
+      if (path) {
+        path.hidden = !selectedGroup;
+        path.textContent = selectedGroup ? [sectionName, selectedSubgroup && topicName].filter(Boolean).join(" / ") : "";
+      }
+    }
+    updateSidebar(main.dataset.section, selectedGroup?.dataset.topicKey || main.dataset.topicKey,
+      selectedSubgroup?.dataset.subtopicKey || main.dataset.subtopicKey, Boolean(selectedSubgroup));
+  }
+
+  function updateSidebar(sectionKey, topicKey, subtopicKey, onListing) {
+    const branch = [sectionKey, topicKey, subtopicKey].join("/");
+    for (const section of document.querySelectorAll("details.nav-section[data-section-key]")) {
+      const inSection = section.dataset.sectionKey === sectionKey;
+      if (inSection && branch !== visibleBranch) section.open = true;
+      for (const topic of section.querySelectorAll("details.nav-topic[data-topic-key]")) {
+        const inTopic = inSection && topic.dataset.topicKey === topicKey;
+        if (inTopic && branch !== visibleBranch) topic.open = true;
+        for (const leaf of topic.querySelectorAll("a.nav-leaf[data-subtopic-key]")) {
+          if (inTopic && leaf.dataset.subtopicKey === subtopicKey) {
+            leaf.setAttribute("aria-current", onListing ? "page" : "location");
+          } else {
+            leaf.removeAttribute("aria-current");
+          }
+        }
+      }
+    }
+    visibleBranch = branch;
     for (const link of document.querySelectorAll("a[data-nav]")) {
-      if (link.dataset.nav === main.dataset.section) link.setAttribute("aria-current", "page");
+      if (link.dataset.nav === sectionKey) link.setAttribute("aria-current", "page");
       else link.removeAttribute("aria-current");
     }
   }
 
   function focusAndScroll(hash, savedPosition) {
-    let target;
-    if (hash) {
-      let id = hash.slice(1);
-      try { id = decodeURIComponent(id); } catch { /* Use the literal fragment. */ }
-      target = document.getElementById(id) || document.getElementsByName(id)[0];
-    }
+    const target = fragmentTarget(hash);
     const focusTarget = target instanceof HTMLElement ? target : main;
     if (target && focusTarget.tabIndex < 0 && !focusTarget.hasAttribute("tabindex")) {
       focusTarget.setAttribute("tabindex", "-1");
@@ -57,7 +117,7 @@
     focusTarget.focus({ preventScroll: true });
     if (savedPosition) window.scrollTo(savedPosition.x, savedPosition.y);
     else if (target) target.scrollIntoView();
-    else window.scrollTo(0, 0);
+    else main.scrollIntoView({ block: "start" });
   }
 
   async function navigate(url, isBackOrForward) {
@@ -68,7 +128,7 @@
     let nextMain;
 
     try {
-      if (currentURL.pathname !== url.pathname || currentURL.search !== url.search) {
+      if (currentURL.pathname !== url.pathname) {
         main.setAttribute("aria-busy", "true");
         const response = await fetch(url, {
           signal: controller.signal,
@@ -80,6 +140,9 @@
         }
         const finalURL = new URL(response.url);
         if (!isPage(finalURL)) throw new Error("Unsupported destination");
+        if (!finalURL.search && finalURL.pathname.replace(/\/$/, "") === url.pathname.replace(/\/$/, "")) {
+          finalURL.search = url.search;
+        }
         finalURL.hash = url.hash;
         url = finalURL;
         page = new DOMParser().parseFromString(await response.text(), "text/html");
@@ -100,7 +163,11 @@
       }
       activeEntry = history.state.kapshipEntry;
       currentURL = url;
-      if (nextMain) changeMain(page, nextMain);
+      if (nextMain) {
+        visibleBranch = undefined;
+        changeMain(page, nextMain);
+      }
+      updateCategory(url);
       focusAndScroll(url.hash, isBackOrForward ? positions.get(activeEntry) : null);
     } catch {
       if (controller.signal.aborted) return;
@@ -113,6 +180,8 @@
       }
     }
   }
+
+  updateCategory(currentURL);
 
   document.addEventListener("click", (event) => {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey ||
