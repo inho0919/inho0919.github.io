@@ -22,6 +22,11 @@
       ["배치-파이프라인", "airflow"],
       ["메시징과-스트리밍", "kafka"]
     ])],
+    ["data-analytics", new Map([
+      ["탐색적-데이터-분석", "eda"],
+      ["지표-정의와-검증", "statistics"],
+      ["시각화와-리포트", "data-studio"]
+    ])],
     ["backend", new Map([
       ["api-설계와-연동", "rest-api"],
       ["인증과-권한", "oauth"],

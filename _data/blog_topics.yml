@@ -26,9 +26,9 @@ tech-notes:
       - Hadoop
   - name: Data Analytics
     subtopics:
-      - 탐색적 데이터 분석
-      - 지표 정의와 검증
-      - 시각화와 리포트
+      - EDA
+      - Statistics
+      - Data Studio
   - name: Backend
     subtopics:
       - PHP
