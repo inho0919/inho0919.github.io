@@ -7,6 +7,6 @@ permalink: /interests/
 
 ## 음악
 
-KAALFORM이라는 이름으로 음악을 만듭니다.
+SoundCloud에 Kapship이라는 이름으로 곡을 올립니다.
 
-[Itaewon Syndrome · SoundCloud ↗](https://soundcloud.com/kapships/itaewon-syndrome)
+[SoundCloud에서 Itaewon Syndrome 듣기](https://soundcloud.com/kapships/itaewon-syndrome)
