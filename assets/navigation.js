@@ -84,7 +84,7 @@
       const path = main.querySelector("[data-category-path]");
       if (path) {
         path.hidden = !selectedGroup;
-        path.textContent = selectedGroup ? [sectionName, selectedSubgroup && topicName].filter(Boolean).join(" / ") : "";
+        path.textContent = selectedGroup ? [sectionName, selectedSubgroup && topicName].filter(Boolean).join(" > ") : "";
       }
     }
     updateSidebar(main.dataset.section, selectedGroup?.dataset.topicKey || main.dataset.topicKey,
