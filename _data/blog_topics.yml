@@ -41,9 +41,16 @@ tech-notes:
       - OAuth
   - name: Infra
     subtopics:
+      - Linux
+      - Shell
+      - Apache
+      - Nginx
+      - SSL
       - Docker
-      - 서비스 배포
-      - 로그와 모니터링
+      - Cloud Computing
+      - CI/CD
+      - Networking
+      - Health Check
   - name: AdTech
     subtopics:
       - 매체 스크립트
