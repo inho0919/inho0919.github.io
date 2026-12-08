@@ -53,14 +53,14 @@ tech-notes:
       - Health Check
   - name: AdTech
     subtopics:
-      - Ad Platform Scripts
-      - Product Feeds
-      - Static Crawling
-      - Dynamic Crawling
+      - Trackers
+      - Feeds
+      - Scraping (Static)
+      - Scraping (Dynamic)
       - SEO
       - Reports
-      - Campaign Scheduler
-      - Other Solutions
+      - Scheduler
+      - Others
 
 ai-ax:
   - name: LLM Engineering
