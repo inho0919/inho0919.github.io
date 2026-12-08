@@ -9,6 +9,8 @@ GitHub Pages와 Jekyll로 운영하는 한국어 기술 블로그입니다. 디�
 
    ```markdown
    ---
+   section: tech-notes
+   topic: Data Engineering
    title: "글 제목"
    description: "글에서 다룬 내용을 한 줄로 요약합니다."
    ---
@@ -18,7 +20,7 @@ GitHub Pages와 Jekyll로 운영하는 한국어 기술 블로그입니다. 디�
    본문을 여기에 작성합니다.
    ```
 
-3. 변경 사항을 배포 브랜치에 커밋하면 홈에 최신 글부터 나타납니다. `_drafts/`의 글은 배포된 글 목록에 표시되지 않습니다.
+3. `section`에는 `projects`, `tech-notes`, `ai-ax`, `interests` 중 하나를 입력하고, `topic`에는 해당 페이지의 중분류 이름을 적습니다. 생략한 글은 기본으로 Tech Notes에 표시합니다. 배포 브랜치에 반영하면 해당 메뉴에서 글을 읽을 수 있습니다. `_drafts/`의 글은 배포된 글 목록에 표시되지 않습니다.
 
 ## 로컬 미리보기
 

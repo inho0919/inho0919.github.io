@@ -1,0 +1,31 @@
+---
+layout: default
+---
+<article class="section-page">
+  <h1>{{ page.title | escape }}</h1>
+  {% assign section_posts = site.posts | where: "section", page.section %}
+  {% if page.topics %}
+    <ul class="section-index">
+      {% for topic in page.topics %}
+        <li id="{{ topic | slugify }}">
+          <h2>{{ topic | escape }}</h2>
+          {% assign topic_posts = section_posts | where: "topic", topic %}
+          {% if topic_posts.size > 0 %}
+            <ul class="post-list">
+              {% for post in topic_posts %}{% include post-item.html post=post %}{% endfor %}
+            </ul>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+  <div class="prose">{{ content }}</div>
+  {% capture remaining_posts %}{% for post in section_posts %}{% unless page.topics contains post.topic %}{% include post-item.html post=post %}{% endunless %}{% endfor %}{% endcapture %}
+  {% assign remaining_posts = remaining_posts | strip %}
+  {% if remaining_posts != empty %}
+    <section class="section-posts" aria-label="글 목록">
+      <h2>글 목록</h2>
+      <ul class="post-list">{{ remaining_posts }}</ul>
+    </section>
+  {% endif %}
+</article>

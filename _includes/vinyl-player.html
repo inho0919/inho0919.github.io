@@ -1,0 +1,24 @@
+{% assign track_url = 'https://soundcloud.com/kapships/itaewon-syndrome' %}
+<section class="vinyl-player" data-playing="false" aria-label="음악 플레이어">
+  <button class="vinyl-toggle" type="button" aria-label="Itaewon Syndrome 재생" aria-pressed="false" disabled>
+    <span class="vinyl-disc" aria-hidden="true">
+      <span class="vinyl-label">
+        <span class="vinyl-monogram">K.</span>
+        <img class="vinyl-avatar" src="https://github.com/inho0919.png?size=160" alt="" width="80" height="80">
+      </span>
+    </span>
+  </button>
+  <div class="vinyl-track">
+    <button class="vinyl-track-toggle" type="button" aria-label="Itaewon Syndrome 재생" aria-pressed="false" disabled>
+      <span class="vinyl-play-symbol" aria-hidden="true">▶</span>
+    </button>
+    <div class="vinyl-track-meta">
+      <a class="vinyl-track-title" href="{{ track_url }}" target="_blank" rel="noopener noreferrer">Itaewon Syndrome</a>
+      <span class="vinyl-artist">KAALFORM</span>
+    </div>
+  </div>
+  <details class="vinyl-widget-details" hidden>
+    <summary>SoundCloud 플레이어</summary>
+    <iframe class="vinyl-widget" title="SoundCloud에서 KAALFORM의 Itaewon Syndrome 듣기" width="100%" height="166" allow="autoplay" data-widget-src="https://w.soundcloud.com/player/?url={{ track_url | url_encode }}&amp;auto_play=true&amp;color=%239ad3cf&amp;show_artwork=false&amp;show_playcount=false&amp;visual=false"></iframe>
+  </details>
+</section>

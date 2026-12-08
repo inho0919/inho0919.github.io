@@ -1,0 +1,12 @@
+- key: projects
+  name: Projects
+  url: /projects/
+- key: tech-notes
+  name: Tech Notes
+  url: /tech-notes/
+- key: ai-ax
+  name: AI / AX
+  url: /ai-ax/
+- key: interests
+  name: Interests
+  url: /interests/

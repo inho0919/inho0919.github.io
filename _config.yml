@@ -12,6 +12,7 @@ defaults:
       type: posts
     values:
       layout: post
+      section: tech-notes
 exclude:
   - README.md
   - Gemfile

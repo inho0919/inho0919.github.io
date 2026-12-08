@@ -1,13 +1,12 @@
 ---
 layout: default
 ---
+{% assign section_menu = site.data.navigation | where: "key", page.section | first %}
 <article class="post">
-  <a class="back-link" href="{{ '/' | relative_url }}#posts">← 글 목록</a>
+  {% if section_menu %}<a class="back-link" href="{{ section_menu.url | relative_url }}">← {{ section_menu.name }}</a>{% endif %}
   <header class="post-header">
     <h1>{{ page.title | escape }}</h1>
     {% if page.description %}<p class="intro">{{ page.description | escape }}</p>{% endif %}
   </header>
-  <div class="post-content">
-    {{ content }}
-  </div>
+  <div class="post-content prose">{{ content }}</div>
 </article>
