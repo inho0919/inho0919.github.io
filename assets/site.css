@@ -143,7 +143,7 @@ button:not(:disabled), summary { cursor: pointer; }
   color: var(--ink);
   border: 0;
 }
-.vinyl-toggle { display: grid; width: fit-content; max-width: 100%; border-radius: 50%; }
+.vinyl-toggle { display: grid; width: fit-content; max-width: 100%; margin-inline: auto; border-radius: 50%; }
 .vinyl-disc {
   position: relative;
   display: grid;
@@ -191,6 +191,7 @@ button:not(:disabled), summary { cursor: pointer; }
 
 .vinyl-track {
   display: flex;
+  justify-content: center;
   align-items: flex-start;
   gap: 0.4rem;
   margin-top: 0.65rem;
@@ -213,6 +214,7 @@ button:not(:disabled), summary { cursor: pointer; }
   align-items: center;
   gap: 0.35rem;
   max-width: 15rem;
+  margin-inline: auto;
   margin-top: 0.4rem;
   color: var(--muted);
   font-size: 0.8rem;
@@ -431,21 +433,15 @@ button:not(:disabled), summary { cursor: pointer; }
     border-right: 0;
     border-bottom: 1px solid var(--rule);
   }
-  .vinyl-player { display: flow-root; margin-top: 0.7rem; }
-  .vinyl-toggle { float: left; margin-right: 0.9rem; }
+  .vinyl-player { margin-top: 0.7rem; }
   .vinyl-disc { width: 4.75rem; }
-  .vinyl-track { margin: 0; }
-  .vinyl-volume { clear: both; padding-top: 0.35rem; }
+  .vinyl-track { margin-top: 0.35rem; }
   .site-nav { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0 1rem; margin-top: 0.5rem; }
   .site-nav > details { min-width: 0; max-width: 100%; }
   .site-nav > details[open] { flex-basis: 100%; }
   .site-nav > .nav-external { padding-inline-start: 0; }
   .main-content { padding-block: 2.25rem 3.5rem; }
   .home-intro { margin-top: 0; }
-}
-
-@media (max-width: 15rem) {
-  .vinyl-toggle { float: none; margin: 0 0 0.4rem; }
 }
 
 @media (pointer: coarse) {
