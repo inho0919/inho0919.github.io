@@ -14,6 +14,12 @@
   let visibleBranch;
   const previousProjects = new Map([["barbecue", "업무관리시스템"], ["피드뱅크", "피드-통합-솔루션"]]);
   const previousProjectStages = new Map([["설계", "시스템-설계"], ["개발-기록", "구현"]]);
+  const previousAdTechSubtopics = new Map([
+    ["광고-매체-api", "리포트"],
+    ["광고-성과와-전환-측정", "리포트"],
+    ["상품-피드", "피드"],
+    ["랜딩-페이지", "기타-솔루션"]
+  ]);
 
   function entryState() {
     return { ...history.state, kapshipEntry: session + "-" + (++sequence) };
@@ -57,6 +63,8 @@
     if (main.dataset.section === "projects") {
       topicKey = previousProjects.get(topicKey) || topicKey;
       subtopicKey = previousProjectStages.get(subtopicKey) || subtopicKey;
+    } else if (main.dataset.section === "tech-notes" && topicKey === "adtech") {
+      subtopicKey = previousAdTechSubtopics.get(subtopicKey) || subtopicKey;
     }
     const selectedGroup = groups.find(group => group.dataset.topicKey === topicKey) ||
       groups.find(group => group === anchorGroup);
