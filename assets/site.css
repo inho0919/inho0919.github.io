@@ -186,6 +186,11 @@ button:not(:disabled), summary { cursor: pointer; }
 .vinyl-track-toggle { min-width: 2rem; min-height: 2rem; }
 .vinyl-track-toggle:hover:not(:disabled) { color: var(--accent); }
 .vinyl-track-toggle:disabled { color: var(--muted); }
+.vinyl-track-toggle[aria-pressed="true"] .vinyl-play-symbol {
+  width: 10px;
+  height: 12px;
+  border-inline: 3px solid currentColor;
+}
 .vinyl-track-meta { display: grid; min-width: 0; align-content: center; }
 .vinyl-track-title { color: var(--ink); font-size: 0.925rem; text-decoration: none; }
 .vinyl-track-title:hover { text-decoration: underline; }

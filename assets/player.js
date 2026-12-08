@@ -46,7 +46,7 @@
   });
   function reflectPlayback(playing) {
     player.dataset.playing = String(playing);
-    symbol.textContent = playing ? "Ⅱ" : "▶";
+    symbol.textContent = playing ? "" : "▶";
     for (const button of controls) button.setAttribute("aria-pressed", String(playing));
   }
 
