@@ -26,10 +26,17 @@
       ["로그와-모니터링", "health-check"]
     ])],
     ["adtech", new Map([
-      ["광고-매체-api", "리포트"],
-      ["광고-성과와-전환-측정", "리포트"],
-      ["상품-피드", "피드"],
-      ["랜딩-페이지", "기타-솔루션"]
+      ["매체-스크립트", "ad-platform-scripts"],
+      ["피드", "product-feeds"],
+      ["정적-크롤링", "static-crawling"],
+      ["동적-크롤링", "dynamic-crawling"],
+      ["리포트", "reports"],
+      ["매체-on-off-스케줄러", "campaign-scheduler"],
+      ["기타-솔루션", "other-solutions"],
+      ["광고-매체-api", "reports"],
+      ["광고-성과와-전환-측정", "reports"],
+      ["상품-피드", "product-feeds"],
+      ["랜딩-페이지", "other-solutions"]
     ])]
   ]);
 
