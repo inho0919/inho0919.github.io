@@ -18,11 +18,11 @@
     </div>
   </div>
   <div class="vinyl-volume">
-    <label class="vinyl-volume-label" for="vinyl-volume">볼륨</label>
+    <span class="vinyl-volume-mark" aria-hidden="true">−</span>
     <span class="vinyl-fader">
-      <input class="vinyl-volume-input" id="vinyl-volume" type="range" min="0" max="100" step="1" value="20" aria-valuetext="20%" disabled>
+      <input class="vinyl-volume-input" id="vinyl-volume" type="range" min="0" max="100" step="1" value="20" aria-label="볼륨" aria-valuetext="20%" disabled>
     </span>
-    <output class="vinyl-volume-value" for="vinyl-volume" aria-live="off">20%</output>
+    <span class="vinyl-volume-mark" aria-hidden="true">+</span>
   </div>
   <div class="vinyl-widget-host" aria-hidden="true" inert>
     <iframe class="vinyl-widget" tabindex="-1" title="SoundCloud에서 Kapship의 Itaewon Syndrome 듣기" width="166" height="166" allow="autoplay" data-widget-src="https://w.soundcloud.com/player/?url={{ track_url | url_encode }}&amp;auto_play=false&amp;color=%239ad3cf&amp;show_artwork=false&amp;show_playcount=false&amp;visual=false"></iframe>

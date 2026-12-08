@@ -200,13 +200,7 @@ button:not(:disabled), summary { cursor: pointer; }
   color: var(--muted);
   font-size: 0.8rem;
 }
-.vinyl-volume-label, .vinyl-volume-value { white-space: nowrap; }
-.vinyl-volume-value {
-  min-width: 4ch;
-  text-align: end;
-  font: 0.78rem/1.4 var(--mono);
-  font-variant-numeric: tabular-nums;
-}
+.vinyl-volume-mark { font: 1rem/1 var(--mono); }
 .vinyl-fader { position: relative; display: grid; min-width: 0; align-items: center; }
 .vinyl-volume-input {
   position: relative;

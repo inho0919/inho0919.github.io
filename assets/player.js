@@ -10,7 +10,6 @@
   const controls = player.querySelectorAll(".vinyl-toggle, .vinyl-track-toggle");
   const symbol = player.querySelector(".vinyl-play-symbol");
   const range = player.querySelector(".vinyl-volume-input");
-  const output = player.querySelector(".vinyl-volume-value");
   const volumeKey = "kapship.player.volume";
   let volume = Number(range.defaultValue);
   let applyVolumeToWidget;
@@ -26,7 +25,6 @@
   function displayVolume() {
     range.value = String(volume);
     range.setAttribute("aria-valuetext", volume + "%");
-    output.value = volume + "%";
   }
 
   displayVolume();
