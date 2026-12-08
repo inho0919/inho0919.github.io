@@ -18,7 +18,7 @@
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   --serif: Georgia, "Nanum Myeongjo", "AppleMyungjo", Batang, "바탕", serif;
   --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-  --rail-width: clamp(12.5rem, 18vw, 15rem);
+  --rail-width: clamp(14.5rem, 21vw, 18rem);
   --space-x: clamp(1.5rem, 5vw, 5.5rem);
 }
 
