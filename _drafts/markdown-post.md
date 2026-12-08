@@ -2,7 +2,7 @@
 layout: post
 section: tech-notes
 topic: Data Engineering
-subtopic: 데이터 수집
+subtopic: ETL / ELT
 title: "글 제목"
 description: "다루는 질문과 글의 핵심을 한 문장으로 적습니다."
 ---

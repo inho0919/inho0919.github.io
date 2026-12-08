@@ -11,7 +11,7 @@ GitHub Pages와 Jekyll로 운영하는 한국어 기술 블로그입니다. 디�
    ---
    section: tech-notes
    topic: Data Engineering
-   subtopic: 데이터 수집
+   subtopic: ETL / ELT
    title: "글 제목"
    description: "글에서 다룬 내용을 한 줄로 요약합니다."
    ---

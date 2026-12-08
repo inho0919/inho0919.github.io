@@ -17,11 +17,13 @@ projects:
 tech-notes:
   - name: Data Engineering
     subtopics:
-      - 데이터 수집
-      - 데이터 가공과 적재
-      - 데이터베이스
-      - 배치 파이프라인
-      - 메시징과 스트리밍
+      - ETL / ELT
+      - Database
+      - Data Warehouse
+      - Airflow
+      - Kafka
+      - Spark
+      - Hadoop
   - name: Data Analytics
     subtopics:
       - 탐색적 데이터 분석
@@ -48,6 +50,7 @@ tech-notes:
       - SSL
       - Docker
       - Cloud Computing
+      - Git
       - CI/CD
       - Networking
       - Health Check

@@ -15,6 +15,13 @@
   const previousProjects = new Map([["barbecue", "업무관리시스템"], ["피드뱅크", "피드-통합-솔루션"]]);
   const previousProjectStages = new Map([["설계", "시스템-설계"], ["개발-기록", "구현"]]);
   const previousTechSubtopics = new Map([
+    ["data-engineering", new Map([
+      ["데이터-수집", "etl-elt"],
+      ["데이터-가공과-적재", "etl-elt"],
+      ["데이터베이스", "database"],
+      ["배치-파이프라인", "airflow"],
+      ["메시징과-스트리밍", "kafka"]
+    ])],
     ["backend", new Map([
       ["api-설계와-연동", "rest-api"],
       ["인증과-권한", "oauth"],
