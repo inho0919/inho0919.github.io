@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Yesteryear";
+  src: url("fonts/yesteryear/Yesteryear-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   color-scheme: dark;
   --paper: #1b2023;
@@ -70,13 +78,17 @@ button:not(:disabled), summary { cursor: pointer; }
 }
 
 .site-brand {
-  display: inline-block;
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  padding-inline: 0.25em;
   color: var(--ink);
-  font: 650 clamp(1.4rem, 2vw, 1.78rem)/1.25 var(--sans);
-  letter-spacing: -0.045em;
+  font: 400 clamp(2.25rem, 3vw, 2.75rem)/1.15 "Yesteryear", cursive;
+  font-synthesis: none;
+  text-align: center;
   text-decoration: none;
 }
-.site-brand:hover { color: var(--accent); }
 
 .site-nav {
   margin-top: 1.5rem;
@@ -381,7 +393,6 @@ button:not(:disabled), summary { cursor: pointer; }
 
 @media (width > 44rem) and (min-height: 35rem) {
   .site-sidebar { display: grid; grid-template-rows: auto auto minmax(0, 1fr); overflow: clip; }
-  .site-brand { justify-self: start; }
   .site-nav {
     min-height: 0;
     overflow-y: auto;
