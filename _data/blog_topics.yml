@@ -66,88 +66,41 @@ tech-notes:
       - Others
 
 ai-ax:
+  - name: MLOps
+    subtopics:
+      - Training Pipelines
+      - Experiment Tracking
+      - Model Registry
+      - Model Serving
+      - Model Monitoring
+  - name: ML Engineering
+    subtopics:
+      - Dataset Design
+      - Feature Engineering
+      - Model Selection
+      - Model Training
+      - Model Tuning
   - name: LLM Engineering
     subtopics:
-      - 프롬프트 엔지니어링
-      - 컨텍스트 엔지니어링
-      - 프롬프트 체이닝
-      - Few-shot 프롬프팅
-      - 구조화 출력(JSON Schema)
-      - 컨텍스트 압축과 요약
-      - 컨텍스트 및 프롬프트 캐싱
-      - RAG(검색 증강 생성)
-      - 문서 청킹
-      - 임베딩
-      - 벡터 검색
-      - 하이브리드 검색
-      - 리랭킹
-      - GraphRAG와 지식 그래프
-      - 파인튜닝
-      - LoRA와 QLoRA
-      - 지식 증류
-  - name: AI Agents
+      - Prompting
+      - Context Engineering
+      - RAG
+      - Structured Output
+      - Fine-Tuning
+  - name: Agent Engineering
     subtopics:
-      - 하네스 엔지니어링
-      - 루프 엔지니어링
-      - 랄프 루프
-      - 도구 호출(Function Calling)
+      - Harness Design
+      - Agent Loops
+      - Tool Calling
       - MCP
-      - 에이전트 스킬
-      - 에이전트 훅
-      - 서브에이전트
-      - 멀티 에이전트 오케스트레이션
-      - 에이전트 간 작업 인계(Handoff)
-      - 에이전트 간 통신(A2A)
-      - 작업 계획과 분해
-      - 에이전트 메모리
-      - 검토 및 수정 루프
-      - 사람의 검토와 승인
-      - 브라우저 및 컴퓨터 사용 에이전트
-      - 코딩 에이전트
-  - name: Machine Learning & Multimodal AI
+      - Multi-Agent
+  - name: AI Evaluation
     subtopics:
-      - 시계열 예측
-      - 이상 탐지
-      - 분류와 회귀 모델
-      - 군집화
-      - 추천 시스템
-      - 랭킹 모델
-      - 강화학습
-      - 컴퓨터 비전
-      - 이미지 분류와 객체 탐지
-      - OCR과 문서 정보 추출
-      - 음성 인식(STT)
-      - 음성 합성(TTS)
-      - 보컬과 반주 분리
-      - 이미지 및 영상 생성
-      - 음악 및 오디오 생성
-      - 멀티모달 AI
-  - name: AI Evaluation & Operations
-    subtopics:
-      - LLM 모델 비교
-      - LLM 평가(Evals)
-      - LLM을 활용한 평가(LLM-as-a-Judge)
-      - 평가 데이터셋과 벤치마크 설계
-      - 모델 라우팅
-      - 모델 양자화
-      - 로컬 LLM 실행과 서빙
-      - 추론 속도와 비용 최적화
-      - 가드레일과 권한 제어
-      - 프롬프트 인젝션 방어
-      - 환각 평가와 근거 검증
-      - 에이전트 실행 추적(Tracing)
-      - LLMOps와 운영 모니터링
-      - 학습 데이터 품질과 버전 관리
-      - MLOps와 모델 배포
-      - 모델 및 데이터 드리프트 감지
-  - name: AX & Automation
-    subtopics:
-      - 자연어 기반 SQL 생성(Text-to-SQL)
-      - AI 업무 자동화
-      - AI와 RPA 연동
-      - AI 코딩과 코드 리뷰
-      - AI 테스트 케이스 생성
-      - 문서 및 보고서 자동화
+      - Eval Datasets
+      - LLM Comparison
+      - RAG Evals
+      - Agent Evals
+      - Cost & Latency
 
 interests:
   - name: 음악

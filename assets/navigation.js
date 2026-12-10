@@ -14,6 +14,35 @@
   let visibleBranch;
   const previousProjects = new Map([["barbecue", "업무관리시스템"], ["피드뱅크", "피드-통합-솔루션"]]);
   const previousProjectStages = new Map([["설계", "시스템-설계"], ["개발-기록", "구현"]]);
+  const previousAiTopics = new Map([
+    ["ai-agents", "agent-engineering"],
+    ["machine-learning-multimodal-ai", "ml-engineering"],
+    ["ai-evaluation-operations", "ai-evaluation"]
+  ]);
+  // Retired leaves without a direct successor fall back to the topic or section overview.
+  const previousAiSubtopics = new Map([
+    ["llm-engineering", [
+      ["llm-engineering", "prompting", ["프롬프트-엔지니어링", "프롬프트-체이닝", "few-shot-프롬프팅"]],
+      ["llm-engineering", "context-engineering", ["컨텍스트-엔지니어링", "컨텍스트-압축과-요약", "컨텍스트-및-프롬프트-캐싱"]],
+      ["llm-engineering", "structured-output", ["구조화-출력-json-schema"]],
+      ["llm-engineering", "rag", ["rag-검색-증강-생성", "문서-청킹", "임베딩", "벡터-검색", "하이브리드-검색", "리랭킹", "graphrag와-지식-그래프"]],
+      ["llm-engineering", "fine-tuning", ["파인튜닝", "lora와-qlora"]]
+    ]],
+    ["ai-agents", [
+      ["agent-engineering", "harness-design", ["하네스-엔지니어링", "에이전트-스킬", "에이전트-훅"]],
+      ["agent-engineering", "agent-loops", ["루프-엔지니어링", "랄프-루프", "검토-및-수정-루프"]],
+      ["agent-engineering", "tool-calling", ["도구-호출-function-calling"]],
+      ["agent-engineering", "multi-agent", ["서브에이전트", "멀티-에이전트-오케스트레이션", "에이전트-간-작업-인계-handoff", "에이전트-간-통신-a2a"]]
+    ]],
+    ["ai-evaluation-operations", [
+      ["ai-evaluation", "llm-comparison", ["llm-모델-비교"]],
+      ["ai-evaluation", "eval-datasets", ["평가-데이터셋과-벤치마크-설계"]],
+      ["ai-evaluation", "cost-latency", ["추론-속도와-비용-최적화"]],
+      ["ml-engineering", "dataset-design", ["학습-데이터-품질과-버전-관리"]],
+      ["mlops", "model-serving", ["로컬-llm-실행과-서빙", "mlops와-모델-배포"]],
+      ["mlops", "model-monitoring", ["llmops와-운영-모니터링", "모델-및-데이터-드리프트-감지"]]
+    ]]
+  ]);
   const previousTechSubtopics = new Map([
     ["data-engineering", new Map([
       ["데이터-수집", "etl-elt"],
@@ -103,6 +132,10 @@
       subtopicKey = previousProjectStages.get(subtopicKey) || subtopicKey;
     } else if (main.dataset.section === "tech-notes") {
       subtopicKey = previousTechSubtopics.get(topicKey)?.get(subtopicKey) || subtopicKey;
+    } else if (main.dataset.section === "ai-ax") {
+      const match = previousAiSubtopics.get(topicKey)?.find(([, , aliases]) => aliases.includes(subtopicKey));
+      if (match) [topicKey, subtopicKey] = match;
+      else topicKey = previousAiTopics.get(topicKey) || topicKey;
     }
     const selectedGroup = groups.find(group => group.dataset.topicKey === topicKey) ||
       groups.find(group => group === anchorGroup);
