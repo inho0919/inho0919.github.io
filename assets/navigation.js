@@ -5,13 +5,27 @@
   if (!main) return;
 
   const searchForm = document.querySelector(".site-search-form");
+  if (searchForm) searchForm.hidden = false;
+  const searchURL = searchForm && new URL(searchForm.action);
+  function isSearchPage(url) {
+    return searchURL && url.origin === searchURL.origin &&
+      url.pathname.replace(/\/$/, "") === searchURL.pathname.replace(/\/$/, "");
+  }
+
+  function readSearchQuery(url, savedQuery = "") {
+    if (!isSearchPage(url)) return "";
+    if (!url.searchParams.has("q")) return savedQuery;
+    const query = url.searchParams.get("q").trim();
+    url.searchParams.delete("q");
+    return query;
+  }
+
   function normalizeSearch(text) {
     return text.normalize("NFKC").toLowerCase();
   }
 
-  function updateSearch(url) {
+  function updateSearch(query) {
     const list = main.querySelector("[data-search-results]");
-    const query = list ? (url.searchParams.get("q") || "").trim() : "";
     if (searchForm) searchForm.elements.q.value = query;
     if (!list) return;
 
@@ -32,9 +46,12 @@
   }
 
   let currentURL = new URL(location.href);
-  updateSearch(currentURL);
-  if (!document.body.dataset.siteRoot || !window.fetch || !window.AbortController ||
-      !window.DOMParser || !history.pushState) return;
+  const initialQuery = readSearchQuery(currentURL, history.state?.kapshipSearch || "");
+  if (currentURL.href !== location.href && history.replaceState) {
+    history.replaceState({ ...history.state, kapshipSearch: initialQuery }, "", currentURL);
+  }
+  updateSearch(initialQuery);
+  if (!document.body.dataset.siteRoot) return;
 
   const siteRoot = new URL(document.body.dataset.siteRoot, location.href);
   const positions = new Map();
@@ -118,13 +135,20 @@
     ])]
   ]);
 
-  function entryState() {
-    return { ...history.state, kapshipEntry: session + "-" + (++sequence) };
+  function entryState(query) {
+    return { ...history.state, kapshipEntry: session + "-" + (++sequence), kapshipSearch: query };
   }
+
+  const canonicalURL = categoryDestination(currentURL);
+  if (canonicalURL.href !== currentURL.href) {
+    location.replace(canonicalURL.href);
+    return;
+  }
+  if (!window.fetch || !window.AbortController || !window.DOMParser || !history.pushState) return;
 
   let activeEntry = history.state?.kapshipEntry;
   if (!activeEntry) {
-    const state = entryState();
+    const state = entryState(initialQuery);
     history.replaceState(state, "", location.href);
     activeEntry = state.kapshipEntry;
   }
@@ -151,56 +175,54 @@
     return document.getElementById(id) || document.getElementsByName(id)[0];
   }
 
-  function updateCategory(url) {
-    const groups = [...main.querySelectorAll(".topic-group[data-topic-key]")];
-    const anchor = fragmentTarget(url.hash);
-    const anchorGroup = anchor?.closest(".topic-group[data-topic-key]");
-    let topicKey = url.searchParams.get("topic");
-    let subtopicKey = url.searchParams.get("subtopic");
-    if (main.dataset.section === "projects") {
+  // Migrate bookmarks created by the former category selector to their static pages.
+  function categoryDestination(url) {
+    const hasQuery = url.searchParams.has("topic") || url.searchParams.has("subtopic");
+    if (!hasQuery && !url.hash) return url;
+    const sections = document.querySelectorAll("details.nav-section[data-section-url]");
+    const section = [...sections].find(element => {
+      const root = new URL(element.dataset.sectionUrl, siteRoot);
+      return root.origin === url.origin && root.pathname.replace(/\/$/, "") === url.pathname.replace(/\/$/, "");
+    });
+    if (!section) return url;
+
+    const topics = [...section.querySelectorAll("details.nav-topic[data-topic-url]")];
+    let fragment = url.hash.slice(1);
+    try { fragment = decodeURIComponent(fragment); } catch { /* Keep the raw fragment. */ }
+    const [anchorTopic, anchorLeaf] = fragment.split("--");
+    const sectionKey = section.dataset.sectionKey;
+    const hasCategoryAnchor = topics.some(topic => topic.dataset.topicKey === anchorTopic) ||
+      (sectionKey === "projects" && previousProjects.has(anchorTopic)) ||
+      (sectionKey === "ai-ax" && previousAiTopics.has(anchorTopic));
+    if (!hasQuery && !hasCategoryAnchor) return url;
+
+    let topicKey = url.searchParams.get("topic") || anchorTopic;
+    let subtopicKey = url.searchParams.get("subtopic") || anchorLeaf;
+    if (sectionKey === "projects") {
       topicKey = previousProjects.get(topicKey) || topicKey;
       subtopicKey = previousProjectStages.get(subtopicKey) || subtopicKey;
-    } else if (main.dataset.section === "tech-notes") {
+    } else if (sectionKey === "tech-notes") {
       subtopicKey = previousTechSubtopics.get(topicKey)?.get(subtopicKey) || subtopicKey;
-    } else if (main.dataset.section === "ai-ax") {
+    } else if (sectionKey === "ai-ax") {
       const match = previousAiSubtopics.get(topicKey)?.find(([, , aliases]) => aliases.includes(subtopicKey));
       if (match) [topicKey, subtopicKey] = match;
       else topicKey = previousAiTopics.get(topicKey) || topicKey;
     }
-    const selectedGroup = groups.find(group => group.dataset.topicKey === topicKey) ||
-      groups.find(group => group === anchorGroup);
-    const subgroups = selectedGroup ? [...selectedGroup.querySelectorAll(".subtopic-group[data-subtopic-key]")] : [];
-    const selectedSubgroup = subgroups.find(group => group.dataset.subtopicKey === subtopicKey) ||
-      subgroups.find(group => group === anchor?.closest(".subtopic-group[data-subtopic-key]"));
-
-    for (const group of groups) {
-      group.hidden = group !== selectedGroup;
-      const overview = group.querySelector("[data-topic-overview]");
-      if (overview) overview.hidden = Boolean(selectedSubgroup);
-      for (const subgroup of group.querySelectorAll(".subtopic-group[data-subtopic-key]")) {
-        subgroup.hidden = subgroup !== selectedSubgroup;
-      }
-    }
-    for (const overview of main.querySelectorAll(".section-overview, [data-section-overview]")) {
-      overview.hidden = Boolean(selectedGroup);
-    }
-
-    const heading = main.querySelector("[data-section-title]");
-    if (heading) {
-      const sectionName = heading.dataset.sectionTitle;
-      const topicName = selectedGroup?.dataset.topicName;
-      heading.textContent = selectedSubgroup?.dataset.subtopicName || topicName || sectionName;
-      const path = main.querySelector("[data-category-path]");
-      if (path) {
-        path.hidden = !selectedGroup;
-        path.textContent = selectedGroup ? [sectionName, selectedSubgroup && topicName].filter(Boolean).join(" > ") : "";
-      }
-    }
-    updateSidebar(main.dataset.section, selectedGroup?.dataset.topicKey || main.dataset.topicKey,
-      selectedSubgroup?.dataset.subtopicKey || main.dataset.subtopicKey, Boolean(selectedSubgroup));
+    const topic = topics.find(item => item.dataset.topicKey === topicKey);
+    const leaf = topic && [...topic.querySelectorAll("a[data-subtopic-key]")].find(
+      item => item.dataset.subtopicKey === subtopicKey
+    );
+    const next = new URL(leaf?.href || topic?.dataset.topicUrl || section.dataset.sectionUrl, siteRoot);
+    next.search = url.search;
+    next.searchParams.delete("topic");
+    next.searchParams.delete("subtopic");
+    if (!hasCategoryAnchor) next.hash = url.hash;
+    return next;
   }
 
-  function updateSidebar(sectionKey, topicKey, subtopicKey, onListing) {
+  function updateSidebar() {
+    const { section: sectionKey, topicKey, subtopicKey } = main.dataset;
+    const onListing = main.querySelector("[data-category-listing]");
     const branch = [sectionKey, topicKey, subtopicKey].join("/");
     for (const section of document.querySelectorAll("details.nav-section[data-section-key]")) {
       const inSection = section.dataset.sectionKey === sectionKey;
@@ -237,7 +259,9 @@
     else main.scrollIntoView({ block: "start" });
   }
 
-  async function navigate(url, isBackOrForward) {
+  async function navigate(url, isBackOrForward, submittedQuery = "") {
+    url = categoryDestination(url);
+    const query = readSearchQuery(url, isBackOrForward ? (history.state?.kapshipSearch || "") : submittedQuery);
     request?.abort();
     const controller = new AbortController();
     request = controller;
@@ -273,10 +297,11 @@
       positions.set(activeEntry, { x: window.scrollX, y: window.scrollY });
       if (isBackOrForward) {
         if (!history.state?.kapshipEntry || url.href !== location.href) {
-          history.replaceState(history.state?.kapshipEntry ? history.state : entryState(), "", url);
+          const state = history.state?.kapshipEntry ? { ...history.state, kapshipSearch: query } : entryState(query);
+          history.replaceState(state, "", url);
         }
-      } else if (url.href !== location.href) {
-        history.pushState(entryState(), "", url);
+      } else if (url.href !== location.href || query !== (history.state?.kapshipSearch || "")) {
+        history.pushState(entryState(query), "", url);
       }
       activeEntry = history.state.kapshipEntry;
       currentURL = url;
@@ -284,12 +309,15 @@
         visibleBranch = undefined;
         changeMain(page, nextMain);
       }
-      updateCategory(url);
-      updateSearch(url);
+      updateSidebar();
+      updateSearch(query);
       focusAndScroll(url.hash, isBackOrForward ? positions.get(activeEntry) : null);
     } catch {
       if (controller.signal.aborted) return;
-      if (isBackOrForward) location.reload();
+      if (!isBackOrForward && isSearchPage(url)) {
+        history.pushState(entryState(query), "", url);
+        location.reload();
+      } else if (isBackOrForward) location.reload();
       else location.assign(url.href);
     } finally {
       if (request === controller) {
@@ -299,15 +327,14 @@
     }
   }
 
-  updateCategory(currentURL);
+  updateSidebar();
 
   searchForm?.addEventListener("submit", (event) => {
     const url = new URL(searchForm.action);
     if (event.defaultPrevented || !isPage(url)) return;
     event.preventDefault();
     const query = searchForm.elements.q.value.trim();
-    if (query) url.searchParams.set("q", query);
-    navigate(url, false);
+    navigate(url, false, query);
   });
 
   document.addEventListener("click", (event) => {

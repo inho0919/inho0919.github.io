@@ -1,42 +1,10 @@
 ---
 layout: default
 ---
-{% assign section_topics = site.data.blog_topics[page.section] %}
 {% assign section_posts = site.posts | where: "section", page.section %}
 {% assign section_copy = content | strip %}
 <article class="section-page">
-  <p class="category-path" data-category-path hidden></p>
-  <h1 data-section-title="{{ page.title | escape }}">{{ page.title | escape }}</h1>
-  <div data-section-overview>
-    {% if section_copy != empty %}<div class="prose">{{ content }}</div>{% endif %}
-    {% include category-posts.html posts=section_posts extra=section_copy %}
-  </div>
-  {% for topic in section_topics %}
-    {% assign topic_key = topic.name | slugify %}
-    {% assign topic_posts = section_posts | where: "topic", topic.name %}
-    <section class="topic-group" id="{{ topic_key }}" data-topic-key="{{ topic_key }}" data-topic-name="{{ topic.name | escape }}" hidden>
-      <div data-topic-overview>
-        <noscript><h2>{{ topic.name | escape }}</h2></noscript>
-        {% assign topic_copy = '' %}
-        {% if page.content_topic == topic.name %}
-          {% assign topic_copy = section_copy %}
-          <div class="prose">{{ content }}</div>
-        {% endif %}
-        {% include category-posts.html posts=topic_posts extra=topic_copy %}
-      </div>
-      {% assign subtopics = site.data.blog_topics.shared_subtopics[page.section] | default: topic.subtopics %}
-      {% for leaf in subtopics %}
-        {% assign leaf_key = leaf | slugify %}
-        {% assign leaf_posts = topic_posts | where: "subtopic", leaf %}
-        <section class="subtopic-group" id="{{ topic_key }}--{{ leaf_key }}" data-subtopic-key="{{ leaf_key }}" data-subtopic-name="{{ leaf | escape }}" hidden>
-          {% assign leaf_copy = '' %}
-          {% if page.content_topic == topic.name and page.content_subtopic == leaf %}
-            {% assign leaf_copy = section_copy %}
-            <div class="prose">{{ content }}</div>
-          {% endif %}
-          {% include category-posts.html posts=leaf_posts extra=leaf_copy %}
-        </section>
-      {% endfor %}
-    </section>
-  {% endfor %}
+  <h1>{{ page.title | escape }}</h1>
+  {% if section_copy != empty %}<div class="prose">{{ section_copy }}</div>{% endif %}
+  {% include category-posts.html posts=section_posts extra=section_copy %}
 </article>

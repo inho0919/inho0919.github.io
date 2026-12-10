@@ -22,10 +22,11 @@
       </aside>
       <div class="content-column">
         <header class="site-search-bar">
-          <form class="site-search-form" role="search" method="get" action="{{ '/search/' | relative_url }}">
+          <form class="site-search-form" role="search" method="get" action="{{ '/search/' | relative_url }}" hidden>
             <input type="search" name="q" aria-label="전체 글 검색" placeholder="전체 글 검색" enterkeyhint="search">
             <button type="submit">검색</button>
           </form>
+          <noscript><a href="{{ '/search/' | relative_url }}">전체 글 보기</a></noscript>
         </header>
         <main class="main-content" id="main-content" tabindex="-1" data-section="{{ page.section | escape }}"{% if page.topic %} data-topic-key="{{ page.topic | slugify }}"{% endif %}{% if page.subtopic %} data-subtopic-key="{{ page.subtopic | slugify }}"{% endif %}>
           {{ content }}

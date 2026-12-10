@@ -23,6 +23,17 @@ GitHub Pages와 Jekyll로 운영하는 한국어 기술 블로그입니다. 디�
 
 3. `section`에는 `projects`, `tech-notes`, `ai-ax`, `interests` 중 하나를 입력합니다. `topic`과 `subtopic`은 `_data/blog_topics.yml`의 중분류와 소분류 이름을 그대로 사용합니다. 소분류를 생략한 글도 중분류와 대분류 전체 목록에서 읽을 수 있습니다. 분류를 모두 생략하면 Tech Notes에 표시합니다.
 
+## 분류 주소 갱신
+
+중분류와 소분류를 추가하거나 이름을 바꾸면 `_data/blog_topics.yml`을 수정한 뒤 저장소 루트에서 아래 명령을 실행합니다. 첫 명령은 최초 한 번만 실행합니다.
+
+```sh
+npm install --prefix _scripts --no-save --package-lock=false js-yaml@4
+node _scripts/category-pages.cjs
+```
+
+`category-pages/`에 생성된 파일을 분류 변경과 함께 커밋합니다. GitHub Pages가 이 파일을 읽어 `/tech-notes/adtech/trackers/` 같은 주소를 빌드합니다. 기존 분류에 글을 추가할 때는 글만 커밋하면 됩니다.
+
 ## 로컬 미리보기
 
 Ruby와 Bundler가 설치된 환경에서 저장소 루트에서 실행합니다.
