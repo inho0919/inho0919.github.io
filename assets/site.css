@@ -19,7 +19,9 @@
   --serif: Georgia, "Nanum Myeongjo", "AppleMyungjo", Batang, "바탕", serif;
   --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   --rail-width: clamp(14.5rem, 21vw, 18rem);
+  --search-bar-height: 3.75rem;
   --space-x: clamp(1.5rem, 5vw, 5.5rem);
+  scroll-padding-top: var(--search-bar-height);
 }
 
 * { box-sizing: border-box; }
@@ -58,19 +60,31 @@ button:not(:disabled), summary { cursor: pointer; }
 }
 .skip-link:focus { transform: none; }
 
+.site-search-bar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: grid;
+  align-items: center;
+  height: var(--search-bar-height);
+  padding-inline: clamp(1rem, 2.3vw, 2rem);
+  border-bottom: 1px solid var(--rule);
+  background: var(--sidebar);
+}
+
 .site-shell {
   display: grid;
   grid-template-columns: var(--rail-width) minmax(0, 1fr);
-  min-height: 100vh;
-  min-height: 100svh;
+  min-height: calc(100vh - var(--search-bar-height));
+  min-height: calc(100svh - var(--search-bar-height));
 }
 
 .site-sidebar {
   position: sticky;
-  top: 0;
+  top: var(--search-bar-height);
   align-self: start;
-  height: 100vh;
-  height: 100dvh;
+  height: calc(100vh - var(--search-bar-height));
+  height: calc(100dvh - var(--search-bar-height));
   overflow-y: auto;
   padding: clamp(1.45rem, 3vw, 2.5rem) clamp(1rem, 2.3vw, 2rem);
   background: var(--sidebar);
@@ -97,7 +111,7 @@ button:not(:disabled), summary { cursor: pointer; }
 .site-search-form {
   display: flex;
   width: 100%;
-  margin-bottom: 0.65rem;
+  margin: 0;
   border: 1px solid var(--rule);
   border-radius: 0.25rem;
   background: var(--panel);
@@ -417,7 +431,7 @@ button:not(:disabled), summary { cursor: pointer; }
 .main-content :is(th, td) { text-align: start; border-bottom: 1px solid var(--rule); padding: 0.4em 0.8em; }
 .main-content hr { border: 0; border-top: 1px solid var(--rule); margin-block: 2rem; }
 
-@media (width > 44rem) and (min-height: 35rem) {
+@media (width > 44rem) and (min-height: 38.75rem) {
   .site-sidebar { display: grid; grid-template-rows: auto auto minmax(0, 1fr); overflow: clip; }
   .site-nav {
     min-height: 0;
@@ -482,7 +496,7 @@ button:not(:disabled), summary { cursor: pointer; }
 @media print {
   :root { color-scheme: light; --paper: white; --ink: black; --muted: #333; --accent: #222; --rule: #bbb; --panel: #f3f3f3; }
   .site-shell { display: block; }
-  .site-sidebar, .skip-link, .back-link { display: none; }
+  .site-search-bar, .site-sidebar, .skip-link, .back-link { display: none; }
   .main-content { padding: 0; }
   .main-content > :is(article, section, .page-heading, .archive) { max-width: none; }
   .main-content pre { white-space: pre-wrap; }
