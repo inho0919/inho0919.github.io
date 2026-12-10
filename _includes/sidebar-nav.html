@@ -1,4 +1,8 @@
 <nav class="site-nav" aria-label="주 메뉴">
+  <form class="site-search-form" role="search" method="get" action="{{ '/search/' | relative_url }}">
+    <input type="search" name="q" aria-label="전체 글 검색" placeholder="전체 글 검색" enterkeyhint="search">
+    <button type="submit">검색</button>
+  </form>
   {% for section in site.data.navigation %}
     {% assign section_posts = site.posts | where: "section", section.key %}
     <details class="nav-section" data-section-key="{{ section.key }}"{% if page.section == section.key %} open{% endif %}>

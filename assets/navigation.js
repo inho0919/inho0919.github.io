@@ -2,7 +2,38 @@
   "use strict";
 
   let main = document.getElementById("main-content");
-  if (!main || !document.body.dataset.siteRoot || !window.fetch || !window.AbortController ||
+  if (!main) return;
+
+  const searchForm = document.querySelector(".site-search-form");
+  function normalizeSearch(text) {
+    return text.normalize("NFKC").toLowerCase();
+  }
+
+  function updateSearch(url) {
+    const list = main.querySelector("[data-search-results]");
+    const query = list ? (url.searchParams.get("q") || "").trim() : "";
+    if (searchForm) searchForm.elements.q.value = query;
+    if (!list) return;
+
+    const status = main.querySelector("[data-search-status]");
+    const posts = list.querySelectorAll("[data-search-post]");
+    const terms = normalizeSearch(query).split(/\s+/u).filter(Boolean);
+    let count = 0;
+    for (const post of posts) {
+      const text = normalizeSearch(post.textContent + " " + post.dataset.searchBody);
+      post.hidden = !terms.every(term => text.includes(term));
+      if (!post.hidden) count++;
+    }
+    list.hidden = count === 0;
+    if (posts.length === 0) return; // Keep the empty blog's message from Jekyll.
+    if (!query) status.textContent = `전체 글 ${count}개`;
+    else if (count) status.textContent = `“${query}” 검색 결과 ${count}개`;
+    else status.textContent = `“${query}”에 해당하는 글이 없습니다.`;
+  }
+
+  let currentURL = new URL(location.href);
+  updateSearch(currentURL);
+  if (!document.body.dataset.siteRoot || !window.fetch || !window.AbortController ||
       !window.DOMParser || !history.pushState) return;
 
   const siteRoot = new URL(document.body.dataset.siteRoot, location.href);
@@ -10,7 +41,6 @@
   const session = Date.now().toString(36);
   let sequence = 0;
   let request;
-  let currentURL = new URL(location.href);
   let visibleBranch;
   const previousProjects = new Map([["barbecue", "업무관리시스템"], ["피드뱅크", "피드-통합-솔루션"]]);
   const previousProjectStages = new Map([["설계", "시스템-설계"], ["개발-기록", "구현"]]);
@@ -255,6 +285,7 @@
         changeMain(page, nextMain);
       }
       updateCategory(url);
+      updateSearch(url);
       focusAndScroll(url.hash, isBackOrForward ? positions.get(activeEntry) : null);
     } catch {
       if (controller.signal.aborted) return;
@@ -269,6 +300,15 @@
   }
 
   updateCategory(currentURL);
+
+  searchForm?.addEventListener("submit", (event) => {
+    const url = new URL(searchForm.action);
+    if (event.defaultPrevented || !isPage(url)) return;
+    event.preventDefault();
+    const query = searchForm.elements.q.value.trim();
+    if (query) url.searchParams.set("q", query);
+    navigate(url, false);
+  });
 
   document.addEventListener("click", (event) => {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey ||

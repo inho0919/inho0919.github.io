@@ -94,6 +94,30 @@ button:not(:disabled), summary { cursor: pointer; }
   margin-top: 1.5rem;
 }
 
+.site-search-form {
+  display: flex;
+  width: 100%;
+  margin-bottom: 0.65rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.25rem;
+  background: var(--panel);
+}
+.site-search-form :is(input, button) {
+  min-height: 2.25rem;
+  border: 0;
+  background: transparent;
+  font: inherit;
+}
+.site-search-form input {
+  flex: 1;
+  min-width: 0;
+  padding-inline: 0.6rem 0.25rem;
+  color: var(--ink);
+}
+.site-search-form input::placeholder { color: var(--muted); }
+.site-search-form button { padding-inline: 0.65rem; color: var(--accent); }
+.site-search-form button:hover { text-decoration: underline; }
+
 .site-nav :is(summary, a) {
   display: flex;
   align-items: center;
@@ -446,6 +470,8 @@ button:not(:disabled), summary { cursor: pointer; }
 
 @media (pointer: coarse) {
   .site-nav :is(a, summary), .vinyl-track-toggle { min-height: 2.75rem; }
+  .site-search-form :is(input, button) { min-height: 2.75rem; }
+  .site-search-form button { min-width: 2.75rem; }
   .vinyl-track-toggle { min-width: 2.75rem; }
 }
 
