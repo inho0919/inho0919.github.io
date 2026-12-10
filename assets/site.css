@@ -67,7 +67,7 @@ button:not(:disabled), summary { cursor: pointer; }
   display: grid;
   align-items: center;
   height: var(--search-bar-height);
-  padding-inline: clamp(1rem, 2.3vw, 2rem);
+  padding-inline: var(--space-x);
   border-bottom: 1px solid var(--rule);
   background: var(--sidebar);
 }
@@ -75,16 +75,18 @@ button:not(:disabled), summary { cursor: pointer; }
 .site-shell {
   display: grid;
   grid-template-columns: var(--rail-width) minmax(0, 1fr);
-  min-height: calc(100vh - var(--search-bar-height));
-  min-height: calc(100svh - var(--search-bar-height));
+  min-height: 100vh;
+  min-height: 100svh;
 }
+
+.content-column { min-width: 0; }
 
 .site-sidebar {
   position: sticky;
-  top: var(--search-bar-height);
+  top: 0;
   align-self: start;
-  height: calc(100vh - var(--search-bar-height));
-  height: calc(100dvh - var(--search-bar-height));
+  height: 100vh;
+  height: 100dvh;
   overflow-y: auto;
   padding: clamp(1.45rem, 3vw, 2.5rem) clamp(1rem, 2.3vw, 2rem);
   background: var(--sidebar);
@@ -431,7 +433,7 @@ button:not(:disabled), summary { cursor: pointer; }
 .main-content :is(th, td) { text-align: start; border-bottom: 1px solid var(--rule); padding: 0.4em 0.8em; }
 .main-content hr { border: 0; border-top: 1px solid var(--rule); margin-block: 2rem; }
 
-@media (width > 44rem) and (min-height: 38.75rem) {
+@media (width > 44rem) and (min-height: 35rem) {
   .site-sidebar { display: grid; grid-template-rows: auto auto minmax(0, 1fr); overflow: clip; }
   .site-nav {
     min-height: 0;

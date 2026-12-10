@@ -14,21 +14,23 @@
   </head>
   <body data-site-root="{{ '/' | relative_url }}">
     <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
-    <header class="site-search-bar">
-      <form class="site-search-form" role="search" method="get" action="{{ '/search/' | relative_url }}">
-        <input type="search" name="q" aria-label="전체 글 검색" placeholder="전체 글 검색" enterkeyhint="search">
-        <button type="submit">검색</button>
-      </form>
-    </header>
     <div class="site-shell">
       <aside class="site-sidebar" aria-label="프로필과 메뉴">
         <a class="site-brand" href="{{ '/' | relative_url }}" data-nav="home" aria-label="Kapship 홈"{% if page.section == 'home' %} aria-current="page"{% endif %}>Kapship</a>
         {% include vinyl-player.html %}
         {% include sidebar-nav.html %}
       </aside>
-      <main class="main-content" id="main-content" tabindex="-1" data-section="{{ page.section | escape }}"{% if page.topic %} data-topic-key="{{ page.topic | slugify }}"{% endif %}{% if page.subtopic %} data-subtopic-key="{{ page.subtopic | slugify }}"{% endif %}>
-        {{ content }}
-      </main>
+      <div class="content-column">
+        <header class="site-search-bar">
+          <form class="site-search-form" role="search" method="get" action="{{ '/search/' | relative_url }}">
+            <input type="search" name="q" aria-label="전체 글 검색" placeholder="전체 글 검색" enterkeyhint="search">
+            <button type="submit">검색</button>
+          </form>
+        </header>
+        <main class="main-content" id="main-content" tabindex="-1" data-section="{{ page.section | escape }}"{% if page.topic %} data-topic-key="{{ page.topic | slugify }}"{% endif %}{% if page.subtopic %} data-subtopic-key="{{ page.subtopic | slugify }}"{% endif %}>
+          {{ content }}
+        </main>
+      </div>
     </div>
   </body>
 </html>
