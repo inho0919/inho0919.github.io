@@ -4,18 +4,23 @@ layout: default
 {% assign section_menu = site.data.navigation | where: "key", page.section | first %}
 {% assign topic_key = page.topic | slugify %}
 {% assign topic_url = section_menu.url | append: topic_key | append: '/' %}
-{% assign posts = site.posts | where: "section", page.section | where: "topic", page.topic %}
-{% if page.subtopic %}{% assign posts = posts | where: "subtopic", page.subtopic %}{% endif %}
-{% assign section_page = site.pages | where: "url", section_menu.url | first %}
-{% assign category_copy = '' %}
-{% if section_page.content_topic == page.topic %}
-  {% if page.subtopic == nil or page.subtopic == section_page.content_subtopic %}
-    {% assign category_copy = section_page.content | markdownify | strip %}
-  {% endif %}
-{% endif %}
 <article class="section-page" data-category-listing>
   <p class="category-path"><a href="{{ section_menu.url | relative_url | escape }}">{{ section_menu.name | escape }}</a>{% if page.subtopic %} &gt; <a href="{{ topic_url | relative_url | escape }}">{{ page.topic | escape }}</a>{% endif %}</p>
   <h1>{{ page.title | escape }}</h1>
-  {% if category_copy != empty %}<div class="prose">{{ category_copy }}</div>{% endif %}
-  {% include category-posts.html posts=posts extra=category_copy %}
+  {% if page.subtopic == nil or site.data.published_subtopics contains page.url %}
+    {% assign posts = site.posts | where: 'section', page.section | where: 'topic', page.topic %}
+    {% if page.subtopic %}{% assign posts = posts | where: 'subtopic', page.subtopic %}{% endif %}
+    {% assign section_page = site.pages | where: 'url', section_menu.url | first %}
+    {% assign category_copy = '' %}
+    {% if section_page.content_topic == page.topic %}
+      {% if page.subtopic == nil or page.subtopic == section_page.content_subtopic %}
+        {% capture copy_status %}{% include subtopic-status.html section=page.section topic=page.topic subtopic=section_page.content_subtopic %}{% endcapture %}
+        {% if copy_status == 'published' %}{% assign category_copy = section_page.content | markdownify | strip %}{% endif %}
+      {% endif %}
+    {% endif %}
+    {% if category_copy != empty %}<div class="prose">{{ category_copy }}</div>{% endif %}
+    {% include category-posts.html posts=posts extra=category_copy %}
+  {% else %}
+    <p class="empty-state">자료 이관중입니다.</p>
+  {% endif %}
 </article>

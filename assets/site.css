@@ -19,9 +19,7 @@
   --serif: Georgia, "Nanum Myeongjo", "AppleMyungjo", Batang, "바탕", serif;
   --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   --rail-width: clamp(14.5rem, 21vw, 18rem);
-  --search-bar-height: 3.75rem;
   --space-x: clamp(1.5rem, 5vw, 5.5rem);
-  scroll-padding-top: var(--search-bar-height);
 }
 
 * { box-sizing: border-box; }
@@ -60,26 +58,12 @@ button:not(:disabled), summary { cursor: pointer; }
 }
 .skip-link:focus { transform: none; }
 
-.site-search-bar {
-  position: sticky;
-  top: 0;
-  z-index: 1;
-  display: grid;
-  align-items: center;
-  height: var(--search-bar-height);
-  padding-inline: var(--space-x);
-  border-bottom: 1px solid var(--rule);
-  background: var(--sidebar);
-}
-
 .site-shell {
   display: grid;
   grid-template-columns: var(--rail-width) minmax(0, 1fr);
   min-height: 100vh;
   min-height: 100svh;
 }
-
-.content-column { min-width: 0; }
 
 .site-sidebar {
   position: sticky;
@@ -498,7 +482,7 @@ button:not(:disabled), summary { cursor: pointer; }
 @media print {
   :root { color-scheme: light; --paper: white; --ink: black; --muted: #333; --accent: #222; --rule: #bbb; --panel: #f3f3f3; }
   .site-shell { display: block; }
-  .site-search-bar, .site-sidebar, .skip-link, .back-link { display: none; }
+  .site-sidebar, .skip-link, .back-link { display: none; }
   .main-content { padding: 0; }
   .main-content > :is(article, section, .page-heading, .archive) { max-width: none; }
   .main-content pre { white-space: pre-wrap; }

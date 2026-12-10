@@ -2,13 +2,14 @@
   "use strict";
 
   let main = document.getElementById("main-content");
-  if (!main) return;
+  if (!main || !document.body.dataset.siteRoot) return;
 
-  const searchForm = document.querySelector(".site-search-form");
-  if (searchForm) searchForm.hidden = false;
-  const searchURL = searchForm && new URL(searchForm.action);
+  const siteRoot = new URL(document.body.dataset.siteRoot, location.href);
+  const searchURL = new URL("search/", siteRoot);
+  const migratingPaths = new Set(Array.from(document.querySelectorAll(".nav-leaf[data-migrating]"),
+    link => new URL(link.href).pathname.replace(/\/$/, "")));
   function isSearchPage(url) {
-    return searchURL && url.origin === searchURL.origin &&
+    return url.origin === searchURL.origin &&
       url.pathname.replace(/\/$/, "") === searchURL.pathname.replace(/\/$/, "");
   }
 
@@ -26,8 +27,12 @@
 
   function updateSearch(query) {
     const list = main.querySelector("[data-search-results]");
-    if (searchForm) searchForm.elements.q.value = query;
     if (!list) return;
+    const form = main.querySelector(".site-search-form");
+    if (form) {
+      form.hidden = false;
+      form.elements.q.value = query;
+    }
 
     const status = main.querySelector("[data-search-status]");
     const posts = list.querySelectorAll("[data-search-post]");
@@ -51,9 +56,7 @@
     history.replaceState({ ...history.state, kapshipSearch: initialQuery }, "", currentURL);
   }
   updateSearch(initialQuery);
-  if (!document.body.dataset.siteRoot) return;
 
-  const siteRoot = new URL(document.body.dataset.siteRoot, location.href);
   const positions = new Map();
   const session = Date.now().toString(36);
   let sequence = 0;
@@ -261,8 +264,12 @@
 
   async function navigate(url, isBackOrForward, submittedQuery = "") {
     url = categoryDestination(url);
-    const query = readSearchQuery(url, isBackOrForward ? (history.state?.kapshipSearch || "") : submittedQuery);
     request?.abort();
+    if (!isBackOrForward && migratingPaths.has(url.pathname.replace(/\/$/, ""))) {
+      window.alert("자료 이관중입니다.");
+      return;
+    }
+    const query = readSearchQuery(url, isBackOrForward ? (history.state?.kapshipSearch || "") : submittedQuery);
     const controller = new AbortController();
     request = controller;
     let page;
@@ -329,11 +336,13 @@
 
   updateSidebar();
 
-  searchForm?.addEventListener("submit", (event) => {
-    const url = new URL(searchForm.action);
+  document.addEventListener("submit", (event) => {
+    const form = event.target;
+    if (!(form instanceof HTMLFormElement) || !form.matches(".site-search-form")) return;
+    const url = new URL(form.action);
     if (event.defaultPrevented || !isPage(url)) return;
     event.preventDefault();
-    const query = searchForm.elements.q.value.trim();
+    const query = form.elements.q.value.trim();
     navigate(url, false, query);
   });
 

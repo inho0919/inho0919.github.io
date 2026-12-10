@@ -2,7 +2,9 @@
 layout: default
 ---
 {% assign section_posts = site.posts | where: "section", page.section %}
-{% assign section_copy = content | strip %}
+{% capture copy_status %}{% include subtopic-status.html section=page.section topic=page.content_topic subtopic=page.content_subtopic %}{% endcapture %}
+{% assign section_copy = '' %}
+{% if copy_status == 'published' %}{% assign section_copy = content | strip %}{% endif %}
 <article class="section-page">
   <h1>{{ page.title | escape }}</h1>
   {% if section_copy != empty %}<div class="prose">{{ section_copy }}</div>{% endif %}

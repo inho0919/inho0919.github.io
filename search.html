@@ -4,14 +4,21 @@ title: 글 검색
 section: search
 permalink: /search/
 ---
+{% capture published_urls %}{% include published-post-urls.html posts=site.posts %}{% endcapture %}
+{% assign published_urls = published_urls | split: '<br>' %}
+{% assign posts = site.posts | where_exp: 'post', 'published_urls contains post.url' %}
 <section>
   <h1>글 검색</h1>
-  <p class="empty-state" data-search-status role="status">{% if site.posts.size == 0 %}아직 공개한 글이 없습니다.{% endif %}</p>
-  {% if site.posts.size > 0 %}
+  <form class="site-search-form" role="search" method="get" action="{{ '/search/' | relative_url }}" hidden>
+    <input type="search" name="q" aria-label="전체 글 검색" placeholder="전체 글 검색" enterkeyhint="search">
+    <button type="submit">검색</button>
+  </form>
+  <p class="empty-state" data-search-status role="status">{% if posts.size == 0 %}아직 공개한 글이 없습니다.{% endif %}</p>
+  {% if posts.size > 0 %}
     <noscript><p>전체 글을 표시합니다. 브라우저의 페이지 찾기로 제목을 찾을 수 있습니다.</p></noscript>
   {% endif %}
   <ul class="post-list" data-search-results>
-    {% for post in site.posts %}
+    {% for post in posts %}
       {% assign section_menu = site.data.navigation | where: "key", post.section | first %}
       <li class="post-item" data-search-post data-search-body="{{ post.content | strip_html | normalize_whitespace | escape_once }}">
         <a href="{{ post.url | relative_url | escape }}">{{ post.title | escape }}</a>

@@ -1,0 +1,4 @@
+{%- for entry in include.posts -%}
+  {%- capture status -%}{% include subtopic-status.html section=entry.section topic=entry.topic subtopic=entry.subtopic %}{%- endcapture -%}
+  {%- if status == 'published' -%}{{ entry.url }}<br>{%- endif -%}
+{%- endfor -%}

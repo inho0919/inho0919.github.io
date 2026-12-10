@@ -1,0 +1,9 @@
+{%- if include.subtopic and include.subtopic != empty -%}
+  {%- assign section = site.data.navigation | where: 'key', include.section | first -%}
+  {%- assign topic_key = include.topic | slugify -%}
+  {%- assign leaf_key = include.subtopic | slugify -%}
+  {%- assign leaf_url = section.url | append: topic_key | append: '/' | append: leaf_key | append: '/' -%}
+  {%- if site.data.published_subtopics contains leaf_url -%}published{%- else -%}pending{%- endif -%}
+{%- else -%}
+  published
+{%- endif -%}

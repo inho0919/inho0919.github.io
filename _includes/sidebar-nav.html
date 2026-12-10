@@ -1,6 +1,9 @@
 <nav class="site-nav" aria-label="주 메뉴">
+  {% capture published_urls %}{% include published-post-urls.html posts=site.posts %}{% endcapture %}
+  {% assign published_urls = published_urls | split: '<br>' %}
+  {% assign published_posts = site.posts | where_exp: 'post', 'published_urls contains post.url' %}
   {% for section in site.data.navigation %}
-    {% assign section_posts = site.posts | where: "section", section.key %}
+    {% assign section_posts = published_posts | where: "section", section.key %}
     <details class="nav-section" data-section-key="{{ section.key }}" data-section-url="{{ section.url | relative_url | escape }}"{% if page.section == section.key %} open{% endif %}>
       <summary class="nav-section-label">{{ section.name | escape }}</summary>
       <div class="nav-topics">
@@ -16,7 +19,8 @@
               {% assign subtopics = site.data.blog_topics.shared_subtopics[section.key] | default: topic.subtopics %}
               {% for subtopic in subtopics %}
                 {% assign leaf_key = subtopic | slugify %}
-                <li><a class="nav-leaf" data-subtopic-key="{{ leaf_key }}" href="{{ topic_url | append: leaf_key | append: '/' | relative_url | escape }}"{% if page.section == section.key and page.topic == topic.name and page.subtopic == subtopic %} aria-current="{% if page.layout == 'category' %}page{% else %}location{% endif %}"{% endif %}>{{ subtopic | escape }}</a></li>
+                {% assign leaf_url = topic_url | append: leaf_key | append: '/' %}
+                <li><a class="nav-leaf" data-subtopic-key="{{ leaf_key }}" href="{{ leaf_url | relative_url | escape }}"{% unless site.data.published_subtopics contains leaf_url %} data-migrating{% endunless %}{% if page.section == section.key and page.topic == topic.name and page.subtopic == subtopic %} aria-current="{% if page.layout == 'category' %}page{% else %}location{% endif %}"{% endif %}>{{ subtopic | escape }}</a></li>
               {% endfor %}
             </ul>
           </details>
