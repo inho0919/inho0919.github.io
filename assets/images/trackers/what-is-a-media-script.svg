@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="206" viewBox="0 0 480 206" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">광고 클릭과 구매는 어디에서 기록될까?</title>
+  <desc id="desc">광고 매체에서 광고를 누르면 Kapship 상품 페이지로 이동한다. 쇼핑몰이 결제 성공을 확인한 뒤 설치된 스크립트가 매체에 구매 이벤트를 보낸다.</desc>
+  <style>
+    text { font-family: 'Malgun Gothic', Arial, sans-serif; font-size: 20px; fill: #202020; }
+    .heading { font-weight: 700; }
+    .note { font-size: 18px; fill: #205c87; }
+    .box { fill: white; stroke: #292929; stroke-width: 1.4; }
+    .line { fill: none; stroke: #292929; stroke-width: 1.4; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 7 6" refX="6" refY="3" markerWidth="7" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L7 3L0 6Z" fill="#292929"/></marker>
+  </defs>
+  <rect width="480" height="206" fill="white"/>
+  <rect class="box" x="15" y="16" width="157" height="174"/>
+  <rect class="box" x="279" y="16" width="185" height="174"/>
+  <g text-anchor="middle">
+    <text class="heading" x="93" y="49">광고 매체</text>
+    <text class="heading" x="371" y="49">Kapship 쇼핑몰</text>
+    <text x="93" y="96">광고 클릭</text>
+    <text x="371" y="96">상품 페이지</text>
+    <text class="note" x="225" y="79">이동</text>
+    <text x="371" y="163">결제 성공</text>
+    <text x="93" y="163">구매 기록</text>
+    <text class="note" x="225" y="142">구매 전송</text>
+  </g>
+  <path class="line" d="M175 91H275" marker-end="url(#arrow)"/>
+  <path class="line" d="M371 106v31" marker-end="url(#arrow)"/>
+  <path class="line" d="M276 157H176" marker-end="url(#arrow)"/>
+</svg>
