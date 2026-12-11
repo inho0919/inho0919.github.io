@@ -382,10 +382,42 @@ button:not(:disabled), summary { cursor: pointer; }
 .post-item { padding-block: 0.85rem; border-bottom: 1px solid var(--rule); }
 .post-item p { margin: 0.4rem 0 0; }
 .back-link { display: inline-block; margin-bottom: 1.75rem; font-size: 0.925rem; }
-.post-header { padding-bottom: 1.25rem; border-bottom: 1px solid var(--rule); }
-.post-header h1 { margin-bottom: 0.5rem; }
-.post-header .intro { margin: 0; }
-.prose, .post-content { max-width: 46rem; margin-top: 1.75rem; line-height: 1.85; }
+.prose { max-width: 46rem; margin-top: 1.75rem; line-height: 1.85; }
+
+.main-content > .post {
+  max-width: 40rem;
+  margin-inline: auto;
+}
+.post > .back-link { margin-bottom: 1.2rem; }
+.post-header {
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--rule);
+}
+.post-header h1 {
+  margin-bottom: 0.65rem;
+  font-size: clamp(1.875rem, 2.75vw, 2.5rem);
+  font-weight: 650;
+}
+.post-header .intro {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+.post-content {
+  margin-top: 1.5rem;
+  font-size: clamp(1.0625rem, 1rem + 0.2vw, 1.125rem);
+  line-height: 1.8;
+}
+.post-content > p { margin-block: 0 1.05em; }
+.post-content h2 {
+  margin-block: 2em 0.65em;
+  font-size: 1.32em;
+  line-height: 1.4;
+}
+.post-content h3 { margin-block: 1.5em 0.5em; font-size: 1.1em; }
+.post-content li + li { margin-top: 0.4em; }
+.post-content p:has(> img:only-child) { margin-block: 1.5em; }
+.post-content p > img:only-child { display: block; margin-inline: auto; }
 .main-content p + .back-link { margin-top: 1rem; }
 .main-content :is(img, video) { max-width: 100%; height: auto; }
 .main-content :is(h1, h2, h3, [id]) { scroll-margin-top: 1.5rem; }
@@ -457,6 +489,28 @@ button:not(:disabled), summary { cursor: pointer; }
     border-right: 0;
     border-bottom: 1px solid var(--rule);
   }
+  .site-sidebar:where(:has(> .reading-menu:not([hidden]))) {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding-block: 0.5rem;
+  }
+  .site-sidebar:where(:has(> .reading-menu:not([hidden]))) > .site-brand {
+    margin: 0;
+    padding: 0;
+    font-size: 2.15rem;
+  }
+  .reading-menu {
+    min-height: 2.75rem;
+    padding: 0.35rem 0.75rem;
+    border: 1px solid var(--rule);
+    border-radius: 0.25rem;
+    background: transparent;
+    color: var(--ink);
+    font-size: 0.925rem;
+  }
+  .reading-menu:not([hidden]) ~ :is(.vinyl-player, .site-nav) { grid-column: 1 / -1; }
+  .reading-menu:not([hidden])[aria-expanded="false"] ~ :is(.vinyl-player, .site-nav) { display: none; }
   .vinyl-player { margin-top: 0.7rem; }
   .vinyl-disc { width: 4.75rem; }
   .vinyl-track { margin-top: 0.35rem; }

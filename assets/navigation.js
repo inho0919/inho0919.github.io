@@ -162,9 +162,28 @@
       (!url.pathname.split("/").pop().includes(".") || /\.html?$/i.test(url.pathname));
   }
 
+  const readingMenu = document.querySelector(".reading-menu");
+  const mobileScreen = window.matchMedia("(max-width: 44rem)");
+
+  function updateReadingMenu() {
+    if (!readingMenu) return;
+    readingMenu.hidden = !mobileScreen.matches || !main.querySelector("article.post");
+    readingMenu.setAttribute("aria-expanded", "false");
+  }
+
+  if (readingMenu) {
+    readingMenu.addEventListener("click", () => {
+      const expanded = readingMenu.getAttribute("aria-expanded") === "true";
+      readingMenu.setAttribute("aria-expanded", String(!expanded));
+    });
+    mobileScreen.addEventListener("change", updateReadingMenu);
+    updateReadingMenu();
+  }
+
   function changeMain(page, nextMain) {
     main.replaceWith(nextMain);
     main = nextMain;
+    updateReadingMenu();
     document.title = page.title;
     const description = document.querySelector('meta[name="description"]');
     const nextDescription = page.querySelector('meta[name="description"]');

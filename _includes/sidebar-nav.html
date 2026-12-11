@@ -1,4 +1,4 @@
-<nav class="site-nav" aria-label="주 메뉴">
+<nav id="site-nav" class="site-nav" aria-label="주 메뉴">
   {% capture published_urls %}{% include published-post-urls.html posts=site.posts %}{% endcapture %}
   {% assign published_urls = published_urls | split: '<br>' %}
   {% assign published_posts = site.posts | where_exp: 'post', 'published_urls contains post.url' %}
