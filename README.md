@@ -21,7 +21,7 @@ GitHub Pages와 Jekyll로 운영하는 한국어 기술 블로그입니다. 디�
    본문을 여기에 작성합니다.
    ```
 
-3. `section`에는 `projects`, `tech-notes`, `ai-ax`, `interests` 중 하나를 입력합니다. `topic`과 `subtopic`은 `_data/blog_topics.yml`의 중분류와 소분류 이름을 그대로 사용합니다. 소분류를 생략한 글도 중분류와 대분류 전체 목록에서 읽을 수 있습니다. 분류를 모두 생략하면 Tech Notes에 표시합니다.
+3. `section`에는 `projects`, `tech-notes`, `ai-ax`, `interests` 중 하나를 입력합니다. `topic`과 `subtopic`은 `_data/blog_topics.yml`의 중분류와 소분류 이름을 그대로 사용합니다. 소분류를 생략한 글도 중분류와 대분류 전체 목록에서 읽을 수 있습니다. 분류를 모두 생략하면 Tech에 표시합니다.
 
 ## 분류 주소 갱신
 

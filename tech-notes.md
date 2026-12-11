@@ -1,6 +1,6 @@
 ---
 layout: section
-title: Tech Notes
+title: Tech
 section: tech-notes
 permalink: /tech-notes/
 ---
