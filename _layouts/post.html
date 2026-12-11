@@ -2,23 +2,28 @@
 layout: default
 ---
 {% assign section_menu = site.data.navigation | where: "key", page.section | first %}
-<article class="post">
+<article class="post{% if page.section == 'tech-notes' %} tech-note{% endif %}">
   {% if section_menu %}
-    {% assign back_url = section_menu.url %}
-    {% assign back_label = section_menu.name %}
     {% assign topic = site.data.blog_topics[page.section] | where: "name", page.topic | first %}
-    {% if page.topic and topic %}
+    {% if topic %}
       {% assign topic_key = topic.name | slugify %}
-      {% assign back_url = back_url | append: topic_key | append: '/' %}
-      {% assign back_label = topic.name %}
+      {% assign topic_url = section_menu.url | append: topic_key | append: '/' %}
       {% assign leaves = site.data.blog_topics.shared_subtopics[page.section] | default: topic.subtopics %}
-      {% if leaves contains page.subtopic %}
+      {% if page.subtopic and leaves contains page.subtopic %}
         {% assign leaf_key = page.subtopic | slugify %}
-        {% assign back_url = back_url | append: leaf_key | append: '/' %}
-        {% assign back_label = page.subtopic %}
+        {% assign leaf_url = topic_url | append: leaf_key | append: '/' %}
       {% endif %}
     {% endif %}
-    <a class="back-link" href="{{ back_url | relative_url | escape }}">← {{ back_label | escape }}</a>
+    {% if page.section == 'tech-notes' %}
+      <nav class="post-path" aria-label="글 분류">
+        <a href="{{ section_menu.url | relative_url | escape }}">{{ section_menu.name | escape }}</a>
+        {% if topic_url %}<span aria-hidden="true">&gt;</span><a href="{{ topic_url | relative_url | escape }}">{{ topic.name | escape }}</a>{% endif %}
+        {% if leaf_url %}<span aria-hidden="true">&gt;</span><a href="{{ leaf_url | relative_url | escape }}">{{ page.subtopic | escape }}</a>{% endif %}
+      </nav>
+    {% else %}
+      {% assign back_url = leaf_url | default: topic_url | default: section_menu.url %}
+      <a class="back-link" href="{{ back_url | relative_url | escape }}">← {% if leaf_url %}{{ page.subtopic | escape }}{% elsif topic_url %}{{ topic.name | escape }}{% else %}{{ section_menu.name | escape }}{% endif %}</a>
+    {% endif %}
   {% endif %}
   <header class="post-header">
     <h1>{{ page.title | escape }}</h1>

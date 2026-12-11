@@ -1,0 +1,16 @@
+{% assign diagram = include.diagram -%}
+{% if diagram.src and diagram.src != empty -%}
+<figure class="tech-diagram">
+  <img src="{{ diagram.src | relative_url | escape }}" alt="{{ diagram.alt | escape }}">
+  {%- if diagram.notes and diagram.notes != empty %}
+  <figcaption>
+    <dl>
+      {%- for note in diagram.notes %}
+      <dt>{{ note.label | escape }}</dt>
+      <dd>{{ note.text | escape }}</dd>
+      {%- endfor %}
+    </dl>
+  </figcaption>
+  {%- endif %}
+</figure>
+{%- endif %}
