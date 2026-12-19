@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">상품명에 쉼표가 한 개 들어갔다</title>
+<desc id="d">큰따옴표 안의 쉼표까지 잘라 버리면 네 칸이고 CSV로 읽으면 세 칸이다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="8" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">상품명에 쉼표가 한 개 들어갔다</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">FEEDS / 03</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<text x="23" y="88" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#516573">쉼표로 자르면</text>
+<text x="576" y="88" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#9f3925">4칸</text>
+<rect x="22" y="103" width="163" height="50" rx="8" fill="#edf3f5" stroke="none"/>
+<text x="103.5" y="135" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#172e3b">NOTE-BLUE-01</text>
+<rect x="191" y="103" width="164" height="50" rx="8" fill="#edf3f5" stroke="none"/>
+<text x="273.0" y="135" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#172e3b">&quot;파란 줄노트</text>
+<rect x="361" y="103" width="84" height="50" rx="8" fill="#fcece6" stroke="none"/>
+<text x="403.0" y="135" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#9f3925">A5&quot;</text>
+<rect x="451" y="103" width="127" height="50" rx="8" fill="#edf3f5" stroke="none"/>
+<text x="514.5" y="135" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#172e3b">12000</text>
+<text x="23" y="196" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#516573">CSV로 읽으면</text>
+<text x="576" y="196" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#076558">3칸</text>
+<rect x="22" y="211" width="163" height="50" rx="8" fill="#dff2ea" stroke="none"/>
+<text x="103.5" y="243" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#076558">NOTE-BLUE-01</text>
+<rect x="191" y="211" width="207" height="50" rx="8" fill="#dff2ea" stroke="none"/>
+<text x="294.5" y="243" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#076558">파란 줄노트, A5</text>
+<rect x="404" y="211" width="174" height="50" rx="8" fill="#dff2ea" stroke="none"/>
+<text x="491.0" y="243" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#076558">12000</text>
+</svg>

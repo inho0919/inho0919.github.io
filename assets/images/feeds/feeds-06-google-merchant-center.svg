@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">피드 안에 들어가는 주소와 피드 주소</title>
+<desc id="d">구글에는 파일 주소를 등록한다. 각 상품 행에는 상세 페이지와 이미지 주소가 따로 들어간다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="8" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">피드 안에 들어가는 주소와 피드 주소</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">FEEDS / 06</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<rect x="22" y="75" width="556" height="52" rx="8" fill="#dff2ea" stroke="none"/>
+<text x="39" y="108" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#172e3b">피드 등록 주소</text>
+<text x="560" y="108" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#076558">/feeds/google.tsv</text>
+<rect x="22" y="145" width="556" height="52" rx="8" fill="#edf3f5" stroke="none"/>
+<text x="39" y="178" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#172e3b">link</text>
+<text x="560" y="178" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#1a5478">/products/NOTE-BLUE-01</text>
+<rect x="22" y="215" width="556" height="52" rx="8" fill="#edf3f5" stroke="none"/>
+<text x="39" y="248" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#172e3b">image_link</text>
+<text x="560" y="248" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#1a5478">/images/NOTE-BLUE-01.jpg</text>
+</svg>

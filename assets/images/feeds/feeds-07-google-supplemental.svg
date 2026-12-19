@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">개학 행사에 들어가는 상품은 한 건</title>
+<desc id="d">보조 피드에 등록한 파란 줄노트에만 개학행사 라벨이 추가된다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="8" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">개학 행사에 들어가는 상품은 한 건</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">FEEDS / 07</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<text x="140" y="93" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#516573">기본 피드의 id</text>
+<text x="449" y="93" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#516573">처리 후 custom_label_0</text>
+<rect x="22" y="113" width="236" height="58" rx="8" fill="#edf3f5" stroke="none"/>
+<text x="140" y="149" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#1a5478">NOTE-BLUE-01</text>
+<path d="M271 142 L307 142" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M299 136 L307 142" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M299 148 L307 142" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="321" y="113" width="257" height="58" rx="8" fill="#dff2ea" stroke="none"/>
+<text x="449" y="149" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#076558">개학행사</text>
+<rect x="22" y="191" width="236" height="58" rx="8" fill="#edf3f5" stroke="none"/>
+<text x="140" y="227" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#1a5478">NOTE-BLACK-01</text>
+<path d="M271 220 L307 220" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M299 214 L307 220" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M299 226 L307 220" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="321" y="191" width="257" height="58" rx="8" fill="#edf3f5" stroke="none"/>
+<text x="449" y="227" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#1a5478">값 없음</text>
+</svg>

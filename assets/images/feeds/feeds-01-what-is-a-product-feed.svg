@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">광고주한테 받은 원본을 전달하기까지</title>
+<desc id="d">광고주 원본에서 매체에 필요한 파일을 만들어 등록한 주소로 매체가 가져간다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="8" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">광고주한테 받은 원본을 전달하기까지</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">FEEDS / 01</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<rect x="22" y="95" width="153" height="100" rx="8" fill="#edf3f5" stroke="none"/>
+<text x="98.5" y="137.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="400" fill="#516573">광고주</text>
+<text x="98.5" y="166.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5478">원본 파일</text>
+<rect x="222" y="95" width="155" height="100" rx="8" fill="#dff2ea" stroke="none"/>
+<text x="299.5" y="137.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="400" fill="#516573">가공 작업</text>
+<text x="299.5" y="166.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#076558">매체별 파일</text>
+<rect x="424" y="95" width="154" height="100" rx="8" fill="#edf3f5" stroke="none"/>
+<text x="501.0" y="137.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="400" fill="#516573">광고 매체</text>
+<text x="501.0" y="166.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5478">상품 등록</text>
+<path d="M182 145 L214 145" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M206 139 L214 145" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M206 151 L214 145" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M384 145 L416 145" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M408 139 L416 145" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M408 151 L416 145" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M22 236 L578 236" stroke="#cad6da" stroke-width="1" fill="none"/>
+<text x="300" y="271" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#172e3b">마케터한테 전달하는 주소는 가공된 파일의 URL이다.</text>
+</svg>

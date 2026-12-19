@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">카탈로그에서 행사 상품만 고르기</title>
+<desc id="d">카탈로그에 두 상품을 유지하고 개학행사 세트에는 파란 줄노트만 넣는다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="8" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">카탈로그에서 행사 상품만 고르기</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">FEEDS / 08</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<rect x="22" y="79" width="253" height="185" rx="8" fill="#edf3f5" stroke="none"/>
+<text x="149" y="112" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5478">카탈로그 2종</text>
+<rect x="39" y="128" width="219" height="54" rx="8" fill="#ffffff" stroke="none"/>
+<text x="149" y="163" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#076558">파란 줄노트</text>
+<text x="149" y="226" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="400" fill="#516573">검은 줄노트</text>
+<path d="M268 155 L345 155" stroke="#076558" stroke-width="2" fill="none"/>
+<path d="M337 149 L345 155" stroke="#076558" stroke-width="2" fill="none"/>
+<path d="M337 161 L345 155" stroke="#076558" stroke-width="2" fill="none"/>
+<rect x="355" y="79" width="223" height="185" rx="8" fill="#dff2ea" stroke="none"/>
+<text x="466" y="112" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#076558">행사 세트 1종</text>
+<rect x="369" y="128" width="195" height="54" rx="8" fill="#ffffff" stroke="none"/>
+<text x="466" y="163" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#076558">파란 줄노트</text>
+<text x="466" y="226" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="400" fill="#076558">개학행사</text>
+</svg>

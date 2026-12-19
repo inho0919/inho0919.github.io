@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">상품 두 개로 파일 세 개 만들기</title>
+<desc id="d">상품 두 건을 가공하면 구글 기본 파일 두 건, 보조 파일 한 건, 메타 파일 두 건이 나온다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="8" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">상품 두 개로 파일 세 개 만들기</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">FEEDS / 10</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<rect x="22" y="113" width="182" height="113" rx="8" fill="#edf3f5" stroke="none"/>
+<text x="113.0" y="161.5" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="400" fill="#516573">상품 2건</text>
+<text x="113.0" y="190.5" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5478">행사 대상 1건</text>
+<path d="M204 170 L238 170" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M238 101 L238 237" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M238 101 L278 101" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M270 95 L278 101" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M270 107 L278 101" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="290" y="75" width="288" height="52" rx="8" fill="#edf3f5" stroke="none"/>
+<text x="306" y="108" text-anchor="start" font-family="Consolas,monospace" font-size="20" font-weight="700" fill="#172e3b">google.tsv</text>
+<text x="559" y="108" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#076558">2건</text>
+<path d="M238 169 L278 169" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M270 163 L278 169" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M270 175 L278 169" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="290" y="143" width="288" height="52" rx="8" fill="#dff2ea" stroke="none"/>
+<text x="306" y="176" text-anchor="start" font-family="Consolas,monospace" font-size="20" font-weight="700" fill="#172e3b">labels.tsv</text>
+<text x="559" y="176" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#076558">1건</text>
+<path d="M238 237 L278 237" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M270 231 L278 237" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M270 243 L278 237" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="290" y="211" width="288" height="52" rx="8" fill="#edf3f5" stroke="none"/>
+<text x="306" y="244" text-anchor="start" font-family="Consolas,monospace" font-size="20" font-weight="700" fill="#172e3b">meta.csv</text>
+<text x="559" y="244" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#076558">2건</text>
+</svg>

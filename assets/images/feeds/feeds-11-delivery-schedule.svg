@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">SFTP로 올리고 HTTPS로 가져가는 경우</title>
+<desc id="d">가공 서버에서 SFTP로 전송하면 광고주 서버에 있는 파일을 매체가 HTTPS로 내려받는다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="8" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">SFTP로 올리고 HTTPS로 가져가는 경우</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">FEEDS / 11</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<rect x="22" y="86" width="155" height="88" rx="8" fill="#edf3f5" stroke="none"/>
+<text x="99.5" y="122.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="400" fill="#516573">가공 서버</text>
+<text x="99.5" y="151.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5478">파일 생성</text>
+<rect x="223" y="86" width="155" height="88" rx="8" fill="#dff2ea" stroke="none"/>
+<text x="300.5" y="122.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="400" fill="#516573">광고주 서버</text>
+<text x="300.5" y="151.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#076558">google.tsv</text>
+<rect x="425" y="86" width="153" height="88" rx="8" fill="#edf3f5" stroke="none"/>
+<text x="501.5" y="122.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="400" fill="#516573">광고 매체</text>
+<text x="501.5" y="151.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5478">파일 수집</text>
+<path d="M181 130 L215 130" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M207 124 L215 130" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M207 136 L215 130" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M383 130 L416 130" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M408 124 L416 130" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M408 136 L416 130" stroke="#516573" stroke-width="2" fill="none"/>
+<text x="197" y="207" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#1a5478">SFTP로 전송</text>
+<text x="408" y="207" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#076558">HTTPS로 수집</text>
+<path d="M22 236 L578 236" stroke="#cad6da" stroke-width="1" fill="none"/>
+<text x="300" y="271" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#172e3b">같은 파일을 올릴 때와 읽어 갈 때의 방식이 다를 수 있다.</text>
+</svg>
