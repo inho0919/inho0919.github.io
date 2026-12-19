@@ -1,21 +1,14 @@
 <nav id="site-nav" class="site-nav" aria-label="주 메뉴">
-  {% capture published_urls %}{% include published-post-urls.html posts=site.posts %}{% endcapture %}
-  {% assign published_urls = published_urls | split: '<br>' %}
-  {% assign published_posts = site.posts | where_exp: 'post', 'published_urls contains post.url' %}
   {% for section in site.data.navigation %}
-    {% assign section_posts = published_posts | where: "section", section.key %}
     <details class="nav-section" data-section-key="{{ section.key }}" data-section-url="{{ section.url | relative_url | escape }}"{% if page.section == section.key %} open{% endif %}>
       <summary class="nav-section-label">{{ section.name | escape }}</summary>
       <div class="nav-topics">
-        {% if section_posts.size > 0 %}<a class="nav-leaf" href="{{ section.url | relative_url }}">전체 글</a>{% endif %}
         {% for topic in site.data.blog_topics[section.key] %}
           {% assign topic_key = topic.name | slugify %}
           {% assign topic_url = section.url | append: topic_key | append: '/' %}
-          {% assign topic_posts = section_posts | where: "topic", topic.name %}
           <details class="nav-topic" data-topic-key="{{ topic_key }}" data-topic-url="{{ topic_url | relative_url | escape }}"{% if topic.previous_slug %} data-previous-topic-key="{{ topic.previous_slug | escape }}"{% endif %}{% if page.section == section.key and page.topic == topic.name %} open{% endif %}>
             <summary class="nav-topic-label">{{ topic.name | escape }}</summary>
             <ul class="nav-leaves">
-              {% if topic_posts.size > 0 %}<li><a class="nav-leaf" href="{{ topic_url | relative_url | escape }}">전체 글</a></li>{% endif %}
               {% assign subtopics = site.data.blog_topics.shared_subtopics[section.key] | default: topic.subtopics %}
               {% for subtopic in subtopics %}
                 {% assign leaf_key = subtopic | slugify %}
