@@ -54,7 +54,8 @@ tech-notes:
       - CI/CD
       - Networking
       - Health Check
-  - name: AdTech
+  - name: MarTech
+    previous_slug: adtech
     subtopics:
       - Trackers
       - Feeds

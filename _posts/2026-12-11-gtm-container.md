@@ -2,7 +2,7 @@
 title: "Google Tag Manager 1편 — 컨테이너 설치"
 description: "메인에서는 GTM이 잘 뜨는데 결제하고 돌아오면 사라진다. 파란 줄노트 한 권을 주문하면서 어디서 빠졌는지 찾아보자."
 section: tech-notes
-topic: AdTech
+topic: MarTech
 subtopic: Trackers
 series_order: 16
 diagram:

@@ -2,7 +2,7 @@
 title: "TikTok Pixel"
 description: "결제창을 한 번 닫고 다시 결제해 본다. TikTok에 장바구니와 구매가 각각 몇 건 찍혀야 할까?"
 section: tech-notes
-topic: AdTech
+topic: MarTech
 subtopic: Trackers
 series_order: 11
 diagram:

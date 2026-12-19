@@ -2,7 +2,7 @@
 title: "Taboola Pixel"
 description: "결제에 실패해도 구매가 한 건 찍힌다. 타불라에 등록한 주소와 실제로 전송한 이벤트를 따로 확인해 보자."
 section: tech-notes
-topic: AdTech
+topic: MarTech
 subtopic: Trackers
 series_order: 14
 diagram:

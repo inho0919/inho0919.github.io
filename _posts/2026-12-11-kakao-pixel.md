@@ -2,7 +2,7 @@
 title: "Kakao Pixel"
 description: "카카오 픽셀 구매 예제의 첫 줄에 방문 이벤트가 들어 있다. 사이트에 이미 설치한 공통 코드와 겹치지 않는지 확인해 보자."
 section: tech-notes
-topic: AdTech
+topic: MarTech
 subtopic: Trackers
 series_order: 10
 diagram:

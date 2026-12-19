@@ -2,7 +2,7 @@
 title: "공통 스크립트"
 description: "쇼핑몰 메인에만 붙여 놓으면 광고를 보고 상품 페이지에 바로 들어온 사람은 어떻게 될까?"
 section: tech-notes
-topic: AdTech
+topic: MarTech
 subtopic: Trackers
 series_order: 2
 diagram:

@@ -2,7 +2,7 @@
 title: "네이버 전환 스크립트 (trans)"
 description: "노트 한 권으로는 찾기 힘든 금액 오류가 있다. 네이버 구매 이벤트를 만들고 수량을 두 권으로 바꿔 보자."
 section: tech-notes
-topic: AdTech
+topic: MarTech
 subtopic: Trackers
 series_order: 9
 diagram:

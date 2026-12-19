@@ -2,7 +2,7 @@
 title: "Google Tag Manager 3편 — 변수와 dataLayer"
 description: "주문 완료 주소는 늘 같은데 주문번호와 금액은 매번 다르다. 쇼핑몰이 넘긴 값을 GTM 미리보기에서 직접 꺼내 보자."
 section: tech-notes
-topic: AdTech
+topic: MarTech
 subtopic: Trackers
 series_order: 18
 diagram:

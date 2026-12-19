@@ -28,7 +28,7 @@ GitHub Pages와 Jekyll로 운영하는 한국어 기술 블로그입니다. 디�
 소분류는 `_data/published_subtopics.yml`에 주소를 올린 뒤 공개합니다. 목록이 `[]`이면 모든 소분류에 `자료 이관중입니다.` 안내가 표시됩니다. 예를 들어 Trackers를 열려면 `[]`를 아래 내용으로 바꾸고, 다음 소분류부터는 주소를 한 줄씩 추가합니다.
 
 ```yaml
-- /tech-notes/adtech/trackers/
+- /tech-notes/martech/trackers/
 ```
 
 주소는 `category-pages/`의 해당 파일에 있는 `permalink` 값을 사용합니다. 공개 저장소에 올린 원본 파일은 GitHub에서 볼 수 있습니다.
@@ -40,7 +40,7 @@ npm install --prefix _scripts --no-save --package-lock=false js-yaml@4
 node _scripts/category-pages.cjs
 ```
 
-`category-pages/`에 생성된 파일을 분류 변경과 함께 커밋합니다. GitHub Pages가 이 파일을 읽어 `/tech-notes/adtech/trackers/` 같은 주소를 빌드합니다. 기존 분류에 글을 추가할 때는 글만 커밋하면 됩니다.
+`category-pages/`에 생성된 파일을 분류 변경과 함께 커밋합니다. GitHub Pages가 이 파일을 읽어 `/tech-notes/martech/trackers/` 같은 주소를 빌드합니다. 기존 분류에 글을 추가할 때는 글만 커밋하면 됩니다.
 
 ## 로컬 미리보기
 

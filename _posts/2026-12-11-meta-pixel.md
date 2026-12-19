@@ -2,7 +2,7 @@
 title: "Meta Pixel"
 description: "파란 줄노트는 한 권 팔렸는데 Meta Pixel Helper에 Purchase가 두 개 보인다. 같은 픽셀에서 두 번 보냈을까, 서로 다른 픽셀에서 한 번씩 받았을까?"
 section: tech-notes
-topic: AdTech
+topic: MarTech
 subtopic: Trackers
 series_order: 7
 diagram:

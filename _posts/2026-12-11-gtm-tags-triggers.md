@@ -2,7 +2,7 @@
 title: "Google Tag Manager 2편 — 태그와 트리거"
 description: "파란 줄노트 상세에서 장바구니 보기와 배송 안내를 번갈아 눌러 본다. GTM이 두 클릭을 어떻게 구별하는지 살펴보자."
 section: tech-notes
-topic: AdTech
+topic: MarTech
 subtopic: Trackers
 series_order: 17
 diagram:

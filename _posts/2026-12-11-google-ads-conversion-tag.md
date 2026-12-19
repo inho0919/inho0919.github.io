@@ -2,7 +2,7 @@
 title: "Google Ads 전환 태그"
 description: "노트 한 권을 결제하고 영수증을 두 번 열었다. 같은 노트를 한 권 더 주문했다. Google Ads에는 구매를 몇 번 보내야 할까?"
 section: tech-notes
-topic: AdTech
+topic: MarTech
 subtopic: Trackers
 series_order: 6
 diagram:

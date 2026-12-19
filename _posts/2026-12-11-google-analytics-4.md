@@ -2,7 +2,7 @@
 title: "Google Analytics 4"
 description: "노트 한 권에 12,000원, 배송비가 3,000원이다. GA4에 찍힌 구매 금액이 12,000원이면 3,000원은 어디로 갔을까?"
 section: tech-notes
-topic: AdTech
+topic: MarTech
 subtopic: Trackers
 series_order: 5
 diagram:

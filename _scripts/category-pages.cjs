@@ -15,13 +15,16 @@ function slug(label) {
   return result;
 }
 
-function addPage({ key: section, url }, topic, subtopic) {
+function addPage({ key: section, url }, { name: topic, previous_slug }, subtopic) {
   const parts = subtopic === undefined ? [topic] : [topic, subtopic];
   const segments = parts.map(slug);
   const filename = [slug(section), ...segments].join("--") + ".html";
   const permalink = url + segments.join("/") + "/";
   if (pages.has(filename)) throw new Error(`Duplicate category route: ${permalink}`);
   const fields = { layout: "category", permalink, title: parts.at(-1), section, topic, subtopic };
+  if (previous_slug) {
+    fields.redirect_from = url + [previous_slug, ...segments.slice(1)].join("/") + "/";
+  }
   const lines = Object.entries(fields)
     .filter(([, value]) => value !== undefined)
     .map(([key, value]) => key + ": " + JSON.stringify(value));
@@ -30,9 +33,9 @@ function addPage({ key: section, url }, topic, subtopic) {
 
 for (const section of navigation) {
   for (const group of topics[section.key]) {
-    addPage(section, group.name);
+    addPage(section, group);
     for (const leaf of topics.shared_subtopics?.[section.key] ?? group.subtopics ?? []) {
-      addPage(section, group.name, leaf);
+      addPage(section, group, leaf);
     }
   }
 }

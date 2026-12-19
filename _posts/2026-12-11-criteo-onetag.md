@@ -2,7 +2,7 @@
 title: "Criteo OneTag"
 description: "12,000원이 정확히 찍혔는데 상품이 다르다. 크리테오에 보낸 상품 피드와 구매 이벤트를 한 줄씩 맞춰 보자."
 section: tech-notes
-topic: AdTech
+topic: MarTech
 subtopic: Trackers
 series_order: 13
 diagram:

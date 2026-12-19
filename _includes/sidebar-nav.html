@@ -12,7 +12,7 @@
           {% assign topic_key = topic.name | slugify %}
           {% assign topic_url = section.url | append: topic_key | append: '/' %}
           {% assign topic_posts = section_posts | where: "topic", topic.name %}
-          <details class="nav-topic" data-topic-key="{{ topic_key }}" data-topic-url="{{ topic_url | relative_url | escape }}"{% if page.section == section.key and page.topic == topic.name %} open{% endif %}>
+          <details class="nav-topic" data-topic-key="{{ topic_key }}" data-topic-url="{{ topic_url | relative_url | escape }}"{% if topic.previous_slug %} data-previous-topic-key="{{ topic.previous_slug | escape }}"{% endif %}{% if page.section == section.key and page.topic == topic.name %} open{% endif %}>
             <summary class="nav-topic-label">{{ topic.name | escape }}</summary>
             <ul class="nav-leaves">
               {% if topic_posts.size > 0 %}<li><a class="nav-leaf" href="{{ topic_url | relative_url | escape }}">전체 글</a></li>{% endif %}

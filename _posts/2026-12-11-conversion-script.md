@@ -2,7 +2,7 @@
 title: "전환 스크립트"
 description: "결제 완료 화면을 새로고침했다. 페이지는 두 번 봤는데 주문은 몇 건으로 잡혀야 할까?"
 section: tech-notes
-topic: AdTech
+topic: MarTech
 subtopic: Trackers
 series_order: 3
 diagram:

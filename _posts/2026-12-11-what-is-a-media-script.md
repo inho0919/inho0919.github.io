@@ -2,7 +2,7 @@
 title: "매체 스크립트란?"
 description: "2022년 1월, 광고대행사 개발팀에 들어가서 처음 맡은 일이 매체 스크립트 설치였다."
 section: tech-notes
-topic: AdTech
+topic: MarTech
 subtopic: Trackers
 series_order: 1
 diagram:

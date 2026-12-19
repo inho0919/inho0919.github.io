@@ -2,7 +2,7 @@
 title: "매체 스크립트 설치 방법"
 description: "구매 스크립트를 설치해 달라는 요청이 왔다. 근데 테스트 주문을 넣어 보니 벌써 구매가 한 건 찍힌다."
 section: tech-notes
-topic: AdTech
+topic: MarTech
 subtopic: Trackers
 series_order: 4
 diagram:

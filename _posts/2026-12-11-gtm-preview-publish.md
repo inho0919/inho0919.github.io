@@ -2,7 +2,7 @@
 title: "Google Tag Manager 5편 — 미리보기로 검증하고 배포하기"
 description: "주문은 한 건이고 GTM에서도 구매 태그가 한 번 실행됐다. 근데 같은 주문번호로 구매가 두 번 나갔다면 어디를 봐야 할까?"
 section: tech-notes
-topic: AdTech
+topic: MarTech
 subtopic: Trackers
 series_order: 20
 diagram:

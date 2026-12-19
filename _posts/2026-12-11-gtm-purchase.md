@@ -2,7 +2,7 @@
 title: "Google Tag Manager 4편 — 구매 이벤트 연결하기"
 description: "GTM의 트리거에도, GA4 이벤트 태그에도 이벤트 이름을 적는 칸이 있다. 파란 줄노트를 한 권 팔았을 때 두 칸에 뭘 적을까?"
 section: tech-notes
-topic: AdTech
+topic: MarTech
 subtopic: Trackers
 series_order: 19
 diagram:

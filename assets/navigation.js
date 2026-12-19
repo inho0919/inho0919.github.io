@@ -117,7 +117,7 @@
       ["서비스-배포", "ci-cd"],
       ["로그와-모니터링", "health-check"]
     ])],
-    ["adtech", new Map([
+    ["martech", new Map([
       ["ad-platform-scripts", "trackers"],
       ["product-feeds", "feeds"],
       ["static-crawling", "scraping-static"],
@@ -211,14 +211,16 @@
     const topics = [...section.querySelectorAll("details.nav-topic[data-topic-url]")];
     let fragment = url.hash.slice(1);
     try { fragment = decodeURIComponent(fragment); } catch { /* Keep the raw fragment. */ }
-    const [anchorTopic, anchorLeaf] = fragment.split("--");
+    const [rawTopic, anchorLeaf] = fragment.split("--");
+    const resolveTopic = key => topics.find(topic => topic.dataset.previousTopicKey === key)?.dataset.topicKey || key;
+    const anchorTopic = resolveTopic(rawTopic);
     const sectionKey = section.dataset.sectionKey;
     const hasCategoryAnchor = topics.some(topic => topic.dataset.topicKey === anchorTopic) ||
       (sectionKey === "projects" && previousProjects.has(anchorTopic)) ||
       (sectionKey === "ai-ax" && previousAiTopics.has(anchorTopic));
     if (!hasQuery && !hasCategoryAnchor) return url;
 
-    let topicKey = url.searchParams.get("topic") || anchorTopic;
+    let topicKey = resolveTopic(url.searchParams.get("topic") || rawTopic);
     let subtopicKey = url.searchParams.get("subtopic") || anchorLeaf;
     if (sectionKey === "projects") {
       topicKey = previousProjects.get(topicKey) || topicKey;

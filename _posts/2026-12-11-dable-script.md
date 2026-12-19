@@ -2,7 +2,7 @@
 title: "Dable 스크립트"
 description: "데이블에서 회원가입 스크립트가 활성으로 보인다. 근데 모바일에서 가입한 내역만 안 들어온다면 어디부터 봐야 할까?"
 section: tech-notes
-topic: AdTech
+topic: MarTech
 subtopic: Trackers
 series_order: 15
 diagram:

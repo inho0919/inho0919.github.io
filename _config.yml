@@ -6,6 +6,8 @@ lang: ko
 timezone: Asia/Seoul
 permalink: /notes/:title/
 markdown: kramdown
+plugins:
+  - jekyll-redirect-from
 defaults:
   - scope:
       path: ""
