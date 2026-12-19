@@ -15,10 +15,10 @@ layout: default
       {% endif %}
     {% endif %}
     {% if page.section == 'tech-notes' %}
-      <nav class="post-path" aria-label="글 분류">
+      <nav class="category-path" aria-label="글 분류">
         <a href="{{ section_menu.url | relative_url | escape }}">{{ section_menu.name | escape }}</a>
-        {% if topic_url %}<span aria-hidden="true">&gt;</span><a href="{{ topic_url | relative_url | escape }}">{{ topic.name | escape }}</a>{% endif %}
-        {% if leaf_url %}<span aria-hidden="true">&gt;</span><a href="{{ leaf_url | relative_url | escape }}">{{ page.subtopic | escape }}</a>{% endif %}
+        {% if topic_url %}<span aria-hidden="true">/</span><a href="{{ topic_url | relative_url | escape }}">{{ topic.name | escape }}</a>{% endif %}
+        {% if leaf_url %}<span aria-hidden="true">/</span><a href="{{ leaf_url | relative_url | escape }}">{{ page.subtopic | escape }}</a>{% endif %}
       </nav>
     {% else %}
       {% assign back_url = leaf_url | default: topic_url | default: section_menu.url %}

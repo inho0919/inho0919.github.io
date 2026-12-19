@@ -207,7 +207,7 @@
 
   function updateReadingMenu() {
     if (!readingMenu) return;
-    readingMenu.hidden = !mobileScreen.matches || !main.querySelector("article.post, .post-list");
+    readingMenu.hidden = !mobileScreen.matches;
     readingMenu.setAttribute("aria-expanded", "false");
   }
 

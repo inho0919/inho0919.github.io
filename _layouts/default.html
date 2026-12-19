@@ -19,8 +19,8 @@
       <aside class="site-sidebar" aria-label="프로필과 메뉴">
         <a class="site-brand" href="{{ '/' | relative_url }}" data-nav="home" aria-label="Kapship 홈"{% if page.section == 'home' %} aria-current="page"{% endif %}>Kapship</a>
         <button class="reading-menu" type="button" aria-controls="vinyl-player site-nav" aria-expanded="false" hidden>메뉴</button>
-        {% include vinyl-player.html %}
         {% include sidebar-nav.html %}
+        {% include vinyl-player.html %}
       </aside>
       <main class="main-content" id="main-content" tabindex="-1" data-section="{{ page.section | escape }}"{% if page.topic %} data-topic-key="{{ page.topic | slugify }}"{% endif %}{% if page.subtopic %} data-subtopic-key="{{ page.subtopic | slugify }}"{% endif %}>
         {% if post_status == 'pending' %}<p class="empty-state">자료 이관중입니다.</p>{% else %}{{ content }}{% endif %}
