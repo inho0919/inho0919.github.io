@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="478" height="206" viewBox="0 0 478 206" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">Kapship 상점 픽셀과 기획전 픽셀의 수신표</title>
+  <desc id="desc">두 픽셀이 초기화된 페이지에서 PageView는 상점 픽셀 A와 기획전 픽셀 B에 보낸다. 이 예시에서 Purchase는 상점 픽셀 A로만 보낸다.</desc>
+  <style>
+    text { fill: #202020; font: 19px 'Malgun Gothic', Arial, sans-serif; }
+    .label { font-weight: bold; }
+    .code { font: 19px Consolas, 'Liberation Mono', monospace; }
+    .box { fill: white; stroke: #292929; stroke-width: 1.5; }
+    .rule { fill: none; stroke: #292929; stroke-width: 1.4; }
+  </style>
+  <rect width="478" height="206" fill="white"/>
+  <text x="16" y="37" class="label">Kapship 픽셀 수신표</text>
+  <rect x="16" y="55" width="446" height="137" class="box"/>
+  <path d="M16 98h446M16 144h446M152 55v137M300 55v137" class="rule"/>
+  <text x="31" y="83">이벤트</text>
+  <text x="226" y="83" text-anchor="middle">상점 픽셀 A</text>
+  <text x="381" y="83" text-anchor="middle">기획전 픽셀 B</text>
+  <text x="31" y="129" class="code">PageView</text>
+  <text x="226" y="129" text-anchor="middle">수신</text>
+  <text x="381" y="129" text-anchor="middle">수신</text>
+  <text x="31" y="175" class="code">Purchase</text>
+  <text x="226" y="175" text-anchor="middle">수신</text>
+  <text x="381" y="175" text-anchor="middle" fill="#292929">전송 안 함</text>
+</svg>

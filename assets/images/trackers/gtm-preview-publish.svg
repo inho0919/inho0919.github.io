@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="256" viewBox="0 0 480 256" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">한 주문을 Tag Assistant와 GA4에서 대조하기</title>
+  <desc id="desc">Tag Assistant에서 주문 확정 이벤트와 구매 태그 실행을 확인한다. GA4 DebugView에서 같은 주문의 purchase를 연다. 두 화면의 주문번호는 DEMO-ORDER-42이고 금액은 12,000원이다.</desc>
+  <style>
+    text { font-family: Arial, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif; font-size: 20px; fill: #202020; }
+    .heading { font-size: 21px; font-weight: 700; }
+    .key { fill: #205c87; font-weight: 700; }
+    .box { fill: white; stroke: #292929; stroke-width: 1.4; }
+    .rule { stroke: #afbac1; stroke-width: 1.2; }
+  </style>
+  <rect width="480" height="256" fill="white"/>
+  <rect class="box" x="10" y="15" width="214" height="226"/>
+  <rect class="box" x="256" y="15" width="214" height="226"/>
+  <path class="rule" d="M26 66H208M272 66H454M26 151H208M272 151H454"/>
+  <g text-anchor="middle">
+    <text class="heading" x="117" y="49">Tag Assistant</text>
+    <text class="heading" x="363" y="49">GA4 DebugView</text>
+    <text x="117" y="99">주문 확정 이벤트</text>
+    <text x="117" y="130">구매 태그 1회 실행</text>
+    <text x="363" y="99">테스트 기기</text>
+    <text x="363" y="130">purchase 수신</text>
+    <text class="key" x="117" y="185">DEMO-ORDER-42</text>
+    <text class="key" x="363" y="185">DEMO-ORDER-42</text>
+    <text x="117" y="219">12,000원</text>
+    <text x="363" y="219">12,000원</text>
+    <text class="key" x="240" y="185">=</text>
+    <text class="key" x="240" y="219">=</text>
+  </g>
+</svg>

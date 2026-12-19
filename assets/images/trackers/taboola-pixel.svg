@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="291" viewBox="0 0 480 291" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">타불라 구매 전환을 주소 또는 이벤트로 측정하는 예</title>
+  <desc id="desc">두 경우 모두 기본 픽셀을 설치한다. 성공 주문만 보는 전용 주소는 URL 규칙으로 잡는다. 결제 대기, 성공, 실패가 같은 주소라면 주문 확정 시에만 구매 이벤트를 보낸다.</desc>
+  <style>
+    text { font: 19px "Malgun Gothic", "Apple SD Gothic Neo", Arial, sans-serif; fill: #222; }
+    .bold { font-weight: 700; }
+    .code { font: 19px Consolas, Menlo, "Malgun Gothic", monospace; fill: #205c87; }
+    .box { fill: white; stroke: #292929; stroke-width: 1.4; }
+    .line { fill: none; stroke: #292929; stroke-width: 1.5; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#292929"/></marker>
+  </defs>
+  <rect width="480" height="291" fill="white"/>
+  <rect x="130" y="18" width="220" height="43" class="box"/>
+  <text x="240" y="46" class="bold" text-anchor="middle">기본 픽셀 설치</text>
+  <path d="M240 62v29" class="line"/>
+  <path d="M240 91H121v28" class="line" marker-end="url(#arrow)"/>
+  <path d="M240 91H358v28" class="line" marker-end="url(#arrow)"/>
+  <text x="121" y="147" text-anchor="middle">성공 전용 주소</text>
+  <text x="358" y="147" text-anchor="middle">성공과 실패 주소 동일</text>
+  <text x="121" y="175" class="code" text-anchor="middle">/order/complete</text>
+  <text x="358" y="175" class="code" text-anchor="middle">/checkout</text>
+  <path d="M121 186v26" class="line" marker-end="url(#arrow)"/>
+  <path d="M358 186v26" class="line" marker-end="url(#arrow)"/>
+  <rect x="11" y="218" width="220" height="53" class="box"/>
+  <rect x="248" y="218" width="220" height="53" class="box"/>
+  <text x="121" y="251" class="bold" text-anchor="middle">완료 URL로 집계</text>
+  <text x="358" y="251" class="bold" text-anchor="middle">확정 후 이벤트 전송</text>
+</svg>

@@ -9,7 +9,14 @@ layout: default
   <h1>{{ page.title | escape }}</h1>
   {% if page.subtopic == nil or site.data.published_subtopics contains page.url %}
     {% assign posts = site.posts | where: 'section', page.section | where: 'topic', page.topic %}
-    {% if page.subtopic %}{% assign posts = posts | where: 'subtopic', page.subtopic %}{% endif %}
+    {% if page.subtopic %}
+      {% assign posts = posts | where: 'subtopic', page.subtopic %}
+      {% assign numbered_posts = posts | where_exp: 'post', 'post.series_order != nil' | sort: 'series_order' %}
+      {% if numbered_posts.size > 0 %}
+        {% assign other_posts = posts | where_exp: 'post', 'post.series_order == nil' %}
+        {% assign posts = numbered_posts | concat: other_posts %}
+      {% endif %}
+    {% endif %}
     {% assign section_page = site.pages | where: 'url', section_menu.url | first %}
     {% assign category_copy = '' %}
     {% if section_page.content_topic == page.topic %}

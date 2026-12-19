@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="256" viewBox="0 0 480 256" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">구버전 네이버 구매값이 실리는 순서</title>
+  <desc id="desc">Kapship의 결제 성공 화면에서 wcs.cnv로 만든 12,000원 구매 전환값을 _nasa["cnv"]에 담는다. 이후 공통 코드가 wcs_do(_nasa)를 호출하면서 방문과 구매값이 함께 전송된다.</desc>
+  <style>
+    text { font: 19px "Malgun Gothic", "Apple SD Gothic Neo", Arial, sans-serif; fill: #222; }
+    .bold { font-weight: 700; }
+    .code { font: 19px Consolas, Menlo, "Malgun Gothic", monospace; }
+    .box { fill: white; stroke: #292929; stroke-width: 1.4; }
+    .line { fill: none; stroke: #292929; stroke-width: 1.5; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#292929"/></marker>
+  </defs>
+  <rect width="480" height="256" fill="white"/>
+  <rect x="16" y="21" width="212" height="106" class="box"/>
+  <text x="122" y="51" class="bold" text-anchor="middle">Kapship 주문 완료</text>
+  <text x="122" y="80" text-anchor="middle">노트 1권</text>
+  <text x="122" y="106" text-anchor="middle">결제 12,000원</text>
+  <path d="M230 73h37" class="line" marker-end="url(#arrow)"/>
+  <rect x="270" y="21" width="194" height="106" class="box"/>
+  <text x="367" y="51" class="bold" text-anchor="middle">구매값 준비</text>
+  <text x="367" y="81" class="code" text-anchor="middle">wcs.cnv</text>
+  <text x="367" y="106" class="code" text-anchor="middle">_nasa["cnv"]</text>
+  <path d="M367 129v35" class="line" marker-end="url(#arrow)"/>
+  <rect x="270" y="169" width="194" height="64" class="box"/>
+  <text x="367" y="195" text-anchor="middle">공통 코드 실행</text>
+  <text x="367" y="219" class="code" text-anchor="middle">wcs_do(_nasa)</text>
+  <path d="M268 201h-37" class="line" marker-end="url(#arrow)"/>
+  <rect x="16" y="169" width="212" height="64" class="box"/>
+  <text x="122" y="195" class="bold" text-anchor="middle">네이버에 전송</text>
+  <text x="122" y="219" text-anchor="middle">방문 로그 + 구매값</text>
+</svg>

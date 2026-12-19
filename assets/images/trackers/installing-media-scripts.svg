@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="264" viewBox="0 0 480 264" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">구매 태그를 설치하는 세 가지 위치</title>
+  <desc id="desc">Kapship에 구매 태그를 설치할 때 직접 설치는 사이트 코드, GTM 방식은 컨테이너의 태그와 트리거, 호스팅사 연동은 쇼핑몰 관리자에서 설정한다. 같은 구매 태그를 중복으로 설치하지 않는다.</desc>
+  <style>
+    text { font-family: 'Malgun Gothic', Arial, sans-serif; font-size: 20px; fill: #202020; }
+    .heading { font-weight: 700; }
+    .note { font-size: 18px; fill: #205c87; }
+    .box { fill: white; stroke: #292929; stroke-width: 1.4; }
+    .line { fill: none; stroke: #292929; stroke-width: 1.4; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 7 6" refX="6" refY="3" markerWidth="7" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L7 3L0 6Z" fill="#292929"/></marker>
+  </defs>
+  <rect width="480" height="264" fill="white"/>
+  <text x="20" y="33" class="heading">설치 방법</text>
+  <text x="224" y="33" class="heading">구매 태그를 설정하는 곳</text>
+  <g>
+    <rect class="box" x="218" y="49" width="245" height="60"/>
+    <rect class="box" x="218" y="119" width="245" height="60"/>
+    <rect class="box" x="218" y="189" width="245" height="60"/>
+  </g>
+  <text x="20" y="86">직접 설치</text>
+  <text x="20" y="156">GTM</text>
+  <text x="20" y="226">호스팅사 연동</text>
+  <path class="line" d="M153 79H212" marker-end="url(#arrow)"/>
+  <path class="line" d="M153 149H212" marker-end="url(#arrow)"/>
+  <path class="line" d="M153 219H212" marker-end="url(#arrow)"/>
+  <g text-anchor="middle">
+    <text x="340" y="74" class="heading">Kapship 사이트 코드</text>
+    <text x="340" y="99" class="note">결제 성공 처리</text>
+    <text x="340" y="144" class="heading">GTM 컨테이너</text>
+    <text x="340" y="169" class="note">태그와 트리거</text>
+    <text x="340" y="214" class="heading">쇼핑몰 관리자</text>
+    <text x="340" y="239" class="note">매체 연동 설정</text>
+  </g>
+</svg>

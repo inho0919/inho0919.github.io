@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="206" viewBox="0 0 500 206" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">Kapship의 페이지별 카카오 픽셀 호출</title>
+  <desc id="desc">상품 상세 화면과 결제 완료 화면이 열릴 때 공통 레이아웃은 각각 pageView를 한 번 호출한다. 결제가 성공한 주문에서는 purchase도 한 번 호출한다.</desc>
+  <style>
+    text { fill: #202020; font: 19px 'Malgun Gothic', Arial, sans-serif; }
+    .label { font-weight: bold; }
+    .code { font: 19px Consolas, 'Liberation Mono', monospace; }
+    .box { fill: white; stroke: #292929; stroke-width: 1.5; }
+    .rule { fill: none; stroke: #292929; stroke-width: 1.4; }
+  </style>
+  <rect width="500" height="206" fill="white"/>
+  <rect x="14" y="36" width="185" height="102" class="box"/>
+  <text x="107" y="70" class="label" text-anchor="middle">상품 상세 화면</text>
+  <path d="M14 86h185" class="rule"/>
+  <text x="25" y="119" class="code">pageView()</text>
+  <text x="187" y="119" text-anchor="end">1회</text>
+  <text x="247" y="88" text-anchor="middle">결제 성공</text>
+  <path d="M204 104h78" class="rule"/>
+  <path d="m282 100 8 4-8 4z" fill="#292929"/>
+  <rect x="295" y="36" width="191" height="144" class="box"/>
+  <text x="390" y="70" class="label" text-anchor="middle">결제 완료 화면</text>
+  <path d="M295 86h191" class="rule"/>
+  <text x="306" y="119" class="code">pageView()</text>
+  <text x="473" y="119" text-anchor="end">1회</text>
+  <text x="306" y="157" class="code">purchase()</text>
+  <text x="473" y="157" text-anchor="end">1회</text>
+</svg>

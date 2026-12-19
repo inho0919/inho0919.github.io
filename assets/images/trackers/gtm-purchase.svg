@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="506" height="270" viewBox="0 0 506 270" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">주문 이벤트를 구매 태그에 연결하는 예</title>
+  <desc id="desc">Kapship 사이트에서 주문을 확정하고 kapship_order_confirmed와 ecommerce를 dataLayer에 넣는다. GTM에서 이 이름과 일치하는 맞춤 트리거로 GA4 이벤트 태그를 실행하고 purchase를 보낸다.</desc>
+  <style>
+    text { font-family: Arial, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; font-size: 20px; fill: #292929; }
+    .head { font-size: 23px; font-weight: 700; }
+    .bold { font-weight: 700; }
+    .center { text-anchor: middle; }
+    .blue { fill: #205c87; }
+    .box { stroke: #292929; stroke-width: 1.5; fill: white; }
+    .rule, .arrow { stroke: #292929; fill: none; stroke-width: 1.2; }
+    .arrow { marker-end: url(#tip); }
+  </style>
+  <defs>
+    <marker id="tip" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto">
+      <path d="M0 1L7 4L0 7Z" fill="#292929"/>
+    </marker>
+  </defs>
+  <rect width="506" height="270" fill="white"/>
+  <text class="bold" x="20" y="42">Kapship</text>
+  <text x="20" y="70">주문 확정</text>
+  <path class="arrow" d="M134 54H189"/>
+  <rect class="box" x="200" y="15" width="286" height="85"/>
+  <text class="bold center" x="343" y="48">dataLayer</text>
+  <text class="blue center" x="343" y="78">kapship_order_confirmed</text>
+  <path class="arrow" d="M343 101V129"/>
+  <rect class="box" x="200" y="139" width="286" height="106"/>
+  <text class="head center" x="343" y="173">GTM</text>
+  <text class="center" x="343" y="202">맞춤 이벤트 이름 일치</text>
+  <text class="center" x="343" y="228">GA4 이벤트 태그 실행</text>
+  <path class="arrow" d="M199 202H140"/>
+  <text class="bold" x="20" y="195">GA4</text>
+  <text class="blue" x="20" y="223">purchase</text>
+</svg>

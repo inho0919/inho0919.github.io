@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="482" height="226" viewBox="0 0 482 226" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">Kapship의 웹 컨테이너 설치 범위</title>
+  <desc id="desc">공통 헤더를 쓰는 상품 상세와 주문 전용 헤더를 쓰는 주문 완료 화면에서 둘 다 GTM-EXAMPLE을 불러온다.</desc>
+  <style>
+    text { font: 20px Arial, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; fill: #222; }
+    .head { font-weight: 700; }
+    .tag { fill: #205c87; text-anchor: middle; font-weight: 700; }
+    .line { fill: none; stroke: #465563; stroke-width: 1.6; }
+  </style>
+  <rect width="482" height="226" fill="white"/>
+  <text class="head" x="18" y="33">Kapship 쇼핑몰</text>
+  <path class="line" d="M18 49H464"/>
+  <text class="head" x="18" y="82">상품 상세</text>
+  <text x="18" y="111">공통 헤더</text>
+  <text class="head" x="18" y="165">주문 완료</text>
+  <text x="18" y="194">주문 전용 헤더</text>
+  <path class="line" d="M173 91H209V174H173 M209 132H246 M237 126L246 132L237 138"/>
+  <rect class="line" x="252" y="85" width="212" height="94" rx="5"/>
+  <text x="358" y="120" text-anchor="middle">GTM 웹 컨테이너</text>
+  <text class="tag" x="358" y="152">GTM-EXAMPLE</text>
+</svg>

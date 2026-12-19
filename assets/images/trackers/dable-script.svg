@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="219" viewBox="0 0 480 219" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">PC와 모바일에서 가입을 한 번씩 테스트한 예</title>
+  <desc id="desc">PC와 모바일에서 한 번씩 가입을 마쳤다. 방문 이벤트는 양쪽 모두 들어왔지만 가입 완료 수신은 PC 1건, 모바일 0건이다.</desc>
+  <style>
+    text { font: 19px "Malgun Gothic", "Apple SD Gothic Neo", Arial, sans-serif; fill: #222; }
+    .bold { font-weight: 700; }
+    .alert { fill: #b12625; font-weight: 700; }
+    .box { fill: white; stroke: #292929; stroke-width: 1.4; }
+    .line { fill: none; stroke: #292929; stroke-width: 1.5; }
+  </style>
+  <rect width="480" height="219" fill="white"/>
+  <text x="19" y="36" class="bold">기기별 회원가입 테스트 예시</text>
+  <rect x="18" y="58" width="444" height="140" class="box"/>
+  <path d="M18 104h444M18 151h444M164 58v140M308 58v140" class="line"/>
+  <text x="237" y="88" class="bold" text-anchor="middle">PC</text>
+  <text x="385" y="88" class="bold" text-anchor="middle">모바일</text>
+  <text x="33" y="134">양식 방문</text>
+  <text x="237" y="134" text-anchor="middle">1건</text>
+  <text x="385" y="134" text-anchor="middle">1건</text>
+  <text x="33" y="182">가입 완료</text>
+  <text x="237" y="182" text-anchor="middle">1건</text>
+  <text x="385" y="182" class="alert" text-anchor="middle">0건 (누락)</text>
+</svg>

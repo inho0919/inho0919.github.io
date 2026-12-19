@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="230" viewBox="0 0 480 230" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">X 기본 태그와 구매 이벤트 태그의 차이</title>
+  <desc id="desc">노트 상세에서는 기본 태그가 실행된다. 결제 성공 화면에서는 같은 기본 태그와 함께 구매 이벤트 태그가 실행된다.</desc>
+  <style>
+    text { font: 19px 'Malgun Gothic', 'Apple SD Gothic Neo', Arial, sans-serif; fill: #222; }
+    .bold { font-weight: bold; }
+    .code { font: 18px Consolas, Menlo, monospace; fill: #205c87; }
+    .box { fill: white; stroke: #292929; stroke-width: 1.4; }
+    .line { fill: none; stroke: #292929; stroke-width: 1.4; }
+  </style>
+  <rect width="480" height="230" fill="white"/>
+  <rect x="16" y="13" width="211" height="203" class="box"/>
+  <rect x="253" y="13" width="211" height="203" class="box"/>
+  <path d="M16 56h211M253 56h211M16 136h211M253 136h211" class="line"/>
+  <g text-anchor="middle">
+    <text x="121" y="42" class="bold">노트 상세</text>
+    <text x="358" y="42" class="bold">결제 완료</text>
+    <text x="121" y="87">기본 태그</text>
+    <text x="358" y="87">기본 태그</text>
+    <text x="121" y="116" class="code">DEMO_PIXEL</text>
+    <text x="358" y="116" class="code">DEMO_PIXEL</text>
+    <text x="121" y="183">구매 이벤트 없음</text>
+    <text x="358" y="167">구매 이벤트 태그</text>
+    <text x="358" y="195" class="bold">구매 이벤트 ID</text>
+  </g>
+</svg>

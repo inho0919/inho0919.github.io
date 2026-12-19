@@ -14,6 +14,7 @@ defaults:
       layout: post
       section: tech-notes
 exclude:
+  - Trackers-01-20.zip
   - README.md
   - Gemfile
   - Gemfile.lock

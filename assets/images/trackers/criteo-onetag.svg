@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="232" viewBox="0 0 500 232" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">Kapship 주문서와 피드에서 두 ID 찾기</title>
+  <desc id="desc">주문번호 DEMO-ORDER-42는 trackTransaction의 id와 연결한다. 파란 줄노트의 피드 ID NOTE-BLUE-01은 item 배열의 첫 상품 id와 연결한다.</desc>
+  <style>
+    text { fill: #202020; font: 19px 'Malgun Gothic', 'Apple SD Gothic Neo', Arial, sans-serif; }
+    .label { font-weight: bold; }
+    .code { font: 19px Consolas, 'Liberation Mono', monospace; }
+    .field { fill: #205c87; font-weight: bold; }
+    .box { fill: white; stroke: #292929; stroke-width: 1.5; }
+    .rule { fill: none; stroke: #292929; stroke-width: 1.5; }
+  </style>
+  <rect width="500" height="232" fill="white"/>
+  <text x="109" y="32" class="label" text-anchor="middle">Kapship</text>
+  <text x="377" y="32" class="label" text-anchor="middle">Criteo OneTag</text>
+  <rect x="14" y="50" width="191" height="71" class="box"/>
+  <text x="27" y="77">주문번호</text>
+  <text x="27" y="106" class="code">DEMO-ORDER-42</text>
+  <rect x="14" y="142" width="191" height="71" class="box"/>
+  <text x="27" y="169">피드의 상품 코드</text>
+  <text x="27" y="198" class="code">NOTE-BLUE-01</text>
+  <rect x="266" y="50" width="220" height="163" class="box"/>
+  <text x="280" y="78" class="code">trackTransaction</text>
+  <text x="280" y="108" class="code field">id</text>
+  <text x="280" y="163" class="code">item</text>
+  <text x="280" y="198" class="code field">item[0].id</text>
+  <path d="M210 100h42M210 191h42" class="rule"/>
+  <path d="m252 95 9 5-9 5zm0 91 9 5-9 5z" fill="#292929"/>
+</svg>

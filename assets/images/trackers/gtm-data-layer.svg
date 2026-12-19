@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="272" viewBox="0 0 490 272" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">GTM이 주문 확정 시점에 읽는 값</title>
+  <desc id="desc">kapship_order_confirmed 이벤트의 ecommerce에 주문번호 DEMO-ORDER-42, 상품 금액 12000, 통화 KRW, 파란 줄노트 한 권이 들어 있다.</desc>
+  <style>
+    text { font: 20px Arial, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; fill: #222; }
+    .head { font-weight: 700; }
+    .value { fill: #205c87; }
+    .rule { fill: none; stroke: #64798b; stroke-width: 1.4; }
+  </style>
+  <rect width="490" height="272" fill="white"/>
+  <text class="head" x="20" y="34">event</text>
+  <text class="value" x="153" y="34">kapship_order_confirmed</text>
+  <path class="rule" d="M20 49H470"/>
+  <text class="head" x="20" y="80">ecommerce</text>
+  <path class="rule" d="M34 92V219H57 M34 111H57 M34 147H57 M34 183H57"/>
+  <text x="68" y="117">transaction_id</text>
+  <text x="68" y="153">value</text>
+  <text x="68" y="189">currency</text>
+  <text x="68" y="225">items[0].item_id</text>
+  <text class="value" x="242" y="117">DEMO-ORDER-42</text>
+  <text class="value" x="242" y="153">12000</text>
+  <text class="value" x="242" y="189">KRW</text>
+  <text class="value" x="242" y="225">NOTE-BLUE-01</text>
+  <text x="242" y="253">파란 줄노트 1권</text>
+</svg>

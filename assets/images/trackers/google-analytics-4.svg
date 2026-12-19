@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="229" viewBox="0 0 500 229" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">Kapship 주문 영수증에서 GA4 purchase로 보내는 값</title>
+  <desc id="desc">결제 총액 15,000원은 노트 한 권 12,000원과 배송비 3,000원의 합계다. GA4 purchase에는 상품 금액을 value 12000, 배송비를 shipping 3000으로 보낸다.</desc>
+  <style>
+    text { fill: #202020; font: 19px 'Malgun Gothic', Arial, sans-serif; }
+    .label { font-weight: bold; }
+    .code { font: 19px Consolas, 'Liberation Mono', monospace; }
+    .box { fill: white; stroke: #292929; stroke-width: 1.5; }
+    .rule { fill: none; stroke: #292929; stroke-width: 1.4; }
+  </style>
+  <rect width="500" height="229" fill="white"/>
+  <rect x="14" y="16" width="214" height="196" class="box"/>
+  <text x="121" y="49" class="label" text-anchor="middle">Kapship 영수증</text>
+  <path d="M24 67h194M24 158h194" class="rule"/>
+  <text x="26" y="103">노트 1권</text>
+  <text x="216" y="103" text-anchor="end">12,000원</text>
+  <text x="26" y="141">배송비</text>
+  <text x="216" y="141" text-anchor="end">3,000원</text>
+  <text x="26" y="191">합계</text>
+  <text x="216" y="191" text-anchor="end" class="label">15,000원</text>
+  <rect x="278" y="16" width="208" height="144" class="box"/>
+  <text x="382" y="49" class="label" text-anchor="middle">GA4 purchase</text>
+  <path d="M288 67h188M234 97h31M234 135h31" class="rule"/>
+  <path d="m265 93 8 4-8 4zm0 38 8 4-8 4z" fill="#292929"/>
+  <text x="292" y="103" class="code">value</text>
+  <text x="473" y="103" text-anchor="end" class="code">12000</text>
+  <text x="292" y="141" class="code">shipping</text>
+  <text x="473" y="141" text-anchor="end" class="code">3000</text>
+</svg>

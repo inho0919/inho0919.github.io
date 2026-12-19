@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="233" viewBox="0 0 500 233" role="img" aria-labelledby="title desc" lang="ko">
+  <title id="title">같은 주문 조회와 새 주문의 구매 전송 횟수</title>
+  <desc id="desc">첫 주문 DEMO-ORDER-42는 1회, 같은 주문을 다시 조회하면 추가 전송은 0회, 새 주문 DEMO-ORDER-43은 1회다.</desc>
+  <style>
+    text { fill: #202020; font: 19px 'Malgun Gothic', Arial, sans-serif; }
+    .label { font-weight: bold; }
+    .code { font: 19px Consolas, 'Liberation Mono', monospace; }
+    .zero { fill: #205c87; font-weight: 700; }
+    .rule { fill: none; stroke: #292929; stroke-width: 1.4; }
+  </style>
+  <rect width="500" height="233" fill="white"/>
+  <rect x="12" y="105" width="476" height="56" fill="#edf5fa"/>
+  <path d="M12 49h476M12 105h476M12 161h476M12 217h476" class="rule"/>
+  <g text-anchor="middle">
+    <text x="89" y="34" class="label">쇼핑몰 동작</text>
+    <text x="251" y="34" class="label">주문번호</text>
+    <text x="412" y="34" class="label">구매 태그</text>
+    <text x="89" y="84">첫 주문 완료</text>
+    <text x="251" y="84" class="code">DEMO-ORDER-42</text>
+    <text x="412" y="84">1회 전송</text>
+    <text x="89" y="140">같은 주문 조회</text>
+    <text x="251" y="140" class="code">DEMO-ORDER-42</text>
+    <text x="412" y="140" class="zero">추가 전송 0회</text>
+    <text x="89" y="196">새 주문 완료</text>
+    <text x="251" y="196" class="code">DEMO-ORDER-43</text>
+    <text x="412" y="196">1회 전송</text>
+  </g>
+</svg>

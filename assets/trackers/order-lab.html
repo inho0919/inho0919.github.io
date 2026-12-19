@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>결제와 구매 이벤트 비교 실습 | Kapship</title>
+<style>
+*{box-sizing:border-box}
+body{font:16px/1.65 "Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:#182932;margin:0;background:#fff;word-break:keep-all}
+main{max-width:760px;margin:0 auto;padding:clamp(14px,3vw,32px)}
+header{display:flex;align-items:center;justify-content:space-between;color:#21675d;font-size:.84rem;letter-spacing:.04em;font-weight:bold}
+h1{font-size:clamp(1.35rem,4.8vw,1.8rem);line-height:1.3;letter-spacing:-.035em;margin:.65em 0 .4em}
+p{margin:.6rem 0}
+button{border:1px solid #bed1cd;border-radius:7px;background:#fff;color:#164d47;padding:.6rem .85rem;cursor:pointer;font:inherit;font-weight:bold}
+button:focus-visible{outline:3px solid #c38322;outline-offset:2px}
+button:enabled:hover{background:#e4f2f0}
+.primary{background:#105a53;color:#fff;border-color:#105a53}
+.primary:enabled:hover{background:#183e39}
+button:disabled{color:#69757b;border-color:#e3e7e9;background:#f5f7f7;cursor:default;font-weight:400}
+#reset{font-size:.81rem;letter-spacing:0;padding:.28em .8em}
+.goods{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.25rem;padding:1rem 0;border-block:1px solid #d9e4e4;margin-top:1rem}
+.goods code{color:#40565f;font-size:.86rem}
+.actions{display:flex;gap:.45rem;flex-wrap:wrap;margin:1.15rem 0 .85rem}
+#hint{color:#324f58;font-size:.92rem;min-height:2.9em}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
+.stats div{background:#f2f5f6;padding:.75rem;border-radius:8px;font-size:.84rem}
+.stats strong{display:block;font-size:1.6rem;line-height:1.5}
+.stats div:last-child{background:#e4f4ee;color:#0f5947}
+table{font-size:.87rem;width:100%;border-collapse:collapse;margin:1rem 0 .8rem;text-align:left;font-variant-numeric:tabular-nums}
+th,td{padding:.55rem .2rem;border-bottom:1px solid #d9e4e4}
+th:last-child,td:last-child{text-align:right}
+small{font-size:.82rem;color:#566870}
+@media(max-width:480px){.actions{display:grid;grid-template-columns:1fr 1fr}button{padding:.6rem .35rem;font-size:.9rem}.stats{gap:.3rem}.stats div{padding:.55rem;font-size:.78rem}table{font-size:.76rem}th,td{padding:.45rem .1rem}}
+</style>
+</head>
+<body>
+<main>
+<header><span>KAPSHIP &nbsp;/&nbsp; 실습 03</span><button id="reset" type="button">처음부터</button></header>
+<h1>결제창을 두 번 열면 구매는 몇 건일까?</h1>
+<p>한 번은 취소하고, 다시 결제한 뒤 완료 화면을 새로고침해 보자. 아래 숫자는 각 조건으로 구매를 기록했다면 생겼을 누적 건수다.</p>
+<div class="goods"><b>파란 줄노트 · 1권 · 12,000원</b><code id="order"></code></div>
+<div class="actions">
+<button type="button" id="cancel">승인 전 취소</button>
+<button type="button" class="primary" id="pay">결제 성공</button>
+<button type="button" id="reload" disabled>완료 화면 새로고침</button>
+<button type="button" id="next" disabled>새 주문</button>
+</div>
+<p id="hint" role="status"></p>
+<div class="stats" aria-live="polite">
+<div>결제 버튼 클릭<strong id="clicks">0</strong></div>
+<div>완료 화면 조회<strong id="views">0</strong></div>
+<div>실제 결제 확정<strong id="orders">0</strong></div>
+</div>
+<table><thead><tr><th scope="col">주문 끝자리</th><th scope="col">방금 한 행동</th><th scope="col">구매 추가</th></tr></thead><tbody id="events"></tbody></table>
+<small>연습용 화면이다. 실제 결제나 외부 데이터 전송은 없으며 최근 5개 행동을 표시한다.</small>
+<noscript>이 실습은 자바스크립트를 켠 상태에서 동작한다.</noscript>
+</main>
+<script>
+(() => {
+  const el = id => document.getElementById(id);
+  let number, paid, clicks, views, orders;
+  function update(msg, action, delta) {
+    el('order').textContent = 'DEMO-ORDER-' + number;
+    el('cancel').disabled = el('pay').disabled = paid;
+    el('reload').disabled = el('next').disabled = !paid;
+    el('clicks').textContent = clicks;
+    el('views').textContent = views;
+    el('orders').textContent = orders;
+    el('hint').textContent = msg;
+    if (!action) return;
+    const rows = el('events');
+    const tr = rows.insertRow(0);
+    for (const value of ['#' + number, action, '+' + delta + '건']) tr.insertCell().textContent = value;
+    if (rows.rows.length > 5) rows.deleteRow(-1);
+  }
+  function reset() {
+    number = 42; paid = false; clicks = views = orders = 0;
+    el('events').replaceChildren();
+    update('먼저 승인 전 취소를 눌러 보자. 결제 버튼을 눌렀다가 인증창을 닫은 상황이다.');
+  }
+  el('cancel').onclick = () => {
+    if (paid) return;
+    clicks++;
+    update('버튼은 눌렀지만 승인된 주문은 없다. 같은 주문으로 결제를 다시 시도해 보자.', '승인 전 취소', 0);
+  };
+  el('pay').onclick = () => {
+    if (paid) return;
+    clicks++; views++; orders++; paid = true;
+    update('결제 한 건이 확정됐다. 이번에는 완료 화면 새로고침을 눌러 보자.', '결제 성공', 1);
+  };
+  el('reload').onclick = () => {
+    if (!paid) return;
+    views++;
+    update('주문번호가 그대로다. 완료 화면 조회만 늘었다. 새 주문을 만들고 같은 상품을 다시 결제해 보자.', '완료 화면 새로고침', 0);
+  };
+  el('next').onclick = () => {
+    if (!paid) return;
+    number++; paid = false;
+    update('새 주문번호가 생겼다. 같은 상품을 같은 금액에 사도 이번 결제는 다른 주문이다.', '새 주문 생성', 0);
+  };
+  el('reset').onclick = reset;
+  reset();
+})();
+</script>
+</body>
+</html>
