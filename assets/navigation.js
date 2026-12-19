@@ -25,29 +25,69 @@
     return text.normalize("NFKC").toLowerCase();
   }
 
-  function updateSearch(query) {
-    const list = main.querySelector("[data-search-results]");
+  const pageSize = 5;
+
+  function renderPagination(url, query, page, total) {
+    const nav = main.querySelector(".pagination");
+    nav.replaceChildren();
+    nav.hidden = total <= 1;
+    if (nav.hidden) return;
+
+    function add(number, label, step = false) {
+      const disabled = number < 1 || number > total;
+      const item = document.createElement(disabled || number === page ? "span" : "a");
+      item.textContent = label;
+      item.setAttribute("aria-label", step ? label + " 페이지" : number + "페이지");
+      if (step) item.className = "page-step";
+      if (disabled) item.setAttribute("aria-disabled", "true");
+      else if (number === page) item.setAttribute("aria-current", "page");
+      else {
+        const target = new URL(url);
+        target.hash = "";
+        if (number === 1) target.searchParams.delete("page");
+        else target.searchParams.set("page", number);
+        if (query) target.searchParams.set("q", query);
+        item.href = target.href;
+      }
+      nav.append(item);
+    }
+
+    add(page - 1, "이전", true);
+    const start = Math.max(1, Math.min(page - 2, total - 4));
+    for (let i = start; i <= Math.min(total, start + 4); i++) add(i, String(i));
+    add(page + 1, "다음", true);
+  }
+
+  function updateList(url, query) {
+    const list = main.querySelector(".post-list");
     if (!list) return;
+    const posts = Array.from(list.children);
     const form = main.querySelector(".site-search-form");
+    let matches = posts;
     if (form) {
       form.hidden = false;
       form.elements.q.value = query;
+      const terms = normalizeSearch(query).split(/\s+/u).filter(Boolean);
+      if (terms.length) {
+        matches = posts.filter(post => {
+          const summary = post.querySelector(".post-summary").textContent;
+          const text = normalizeSearch(summary + " " + post.dataset.searchBody);
+          return terms.every(term => text.includes(term));
+        });
+      }
+      const status = main.querySelector("[data-search-status]");
+      if (!query) status.textContent = `전체 글 ${matches.length}개`;
+      else if (matches.length) status.textContent = `“${query}” 검색 결과 ${matches.length}개`;
+      else status.textContent = `“${query}”에 해당하는 글이 없습니다.`;
     }
 
-    const status = main.querySelector("[data-search-status]");
-    const posts = list.querySelectorAll("[data-search-post]");
-    const terms = normalizeSearch(query).split(/\s+/u).filter(Boolean);
-    let count = 0;
-    for (const post of posts) {
-      const text = normalizeSearch(post.textContent + " " + post.dataset.searchBody);
-      post.hidden = !terms.every(term => text.includes(term));
-      if (!post.hidden) count++;
-    }
-    list.hidden = count === 0;
-    if (posts.length === 0) return; // Keep the empty blog's message from Jekyll.
-    if (!query) status.textContent = `전체 글 ${count}개`;
-    else if (count) status.textContent = `“${query}” 검색 결과 ${count}개`;
-    else status.textContent = `“${query}”에 해당하는 글이 없습니다.`;
+    const total = Math.ceil(matches.length / pageSize);
+    const requested = Number(url.searchParams.get("page"));
+    const page = Number.isInteger(requested) && requested > 0 && requested <= total ? requested : 1;
+    const visible = new Set(matches.slice((page - 1) * pageSize, page * pageSize));
+    for (const post of posts) post.hidden = !visible.has(post);
+    list.hidden = !matches.length;
+    renderPagination(url, query, page, total);
   }
 
   let currentURL = new URL(location.href);
@@ -55,7 +95,7 @@
   if (currentURL.href !== location.href && history.replaceState) {
     history.replaceState({ ...history.state, kapshipSearch: initialQuery }, "", currentURL);
   }
-  updateSearch(initialQuery);
+  updateList(currentURL, initialQuery);
 
   const positions = new Map();
   const session = Date.now().toString(36);
@@ -138,8 +178,8 @@
     ])]
   ]);
 
-  function entryState(query) {
-    return { ...history.state, kapshipEntry: session + "-" + (++sequence), kapshipSearch: query };
+  function entryState(query, fromList = null) {
+    return { ...history.state, kapshipEntry: session + "-" + (++sequence), kapshipSearch: query, fromList };
   }
 
   const canonicalURL = categoryDestination(currentURL);
@@ -167,7 +207,7 @@
 
   function updateReadingMenu() {
     if (!readingMenu) return;
-    readingMenu.hidden = !mobileScreen.matches || !main.querySelector("article.post");
+    readingMenu.hidden = !mobileScreen.matches || !main.querySelector("article.post, .post-list");
     readingMenu.setAttribute("aria-expanded", "false");
   }
 
@@ -183,6 +223,15 @@
   function changeMain(page, nextMain) {
     main.replaceWith(nextMain);
     main = nextMain;
+    const article = main.querySelector("article.post");
+    if (article && positions.has(history.state?.fromList)) {
+      const back = document.createElement("button");
+      back.type = "button";
+      back.className = "list-return";
+      back.textContent = "← 목록으로";
+      back.addEventListener("click", () => history.back());
+      article.append(back);
+    }
     updateReadingMenu();
     document.title = page.title;
     const description = document.querySelector('meta[name="description"]');
@@ -329,7 +378,8 @@
           history.replaceState(state, "", url);
         }
       } else if (url.href !== location.href || query !== (history.state?.kapshipSearch || "")) {
-        history.pushState(entryState(query), "", url);
+        const fromList = main.querySelector(".post-list") && nextMain?.querySelector("article.post") ? activeEntry : null;
+        history.pushState(entryState(query, fromList), "", url);
       }
       activeEntry = history.state.kapshipEntry;
       currentURL = url;
@@ -338,7 +388,7 @@
         changeMain(page, nextMain);
       }
       updateSidebar();
-      updateSearch(query);
+      updateList(url, query);
       focusAndScroll(url.hash, isBackOrForward ? positions.get(activeEntry) : null);
     } catch {
       if (controller.signal.aborted) return;

@@ -1,4 +1,14 @@
-<li class="post-item">
-  <a href="{{ include.post.url | relative_url }}">{{ include.post.title | escape }}</a>
-  {% if include.post.description %}<p>{{ include.post.description | escape }}</p>{% endif %}
+<li class="post-item"{% if page.section == 'search' %} data-search-post data-search-body="{{ include.post.content | strip_html | normalize_whitespace | escape_once }}"{% endif %}>
+  <a class="post-entry" href="{{ include.post.url | relative_url | escape }}">
+    <span class="post-number">{% if include.number < 10 %}0{% endif %}{{ include.number }}</span>
+    <span class="post-summary">
+      <strong>{{ include.post.title | escape }}</strong>
+      {% if include.post.description %}<span class="post-description">{{ include.post.description | escape }}</span>{% endif %}
+      {% if page.section == 'search' %}
+        {% assign menu = site.data.navigation | where: "key", include.post.section | first %}
+        <span class="post-category">{{ menu.name | default: include.post.section | escape }}{% if include.post.topic %} / {{ include.post.topic | escape }}{% endif %}{% if include.post.subtopic %} / {{ include.post.subtopic | escape }}{% endif %}</span>
+      {% endif %}
+    </span>
+    <svg class="post-arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+  </a>
 </li>

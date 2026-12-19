@@ -1,10 +1,30 @@
 {% capture published_urls %}{% include published-post-urls.html posts=include.posts %}{% endcapture %}
 {% assign published_urls = published_urls | split: '<br>' %}
 {% assign posts = include.posts | where_exp: 'post', 'published_urls contains post.url' %}
+{% if posts.first.subtopic %}
+  {% assign series = posts | where: 'topic', posts.first.topic | where: 'subtopic', posts.first.subtopic %}
+  {% if series.size == posts.size %}
+    {% assign numbered_posts = posts | where_exp: 'post', 'post.series_order != nil' | sort: 'series_order' %}
+    {% assign other_posts = posts | where_exp: 'post', 'post.series_order == nil' %}
+    {% assign posts = numbered_posts | concat: other_posts %}
+  {% endif %}
+{% endif %}
+{% unless page.section == 'search' %}
+  <header class="list-heading">
+    <h1>{{ page.title | escape }}</h1>
+    {% if posts.size > 0 %}<span>총 {{ posts.size }}편</span>{% endif %}
+  </header>
+  {% if include.extra != empty %}<div class="prose">{{ include.extra }}</div>{% endif %}
+{% endunless %}
 {% if posts.size > 0 %}
-  <ul class="post-list">
-    {% for post in posts %}{% include post-item.html post=post %}{% endfor %}
+  <ul class="post-list"{% if page.section == 'search' %} data-search-results{% endif %}>
+    {% for post in posts %}
+      {% assign number = forloop.index %}
+      {% if post.series_order and series.size == posts.size %}{% assign number = post.series_order %}{% endif %}
+      {% include post-item.html post=post number=number %}
+    {% endfor %}
   </ul>
-{% elsif include.extra == empty %}
+  <nav class="pagination" aria-label="글 목록 페이지" hidden></nav>
+{% elsif page.section == 'search' or include.extra == empty %}
   <p class="empty-state">아직 공개한 글이 없습니다.</p>
 {% endif %}

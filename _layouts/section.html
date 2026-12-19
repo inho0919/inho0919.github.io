@@ -6,7 +6,5 @@ layout: default
 {% assign section_copy = '' %}
 {% if copy_status == 'published' %}{% assign section_copy = content | strip %}{% endif %}
 <article class="section-page">
-  <h1>{{ page.title | escape }}</h1>
-  {% if section_copy != empty %}<div class="prose">{{ section_copy }}</div>{% endif %}
   {% include category-posts.html posts=section_posts extra=section_copy %}
 </article>
