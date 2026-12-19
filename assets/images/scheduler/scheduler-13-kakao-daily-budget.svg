@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">하루 예산 6만 원을 다 쓴 시각</title>
+<desc id="d">일예산 6만 원 중 오전에 4만 5천 원을 썼고 오후 1시에 6만 원을 소진했다.</desc>
+<rect x="1" y="1" width="598" height="298" rx="12" fill="#ffffff" stroke="#cedbe0"/>
+<rect x="21" y="20" width="6" height="25" rx="2" fill="#046554" stroke="none"/>
+<text x="40" y="40" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#162e3f" text-anchor="start">하루 예산 6만 원을 다 쓴 시각</text>
+<text x="578" y="39" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#506776" text-anchor="end">SCHEDULER / 13</text>
+<path d="M20 60H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="73" width="560" height="46" rx="8" fill="#eaf2f7" stroke="none"/>
+<text x="37" y="103.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="600" fill="#162e3f" text-anchor="start">오전 11시 누적 비용</text>
+<text x="563" y="103.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5682" text-anchor="end">45,000원</text>
+<rect x="20" y="127" width="560" height="46" rx="8" fill="#ffebe3" stroke="none"/>
+<text x="37" y="157.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="600" fill="#162e3f" text-anchor="start">오후 1시 누적 비용</text>
+<text x="563" y="157.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#a2361c" text-anchor="end">60,000원</text>
+<rect x="20" y="181" width="560" height="46" rx="8" fill="#eaf2f7" stroke="none"/>
+<text x="37" y="211.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="600" fill="#162e3f" text-anchor="start">오후 6시 행사 종료까지</text>
+<text x="563" y="211.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5682" text-anchor="end">5시간 남음</text>
+<path d="M20 240H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="275" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="middle">행사가 끝나기 전에 광고그룹 예산부터 다 썼다.</text>
+</svg>

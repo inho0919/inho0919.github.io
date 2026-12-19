@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">같은 키워드로 확인한 입찰가</title>
+<desc id="d">현재 설정한 입찰가는 500원이다. 최근 4주간 3위 평균 입찰가는 PC 620원, 모바일 430원으로 가정했다.</desc>
+<rect x="1" y="1" width="598" height="298" rx="12" fill="#ffffff" stroke="#cedbe0"/>
+<rect x="21" y="20" width="6" height="25" rx="2" fill="#046554" stroke="none"/>
+<text x="40" y="40" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#162e3f" text-anchor="start">같은 키워드로 확인한 입찰가</text>
+<text x="578" y="39" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#506776" text-anchor="end">REPORTS / 18</text>
+<path d="M20 60H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="20" y="105" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="start">현재 설정</text>
+<rect x="180" y="82" width="292" height="30" rx="4" fill="#f2f4f5" stroke="none"/>
+<rect x="180" y="82" width="235.48" height="30" rx="4" fill="#046554" stroke="none"/>
+<text x="578" y="105" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#046554" text-anchor="end">500원</text>
+<text x="20" y="160" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="start">PC 3위 평균</text>
+<rect x="180" y="137" width="292" height="30" rx="4" fill="#f2f4f5" stroke="none"/>
+<rect x="180" y="137" width="292" height="30" rx="4" fill="#1a5682" stroke="none"/>
+<text x="578" y="160" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5682" text-anchor="end">620원</text>
+<text x="20" y="215" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="start">모바일 3위 평균</text>
+<rect x="180" y="192" width="292" height="30" rx="4" fill="#f2f4f5" stroke="none"/>
+<rect x="180" y="192" width="202.52" height="30" rx="4" fill="#1a5682" stroke="none"/>
+<text x="578" y="215" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5682" text-anchor="end">430원</text>
+<path d="M20 240H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="275" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="middle">지금 입력한 금액과 예전에 노출된 광고의 평균은 다르다.</text>
+</svg>

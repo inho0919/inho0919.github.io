@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">상품 번호 하나가 두 번 안 맞을 때</title>
+<desc id="d">조회 여섯 번 중 네 번은 피드에서 같은 상품 번호를 찾았고 두 번은 03이라는 값이 일치하지 않았다.</desc>
+<rect x="1" y="1" width="598" height="298" rx="12" fill="#ffffff" stroke="#cedbe0"/>
+<rect x="21" y="20" width="6" height="25" rx="2" fill="#046554" stroke="none"/>
+<text x="40" y="40" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#162e3f" text-anchor="start">상품 번호 하나가 두 번 안 맞을 때</text>
+<text x="578" y="39" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#506776" text-anchor="end">REPORTS / 25</text>
+<path d="M20 60H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="73" width="282" height="43" rx="8" fill="#eaf2f7" stroke="none"/>
+<text x="34" y="101.5" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="500" fill="#162e3f" text-anchor="start">NOTE-01</text>
+<text x="288" y="101.5" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#1a5682" text-anchor="end">조회 3회</text>
+<path d="M302 94.5H337V150" stroke="#506776" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="127" width="282" height="43" rx="8" fill="#eaf2f7" stroke="none"/>
+<text x="34" y="155.5" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="500" fill="#162e3f" text-anchor="start">NOTE-02</text>
+<text x="288" y="155.5" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#1a5682" text-anchor="end">조회 1회</text>
+<path d="M302 148.5H337V150" stroke="#506776" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="181" width="282" height="43" rx="8" fill="#ffebe3" stroke="none"/>
+<text x="34" y="209.5" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="500" fill="#162e3f" text-anchor="start">03</text>
+<text x="288" y="209.5" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#a2361c" text-anchor="end">조회 2회</text>
+<path d="M302 202.5H337V150" stroke="#506776" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M337 150H374m-7 -6l7 6l-7 6" stroke="#506776" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="374" y="95" width="206" height="110" rx="8" fill="#def3eb" stroke="none"/>
+<text x="477.0" y="140.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="500" fill="#506776" text-anchor="middle">전체 조회 6회 중</text>
+<text x="477.0" y="172.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#046554" text-anchor="middle">4회 일치</text>
+<path d="M20 240H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="275" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="middle">피드에 있는 NOTE-03과 앱에서 보낸 03은 다른 값이다.</text>
+</svg>

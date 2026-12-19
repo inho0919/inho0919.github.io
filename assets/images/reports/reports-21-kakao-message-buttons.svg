@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">버튼 두 개로 나눈 메시지 클릭수</title>
+<desc id="d">상품 보러 가기 32회와 매장 안내 18회를 합친 전체 클릭수가 50회다.</desc>
+<rect x="1" y="1" width="598" height="298" rx="12" fill="#ffffff" stroke="#cedbe0"/>
+<rect x="21" y="20" width="6" height="25" rx="2" fill="#046554" stroke="none"/>
+<text x="40" y="40" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#162e3f" text-anchor="start">버튼 두 개로 나눈 메시지 클릭수</text>
+<text x="578" y="39" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#506776" text-anchor="end">REPORTS / 21</text>
+<path d="M20 60H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="298" y="79" width="282" height="64" rx="8" fill="#def3eb" stroke="none"/>
+<text x="312" y="118.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="500" fill="#162e3f" text-anchor="start">상품 보러 가기</text>
+<text x="566" y="118.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#046554" text-anchor="end">32회</text>
+<path d="M298 111.0H263V150" stroke="#506776" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="298" y="157" width="282" height="64" rx="8" fill="#eaf2f7" stroke="none"/>
+<text x="312" y="196.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="500" fill="#162e3f" text-anchor="start">매장 안내</text>
+<text x="566" y="196.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#1a5682" text-anchor="end">18회</text>
+<path d="M298 189.0H263V150" stroke="#506776" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M226 150H263m-7 -6l7 6l-7 6" stroke="#506776" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="95" width="206" height="110" rx="8" fill="#eaf2f7" stroke="none"/>
+<text x="123.0" y="140.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="500" fill="#506776" text-anchor="middle">전체 클릭수</text>
+<text x="123.0" y="172.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#1a5682" text-anchor="middle">50회</text>
+<path d="M20 240H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="275" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="middle">이 메시지에서는 첫 번째 버튼이 상품 페이지로 연결된다.</text>
+</svg>

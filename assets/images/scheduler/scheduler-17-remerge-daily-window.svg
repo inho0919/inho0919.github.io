@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">사흘 치 보고서에서 9일만 다시 받기</title>
+<desc id="d">9일 실적이 빠졌다면 11일에 다시 실행하더라도 시작일은 9일, 종료일은 10일로 정한다.</desc>
+<rect x="1" y="1" width="598" height="298" rx="12" fill="#ffffff" stroke="#cedbe0"/>
+<rect x="21" y="20" width="6" height="25" rx="2" fill="#046554" stroke="none"/>
+<text x="40" y="40" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#162e3f" text-anchor="start">사흘 치 보고서에서 9일만 다시 받기</text>
+<text x="578" y="39" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#506776" text-anchor="end">SCHEDULER / 17</text>
+<path d="M20 60H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="73" width="560" height="46" rx="8" fill="#eaf2f7" stroke="none"/>
+<text x="37" y="103.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="600" fill="#162e3f" text-anchor="start">8일 실적</text>
+<text x="563" y="103.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5682" text-anchor="end">8일 0시부터 9일 0시 전</text>
+<rect x="20" y="127" width="560" height="46" rx="8" fill="#def3eb" stroke="none"/>
+<text x="37" y="157.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="600" fill="#162e3f" text-anchor="start">9일 실적 재수집</text>
+<text x="563" y="157.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#046554" text-anchor="end">9일 0시부터 10일 0시 전</text>
+<rect x="20" y="181" width="560" height="46" rx="8" fill="#eaf2f7" stroke="none"/>
+<text x="37" y="211.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="600" fill="#162e3f" text-anchor="start">10일 실적</text>
+<text x="563" y="211.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5682" text-anchor="end">10일 0시부터 11일 0시 전</text>
+<path d="M20 240H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="275" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="middle">조회한 날짜와 실제로 프로그램을 돌린 날짜를 구분한다.</text>
+</svg>

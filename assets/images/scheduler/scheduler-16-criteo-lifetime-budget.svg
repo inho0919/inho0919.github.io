@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">전체 예산 10만 원에서 남은 금액</title>
+<desc id="d">사흘 동안 3만 원, 4만 원, 3만 원을 사용해서 수요일에 전체 예산 10만 원을 다 썼다.</desc>
+<rect x="1" y="1" width="598" height="298" rx="12" fill="#ffffff" stroke="#cedbe0"/>
+<rect x="21" y="20" width="6" height="25" rx="2" fill="#046554" stroke="none"/>
+<text x="40" y="40" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#162e3f" text-anchor="start">전체 예산 10만 원에서 남은 금액</text>
+<text x="578" y="39" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#506776" text-anchor="end">SCHEDULER / 16</text>
+<path d="M20 60H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="20" y="105" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="start">월요일 마감</text>
+<rect x="180" y="82" width="292" height="30" rx="4" fill="#f2f4f5" stroke="none"/>
+<rect x="180" y="82" width="204.4" height="30" rx="4" fill="#1a5682" stroke="none"/>
+<text x="578" y="105" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5682" text-anchor="end">7만 원</text>
+<text x="20" y="160" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="start">화요일 마감</text>
+<rect x="180" y="137" width="292" height="30" rx="4" fill="#f2f4f5" stroke="none"/>
+<rect x="180" y="137" width="87.6" height="30" rx="4" fill="#1a5682" stroke="none"/>
+<text x="578" y="160" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5682" text-anchor="end">3만 원</text>
+<text x="20" y="215" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="start">수요일 마감</text>
+<rect x="180" y="192" width="292" height="30" rx="4" fill="#f2f4f5" stroke="none"/>
+<rect x="180" y="192" width="0" height="30" rx="4" fill="#a2361c" stroke="none"/>
+<text x="578" y="215" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#a2361c" text-anchor="end">0원</text>
+<path d="M20 240H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="275" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="middle">목요일이 되어도 전체 기간 예산이 자동으로 채워지지 않는다.</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">같은 주소에서 가져간 두 파일</title>
+<desc id="d">크리테오가 이전 가격 15,000원을 가져가고 10분 뒤에 새 가격 12,000원이 담긴 파일을 올렸다.</desc>
+<rect x="1" y="1" width="598" height="298" rx="12" fill="#ffffff" stroke="#cedbe0"/>
+<rect x="21" y="20" width="6" height="25" rx="2" fill="#046554" stroke="none"/>
+<text x="40" y="40" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#162e3f" text-anchor="start">같은 주소에서 가져간 두 파일</text>
+<text x="578" y="39" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#506776" text-anchor="end">SCHEDULER / 15</text>
+<path d="M20 60H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="73" width="560" height="46" rx="8" fill="#ffebe3" stroke="none"/>
+<text x="37" y="103.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="600" fill="#162e3f" text-anchor="start">08:00  크리테오가 가져간 가격</text>
+<text x="563" y="103.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#a2361c" text-anchor="end">15,000원</text>
+<rect x="20" y="127" width="560" height="46" rx="8" fill="#def3eb" stroke="none"/>
+<text x="37" y="157.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="600" fill="#162e3f" text-anchor="start">08:10  새 파일로 교체한 가격</text>
+<text x="563" y="157.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#046554" text-anchor="end">12,000원</text>
+<rect x="20" y="181" width="560" height="46" rx="8" fill="#eaf2f7" stroke="none"/>
+<text x="37" y="211.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="600" fill="#162e3f" text-anchor="start">09시 직전  행사 준비</text>
+<text x="563" y="211.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5682" text-anchor="end">카탈로그 확인</text>
+<path d="M20 240H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="275" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="middle">가져오기가 성공해도 새 가격까지 반영됐는지는 따로 본다.</text>
+</svg>
