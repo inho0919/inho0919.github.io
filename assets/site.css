@@ -20,7 +20,7 @@
   --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   --rail-width: clamp(15rem, 21vw, 17.5rem);
   --space-x: clamp(1.75rem, 4.5vw, 4.5rem);
-  --space-top: clamp(2rem, 5vh, 3.5rem);
+  --space-top: clamp(3rem, 5vh + 1rem, 4.5rem);
 }
 
 * { box-sizing: border-box; }
@@ -608,7 +608,7 @@ button:not(:disabled), summary { cursor: pointer; }
 }
 
 @media (max-width: 44rem) {
-  :root { --space-x: 1.25rem; --space-top: 1.75rem; }
+  :root { --space-x: 1.25rem; --space-top: 2.25rem; }
   .site-shell { display: block; }
   .site-sidebar {
     position: static;
