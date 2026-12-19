@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">12월 8일의 광고비를 순서대로 대조하기</title>
+<desc id="d">원천과 DB의 광고비는 9만 원으로 같다. 리포트에서 검색 광고만 선택해 7만 원이 표시됐다.</desc>
+<rect x="1" y="1" width="598" height="298" rx="12" fill="#ffffff" stroke="#cedbe0"/>
+<rect x="21" y="20" width="6" height="25" rx="2" fill="#046554" stroke="none"/>
+<text x="40" y="40" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#162e3f" text-anchor="start">12월 8일의 광고비를 순서대로 대조하기</text>
+<text x="578" y="39" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#506776" text-anchor="end">REPORTS / 15</text>
+<path d="M20 60H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="20" y="105" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="start">매체 보고서</text>
+<rect x="180" y="82" width="292" height="30" rx="4" fill="#f2f4f5" stroke="none"/>
+<rect x="180" y="82" width="292" height="30" rx="4" fill="#1a5682" stroke="none"/>
+<text x="578" y="105" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5682" text-anchor="end">9만 원</text>
+<text x="20" y="160" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="start">DB 합계</text>
+<rect x="180" y="137" width="292" height="30" rx="4" fill="#f2f4f5" stroke="none"/>
+<rect x="180" y="137" width="292" height="30" rx="4" fill="#1a5682" stroke="none"/>
+<text x="578" y="160" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5682" text-anchor="end">9만 원</text>
+<text x="20" y="215" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="start">필터 적용 차트</text>
+<rect x="180" y="192" width="292" height="30" rx="4" fill="#f2f4f5" stroke="none"/>
+<rect x="180" y="192" width="227.11" height="30" rx="4" fill="#a2361c" stroke="none"/>
+<text x="578" y="215" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#a2361c" text-anchor="end">7만 원</text>
+<path d="M20 240H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="275" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="middle">검색 광고만 남기면 쇼핑 광고비 2만 원이 빠진다.</text>
+</svg>

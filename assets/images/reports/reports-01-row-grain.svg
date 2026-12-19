@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">이름도 번호도 같은 두 캠페인</title>
+<desc id="d">매체 A 12건과 매체 B 8건은 서로 다른 캠페인에서 발생한 클릭이다.</desc>
+<rect x="1" y="1" width="598" height="298" rx="12" fill="#ffffff" stroke="#cedbe0"/>
+<rect x="21" y="20" width="6" height="25" rx="2" fill="#046554" stroke="none"/>
+<text x="40" y="40" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#162e3f" text-anchor="start">이름도 번호도 같은 두 캠페인</text>
+<text x="578" y="39" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#506776" text-anchor="end">REPORTS / 01</text>
+<path d="M20 60H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="79" width="282" height="64" rx="8" fill="#eaf2f7" stroke="none"/>
+<text x="34" y="118.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="500" fill="#162e3f" text-anchor="start">매체 A의 101번</text>
+<text x="288" y="118.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#1a5682" text-anchor="end">12건</text>
+<path d="M302 111.0H337V150" stroke="#506776" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="157" width="282" height="64" rx="8" fill="#eaf2f7" stroke="none"/>
+<text x="34" y="196.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="500" fill="#162e3f" text-anchor="start">매체 B의 101번</text>
+<text x="288" y="196.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#1a5682" text-anchor="end">8건</text>
+<path d="M302 189.0H337V150" stroke="#506776" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M337 150H374m-7 -6l7 6l-7 6" stroke="#506776" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="374" y="95" width="206" height="110" rx="8" fill="#def3eb" stroke="none"/>
+<text x="477.0" y="140.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="500" fill="#506776" text-anchor="middle">전체 클릭수</text>
+<text x="477.0" y="172.0" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#046554" text-anchor="middle">20건</text>
+<path d="M20 240H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="275" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="middle">보고서에는 두 줄을 남기고 합계는 조회할 때 계산한다.</text>
+</svg>

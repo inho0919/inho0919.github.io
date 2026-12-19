@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">자정에 날짜가 바뀌는 예약</title>
+<desc id="d">금요일 밤 열 시에 시작해 자정을 지나 토요일 새벽 두 시에 종료한다.</desc>
+<rect x="1" y="1" width="598" height="298" rx="12" fill="#ffffff" stroke="#cedbe0"/>
+<rect x="21" y="20" width="6" height="25" rx="2" fill="#046554" stroke="none"/>
+<text x="40" y="40" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#162e3f" text-anchor="start">자정에 날짜가 바뀌는 예약</text>
+<text x="578" y="39" font-family="Consolas,monospace" font-size="15" font-weight="600" fill="#506776" text-anchor="end">SCHEDULER / 03</text>
+<path d="M20 60H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="32" y="115" width="62" height="62" rx="0" fill="#f2f4f5" stroke="none"/>
+<rect x="94" y="115" width="206" height="62" rx="0" fill="#eaf2f7" stroke="none"/>
+<text x="197.0" y="153" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#1a5682" text-anchor="middle">2시간</text>
+<rect x="300" y="115" width="206" height="62" rx="0" fill="#def3eb" stroke="none"/>
+<text x="403.0" y="153" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#046554" text-anchor="middle">2시간</text>
+<rect x="506" y="115" width="62" height="62" rx="0" fill="#f2f4f5" stroke="none"/>
+<path d="M94 106V185" stroke="#506776" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="94" y="97" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="middle">금 22:00</text>
+<path d="M300 106V185" stroke="#506776" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="97" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="middle">토 00:00</text>
+<path d="M506 106V185" stroke="#506776" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="506" y="97" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="middle">토 02:00</text>
+<text x="187" y="215" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="500" fill="#506776" text-anchor="middle">금요일</text>
+<text x="406" y="215" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="500" fill="#506776" text-anchor="middle">토요일</text>
+<path d="M20 240H580" stroke="#cedbe0" stroke-width="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="275" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="600" fill="#162e3f" text-anchor="middle">금요일 두 시간과 토요일 두 시간을 합쳐 네 시간이다.</text>
+</svg>
