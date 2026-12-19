@@ -163,18 +163,15 @@
       ["static-crawling", "scraping-static"],
       ["dynamic-crawling", "scraping-dynamic"],
       ["campaign-scheduler", "scheduler"],
-      ["other-solutions", "others"],
       ["매체-스크립트", "trackers"],
       ["피드", "feeds"],
       ["정적-크롤링", "scraping-static"],
       ["동적-크롤링", "scraping-dynamic"],
       ["리포트", "reports"],
       ["매체-on-off-스케줄러", "scheduler"],
-      ["기타-솔루션", "others"],
       ["광고-매체-api", "reports"],
       ["광고-성과와-전환-측정", "reports"],
-      ["상품-피드", "feeds"],
-      ["랜딩-페이지", "others"]
+      ["상품-피드", "feeds"]
     ])]
   ]);
 
