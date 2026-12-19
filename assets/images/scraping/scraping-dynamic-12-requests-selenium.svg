@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">목록은 크롬으로, 상세는 Requests로</title>
+<desc id="d">Selenium으로 목록에서 찾은 두 링크를 Requests로 각각 요청해 상세 페이지의 원산지를 읽는 예제다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">목록은 크롬으로, 상세는 Requests로</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">DYNAMIC / 12</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<rect x="22" y="104" width="170" height="97" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="107.0" y="143.5" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="400" fill="#516573">Selenium</text>
+<text x="107.0" y="174.5" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5478">상품 링크 2개</text>
+<path d="M192 152 L223 152" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M223 110 L223 194" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M223 110 L254 110" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M246 104 L254 110" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M246 116 L254 110" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="265" y="79" width="313" height="62" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="280" y="117" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#172e3b">파란 줄노트 상세</text>
+<text x="562" y="117" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#076558">대한민국</text>
+<path d="M223 194 L254 194" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M246 188 L254 194" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M246 200 L254 194" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="265" y="163" width="313" height="62" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="280" y="201" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#172e3b">검은 줄노트 상세</text>
+<text x="562" y="201" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#076558">일본</text>
+<path d="M22 236 L578 236" stroke="#cad6da" stroke-width="1" fill="none"/>
+<text x="300" y="271" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#172e3b">Requests로 상세 페이지를 열어 원산지를 읽었다.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">상품마다 남은 수량을 하나씩 읽기</title>
+<desc id="d">상품 목록을 두 번 반복한다. 첫 번째 줄노트에는 8권, 두 번째 줄노트에는 7권이 남아 있다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">상품마다 남은 수량을 하나씩 읽기</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">DYNAMIC / 03</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<rect x="22" y="101" width="196" height="100" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="120.0" y="142.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="400" fill="#516573">find_elements</text>
+<text x="120.0" y="173.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5478">상품 2개</text>
+<path d="M218 151 L243 151" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M243 110 L243 192" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M243 110 L270 110" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M262 104 L270 110" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M262 116 L270 110" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="280" y="79" width="298" height="62" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="303" y="117" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#172e3b">파란 줄노트</text>
+<text x="554" y="117" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="22" font-weight="700" fill="#076558">8권</text>
+<path d="M243 192 L270 192" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M262 186 L270 192" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M262 198 L270 192" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="280" y="161" width="298" height="62" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="303" y="199" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#172e3b">검은 줄노트</text>
+<text x="554" y="199" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="22" font-weight="700" fill="#076558">7권</text>
+<path d="M22 236 L578 236" stroke="#cad6da" stroke-width="1" fill="none"/>
+<text x="300" y="271" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#172e3b">파란 줄노트의 재고를 두 번 읽으면 둘 다 8권으로 나온다.</text>
+</svg>

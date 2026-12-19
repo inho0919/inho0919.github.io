@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">PHP 실습에서 열어 놓은 두 서버</title>
+<desc id="d">실습용 PC에서 Selenium 서버는 크롬을 실행하고 문구점 서버는 크롬에 상품 목록을 보내 준다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">PHP 실습에서 열어 놓은 두 서버</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">DYNAMIC / 04</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<rect x="22" y="81" width="235" height="58" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="38" y="117" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#172e3b">Selenium 서버</text>
+<text x="239" y="117" text-anchor="end" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1a5478">4444</text>
+<path d="M307 110 L267 110" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M275 104 L267 110" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M275 116 L267 110" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="319" y="81" width="259" height="58" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="448.5" y="117.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#076558">크롬 실행 요청</text>
+<rect x="22" y="160" width="235" height="58" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="38" y="196" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#172e3b">문구점 서버</text>
+<text x="239" y="196" text-anchor="end" font-family="Consolas,monospace" font-size="19" font-weight="700" fill="#1a5478">8000</text>
+<path d="M307 189 L267 189" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M275 183 L267 189" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M275 195 L267 189" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="319" y="160" width="259" height="58" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="448.5" y="196.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#076558">상품 목록 요청</text>
+<path d="M22 236 L578 236" stroke="#cad6da" stroke-width="1" fill="none"/>
+<text x="300" y="271" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#172e3b">둘 다 같은 PC에서 실행해도 요청을 받는 포트가 다르다.</text>
+</svg>

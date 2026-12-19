@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">상품이 아직 안 나왔을 때 읽으면</title>
+<desc id="d">페이지를 열면 목록은 비어 있다. 실습에서는 약 0.6초가 지나 상품 두 개가 나오면 조회 완료로 표시한다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">상품이 아직 안 나왔을 때 읽으면</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">DYNAMIC / 06</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<path d="M53 135 L544 135" stroke="#cad6da" stroke-width="3" fill="none"/>
+<text x="54" y="105" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#1a5478">목록 생성</text>
+<rect x="47" y="128" width="14" height="14" rx="3" fill="#1a5478" stroke="none"/>
+<text x="290" y="105" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#9f3925">상품 추가 대기</text>
+<rect x="283" y="128" width="14" height="14" rx="3" fill="#9f3925" stroke="none"/>
+<text x="545" y="105" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#076558">조회 완료</text>
+<rect x="538" y="128" width="14" height="14" rx="3" fill="#076558" stroke="none"/>
+<text x="54" y="176" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#172e3b">상품 0개</text>
+<text x="290" y="176" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#516573">약 0.6초</text>
+<text x="545" y="176" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#076558">상품 2개</text>
+<text x="545" y="212" text-anchor="end" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#076558">data-state=&quot;done&quot;</text>
+<path d="M22 236 L578 236" stroke="#cad6da" stroke-width="1" fill="none"/>
+<text x="300" y="271" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#172e3b">상품을 넣기 전에도 목록을 담는 ul 태그는 있다.</text>
+</svg>

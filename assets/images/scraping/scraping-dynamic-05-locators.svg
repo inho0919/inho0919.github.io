@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">파란 줄노트 판매가 찾기</title>
+<desc id="d">같은 상품 안에서 CSS 선택자와 XPath로 판매가를 찾았다. 두 조건 모두 12,000원이 적힌 strong을 찾는다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">파란 줄노트 판매가 찾기</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">DYNAMIC / 05</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<rect x="22" y="81" width="336" height="64" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="35" y="120" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="700" fill="#1a5478">CSS</text>
+<text x="343" y="120" text-anchor="end" font-family="Consolas,monospace" font-size="16" font-weight="700" fill="#172e3b">.price</text>
+<rect x="22" y="163" width="336" height="64" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="35" y="202" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="700" fill="#1a5478">XPath</text>
+<text x="343" y="202" text-anchor="end" font-family="Consolas,monospace" font-size="16" font-weight="700" fill="#172e3b">.//strong[@class=&quot;price&quot;]</text>
+<path d="M358 113 L386 113" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M358 195 L386 195" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M386 113 L386 195" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M386 154 L411 154" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M403 148 L411 154" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M403 160 L411 154" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="424" y="104" width="154" height="100" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="501.0" y="145.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="400" fill="#516573">판매가</text>
+<text x="501.0" y="176.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#076558">12,000원</text>
+<path d="M22 236 L578 236" stroke="#cad6da" stroke-width="1" fill="none"/>
+<text x="300" y="271" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#172e3b">파란 줄노트의 li 안에서 찾은 예시다.</text>
+</svg>

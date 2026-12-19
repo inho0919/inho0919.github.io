@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">같은 상품을 이틀 연속 수집하면</title>
+<desc id="d">파란 줄노트 재고는 8권에서 5권으로 줄고 검은 줄노트는 7권 그대로다. 두 상품을 이틀 동안 수집하면 네 건이 된다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">같은 상품을 이틀 연속 수집하면</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">STATIC / 10</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<text x="125.0" y="88" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="700" fill="#516573">상품번호</text>
+<text x="315.5" y="88" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="700" fill="#516573">3월 1일</text>
+<text x="490.5" y="88" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="700" fill="#516573">3월 2일</text>
+<rect x="24" y="102" width="202" height="52" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="125.0" y="135.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#1a5478">NOTE-BLUE-01</text>
+<rect x="230" y="102" width="171" height="52" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="315.5" y="135.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#076558">8권</text>
+<rect x="405" y="102" width="171" height="52" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="490.5" y="135.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#076558">5권</text>
+<rect x="24" y="164" width="202" height="52" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="125.0" y="197.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#1a5478">NOTE-BLACK-01</text>
+<rect x="230" y="164" width="171" height="52" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="315.5" y="197.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#1a5478">7권</text>
+<rect x="405" y="164" width="171" height="52" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="490.5" y="197.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#1a5478">7권</text>
+<path d="M22 236 L578 236" stroke="#cad6da" stroke-width="1" fill="none"/>
+<text x="300" y="271" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#172e3b">하루에 두 건씩 이틀이면 총 네 건이다.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">품절된 검은 줄노트에 광고가 나간다</title>
+<desc id="d">인기 순위 1위인 파란 줄노트는 8권 남았고 광고를 안 하고 있다. 2위인 검은 줄노트는 품절인데 광고가 집행 중이다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">품절된 검은 줄노트에 광고가 나간다</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">DYNAMIC / 15</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<text x="104.5" y="88" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="700" fill="#516573">상품명</text>
+<text x="235.0" y="88" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="700" fill="#516573">순위</text>
+<text x="342.0" y="88" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="700" fill="#516573">재고</text>
+<text x="489.5" y="88" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="700" fill="#516573">광고 상태</text>
+<rect x="24" y="102" width="161" height="52" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="104.5" y="135.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#1a5478">파란 줄노트</text>
+<rect x="189" y="102" width="92" height="52" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="235.0" y="135.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#1a5478">1위</text>
+<rect x="285" y="102" width="114" height="52" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="342.0" y="135.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#076558">8권</text>
+<rect x="403" y="102" width="173" height="52" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="489.5" y="135.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#076558">미집행</text>
+<rect x="24" y="164" width="161" height="52" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="104.5" y="197.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#1a5478">검은 줄노트</text>
+<rect x="189" y="164" width="92" height="52" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="235.0" y="197.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#1a5478">2위</text>
+<rect x="285" y="164" width="114" height="52" rx="7" fill="#fcece6" stroke="none"/>
+<text x="342.0" y="197.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#9f3925">품절</text>
+<rect x="403" y="164" width="173" height="52" rx="7" fill="#fcece6" stroke="none"/>
+<text x="489.5" y="197.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#9f3925">집행 중</text>
+<path d="M22 236 L578 236" stroke="#cad6da" stroke-width="1" fill="none"/>
+<text x="300" y="271" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#172e3b">상품번호를 기준으로 순위와 재고, 광고 상태를 맞춰 봤다.</text>
+</svg>

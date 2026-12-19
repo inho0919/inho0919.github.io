@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">cURL로 받은 값은 어디에 있나</title>
+<desc id="d">전송 자체가 실패한 경우와, 전송은 끝났지만 서버가 404를 응답한 경우를 구분한다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">cURL로 받은 값은 어디에 있나</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">STATIC / 06</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<rect x="22" y="104" width="166" height="93" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="105.0" y="141.5" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="400" fill="#516573">PHP</text>
+<text x="105.0" y="172.5" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5478">curl_exec()</text>
+<path d="M188 150 L219 150" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M219 111 L219 189" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M219 111 L250 111" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M242 105 L250 111" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M242 117 L250 111" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="262" y="82" width="316" height="58" rx="7" fill="#fcece6" stroke="none"/>
+<text x="280" y="118" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#172e3b">false</text>
+<text x="560" y="118" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#9f3925">전송 오류</text>
+<path d="M219 189 L250 189" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M242 183 L250 189" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M242 195 L250 189" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="262" y="160" width="316" height="58" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="280" y="196" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#172e3b">문자열</text>
+<text x="560" y="196" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#076558">HTTP 상태 확인</text>
+<path d="M22 236 L578 236" stroke="#cad6da" stroke-width="1" fill="none"/>
+<text x="300" y="271" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#172e3b">응답 본문을 문자열로 받도록 설정한 예제다.</text>
+</svg>

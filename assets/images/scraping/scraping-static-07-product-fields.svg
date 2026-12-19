@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">파란 줄노트 한 줄 만들기</title>
+<desc id="d">목록에서 상품번호와 상품명, 판매가, 이미지 경로를 찾아 상품 한 건에 담는다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">파란 줄노트 한 줄 만들기</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">STATIC / 07</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<rect x="22" y="73" width="114" height="44" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="79.0" y="102.0" text-anchor="middle" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1a5478">data-id</text>
+<path d="M145 95 L173 95" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M165 89 L173 95" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M165 101 L173 95" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="185" y="73" width="393" height="44" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="198" y="102" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="700" fill="#172e3b">상품번호</text>
+<text x="562" y="102" text-anchor="end" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#076558">NOTE-BLUE-01</text>
+<rect x="22" y="126" width="114" height="44" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="79.0" y="155.0" text-anchor="middle" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1a5478">.name</text>
+<path d="M145 148 L173 148" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M165 142 L173 148" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M165 154 L173 148" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="185" y="126" width="393" height="44" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="198" y="155" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="700" fill="#172e3b">상품명</text>
+<text x="562" y="155" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#076558">파란 줄노트</text>
+<rect x="22" y="179" width="114" height="44" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="79.0" y="208.0" text-anchor="middle" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1a5478">.price</text>
+<path d="M145 201 L173 201" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M165 195 L173 201" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M165 207 L173 201" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="185" y="179" width="393" height="44" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="198" y="208" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="700" fill="#172e3b">판매가</text>
+<text x="562" y="208" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#076558">12000</text>
+<rect x="22" y="232" width="114" height="44" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="79.0" y="261.0" text-anchor="middle" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#1a5478">img src</text>
+<path d="M145 254 L173 254" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M165 248 L173 254" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M165 260 L173 254" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="185" y="232" width="393" height="44" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="198" y="261" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="17" font-weight="700" fill="#172e3b">이미지 경로</text>
+<text x="562" y="261" text-anchor="end" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#076558">/images/NOTE-BLUE-01.svg</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">브라우저에서 열어 본 dynamic.html</title>
+<desc id="d">문서 응답의 빈 상품 목록에 자바스크립트가 파란 줄노트와 검은 줄노트를 추가한 모습을 비교한다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">브라우저에서 열어 본 dynamic.html</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">DYNAMIC / 01</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<rect x="22" y="80" width="245" height="183" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="145" y="116" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5478">Network</text>
+<text x="145" y="158" text-anchor="middle" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#172e3b">&lt;ul id=&quot;products&quot;&gt;</text>
+<text x="145" y="192" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#516573">상품 0개</text>
+<text x="145" y="226" text-anchor="middle" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#172e3b">&lt;/ul&gt;</text>
+<path d="M276 174 L320 174" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M312 168 L320 174" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M312 180 L320 174" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="330" y="80" width="248" height="183" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="454" y="116" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#076558">Elements</text>
+<rect x="345" y="136" width="218" height="47" rx="7" fill="#ffffff" stroke="none"/>
+<text x="357" y="166" text-anchor="start" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#516573">&lt;li&gt;</text>
+<text x="487" y="166" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#076558">파란 줄노트</text>
+<rect x="345" y="195" width="218" height="47" rx="7" fill="#ffffff" stroke="none"/>
+<text x="357" y="225" text-anchor="start" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#516573">&lt;li&gt;</text>
+<text x="487" y="225" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#076558">검은 줄노트</text>
+</svg>

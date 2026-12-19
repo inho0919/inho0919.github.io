@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">두 번째 상품명도 파란 줄노트라면</title>
+<desc id="d">문서 전체에서 첫 상품명만 찾으면 파란 줄노트가 두 번 나온다. 상품별로 찾으면 검은 줄노트도 나온다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">두 번째 상품명도 파란 줄노트라면</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">STATIC / 05</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<rect x="22" y="78" width="266" height="192" rx="7" fill="#fcece6" stroke="none"/>
+<text x="155" y="111" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#9f3925">문서 전체에서 찾기</text>
+<rect x="36" y="129" width="238" height="53" rx="7" fill="#ffffff" stroke="none"/>
+<text x="54" y="163" text-anchor="start" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#516573">1</text>
+<text x="160" y="163" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#172e3b">파란 줄노트</text>
+<rect x="36" y="197" width="238" height="53" rx="7" fill="#ffffff" stroke="none"/>
+<text x="54" y="231" text-anchor="start" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#516573">2</text>
+<text x="160" y="231" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#9f3925">파란 줄노트</text>
+<rect x="312" y="78" width="266" height="192" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="445" y="111" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#076558">상품 안에서 찾기</text>
+<rect x="326" y="129" width="238" height="53" rx="7" fill="#ffffff" stroke="none"/>
+<text x="344" y="163" text-anchor="start" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#516573">1</text>
+<text x="450" y="163" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#172e3b">파란 줄노트</text>
+<rect x="326" y="197" width="238" height="53" rx="7" fill="#ffffff" stroke="none"/>
+<text x="344" y="231" text-anchor="start" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#516573">2</text>
+<text x="450" y="231" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#076558">검은 줄노트</text>
+</svg>

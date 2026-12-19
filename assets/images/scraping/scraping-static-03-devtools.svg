@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">파란 줄노트에 적힌 가격 두 개</title>
+<desc id="d">개발자 도구에서 파란 줄노트의 원래 가격은 del에, 판매가는 strong.price에 들어 있는 것을 대조한다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">파란 줄노트에 적힌 가격 두 개</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">STATIC / 03</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<rect x="22" y="77" width="246" height="141" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="145" y="108" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#1a5478">Elements</text>
+<text x="145" y="143" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#172e3b">파란 줄노트</text>
+<text x="90" y="188" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="400" fill="#516573">15,000원</text>
+<path d="M51 181 L129 181" stroke="#516573" stroke-width="2" fill="none"/>
+<text x="203" y="188" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#076558">12,000원</text>
+<path d="M278 147 L316 147" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M308 141 L316 147" stroke="#516573" stroke-width="2" fill="none"/>
+<path d="M308 153 L316 147" stroke="#516573" stroke-width="2" fill="none"/>
+<rect x="326" y="77" width="252" height="141" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="452" y="108" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="20" font-weight="700" fill="#076558">Network</text>
+<text x="339" y="152" text-anchor="start" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#172e3b">del</text>
+<text x="563" y="152" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#516573">15,000원</text>
+<text x="339" y="190" text-anchor="start" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="#172e3b">strong.price</text>
+<text x="563" y="190" text-anchor="end" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="18" font-weight="700" fill="#076558">12,000원</text>
+<path d="M22 236 L578 236" stroke="#cad6da" stroke-width="1" fill="none"/>
+<text x="300" y="271" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#172e3b">파란 줄노트를 먼저 찾고 그 안에서 가격을 본다.</text>
+</svg>

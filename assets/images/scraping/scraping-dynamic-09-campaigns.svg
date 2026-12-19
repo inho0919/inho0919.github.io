@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+<title id="t">파란 줄노트는 어디에 들어가 있을까?</title>
+<desc id="d">파란 줄노트가 개학 기획전과 노트 카테고리에 모두 있다. 두 페이지의 상품 수를 더하면 네 건이고 상품 종류는 세 개다.</desc>
+<rect x="0" y="0" width="600" height="300" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#ffffff" stroke="#cad6da"/>
+<rect x="22" y="21" width="5" height="23" rx="2" fill="#076558" stroke="none"/>
+<text x="39" y="40" text-anchor="start" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="21" font-weight="700" fill="#172e3b">파란 줄노트는 어디에 들어가 있을까?</text>
+<text x="576" y="39" text-anchor="end" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#516573">DYNAMIC / 09</text>
+<path d="M22 57 L578 57" stroke="#cad6da" stroke-width="1" fill="none"/>
+<rect x="22" y="77" width="266" height="142" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="155" y="108" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#1a5478">개학 기획전</text>
+<rect x="34" y="120" width="242" height="44" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="155.0" y="149.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#076558">파란 줄노트</text>
+<text x="155" y="198" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="400" fill="#172e3b">빨간 볼펜</text>
+<rect x="312" y="77" width="266" height="142" rx="7" fill="#edf3f5" stroke="none"/>
+<text x="445" y="108" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#1a5478">노트 카테고리</text>
+<rect x="324" y="120" width="242" height="44" rx="7" fill="#dff2ea" stroke="none"/>
+<text x="445.0" y="149.0" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#076558">파란 줄노트</text>
+<text x="445" y="198" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="400" fill="#172e3b">검은 줄노트</text>
+<path d="M263 142 L337 142" stroke="#076558" stroke-width="2" fill="none"/>
+<path d="M22 236 L578 236" stroke="#cad6da" stroke-width="1" fill="none"/>
+<text x="300" y="271" text-anchor="middle" font-family="Arial,Malgun Gothic,Apple SD Gothic Neo,sans-serif" font-size="19" font-weight="700" fill="#172e3b">페이지별로는 4건, 상품 코드로만 세면 3건이다.</text>
+</svg>
