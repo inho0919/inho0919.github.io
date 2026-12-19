@@ -94,7 +94,7 @@ gtag('event', 'purchase', purchase);
 
 ## 참고 문서
 
-- [Google 애널리틱스 개발 문서 · 전자상거래 측정](https://developers.google.com/analytics/devguides/collection/ga4/ecommerce?hl=ko)
-- [GA4 권장 이벤트 · purchase 매개변수](https://developers.google.com/analytics/devguides/collection/ga4/reference/events#purchase)
+- [Google 애널리틱스 전자상거래 측정 방법](https://developers.google.com/analytics/devguides/collection/ga4/ecommerce?hl=ko)
+- [GA4 구매 이벤트(purchase)의 매개변수](https://developers.google.com/analytics/devguides/collection/ga4/reference/events#purchase)
 - [DebugView에서 이벤트 모니터링하기](https://support.google.com/analytics/answer/7201382?hl=ko)
 - [거래 ID로 중복 주요 이벤트 최소화](https://support.google.com/analytics/answer/12313109?hl=ko-KO)

@@ -104,5 +104,5 @@ Google Ads는 **같은 전환 액션에 같은 거래 ID**가 다시 들어오�
 
 ## 참고 문서
 
-- [Google Ads · 거래별 전환 가치 추적](https://support.google.com/google-ads/answer/6095947?hl=ko_ALL)
-- [Google Ads · 거래 ID를 사용한 중복 전환 최소화](https://support.google.com/google-ads/answer/6386790?hl=ko)
+- [Google Ads에서 거래별 전환 가치 추적하기](https://support.google.com/google-ads/answer/6095947?hl=ko_ALL)
+- [Google Ads에서 거래 ID로 중복 전환 최소화하기](https://support.google.com/google-ads/answer/6386790?hl=ko)

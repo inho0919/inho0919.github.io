@@ -96,6 +96,6 @@ reportStorePurchase('STORE_A', order, console.log);
 
 ## 참고 문서
 
-- [Meta 개발 문서 · 픽셀이 여러 개일 때 이벤트 전송 대상 지정](https://developers.facebook.com/docs/meta-pixel/advanced#multipixels)
-- [Meta 개발 문서 · Meta Pixel Helper로 설치 점검](https://developers.facebook.com/docs/meta-pixel/support/pixel-helper)
-- [Meta 개발 문서 · 전자상거래 픽셀 이벤트와 매개변수](https://developers.facebook.com/docs/facebook-business-extension/fbe/guides/pixel-events)
+- [여러 개의 Meta 픽셀 중 특정 픽셀에만 이벤트 보내기](https://developers.facebook.com/docs/meta-pixel/advanced#multipixels)
+- [Meta Pixel Helper로 설치 상태 점검하기](https://developers.facebook.com/docs/meta-pixel/support/pixel-helper)
+- [Meta 전자상거래 픽셀 이벤트와 매개변수](https://developers.facebook.com/docs/facebook-business-extension/fbe/guides/pixel-events)
